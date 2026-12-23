@@ -1,0 +1,87 @@
+[
+  {
+    "job": [
+      101,
+      512,
+      2,
+      "attn",
+      256,
+      "local",
+      1
+    ],
+    "file": "attn_512_local_2_101_256.safetensors",
+    "expected": "4af7a43594bdccf7169b9b7f6a90d842a909194fcec4c5b42e8e1aefd87bb768",
+    "actual": "4af7a43594bdccf7169b9b7f6a90d842a909194fcec4c5b42e8e1aefd87bb768",
+    "matches": true,
+    "loss_difference": 0.0,
+    "seconds": 20.178795800002263
+  },
+  {
+    "job": [
+      101,
+      512,
+      8,
+      "attn",
+      256,
+      "local",
+      1
+    ],
+    "file": "attn_512_local_8_101_256.safetensors",
+    "expected": "25736fe99d39d481e0fa8c331843b74995a6c166beb3b4c031f9a51dde6fe536",
+    "actual": "25736fe99d39d481e0fa8c331843b74995a6c166beb3b4c031f9a51dde6fe536",
+    "matches": true,
+    "loss_difference": 0.0,
+    "seconds": 4.81886300000042
+  },
+  {
+    "job": [
+      101,
+      512,
+      1,
+      "attn",
+      256,
+      "local",
+      1
+    ],
+    "file": "attn_512_local_1_101_256.safetensors",
+    "expected": "a1c34856d9eb06fe529648464ffcba802ff41dfa14a9c59ed455c34611df5358",
+    "actual": "a1c34856d9eb06fe529648464ffcba802ff41dfa14a9c59ed455c34611df5358",
+    "matches": true,
+    "loss_difference": 0.0,
+    "seconds": 19.620032300001185
+  },
+  {
+    "job": [
+      101,
+      512,
+      8,
+      "attn",
+      256,
+      "trunk_lr",
+      1
+    ],
+    "file": "attn_512_trunk_lr_8_101_256.safetensors",
+    "expected": "d50808603821332ffdb0ad68a3621b3989bd4c80c558d3d704e2ae6e5f070583",
+    "actual": "d50808603821332ffdb0ad68a3621b3989bd4c80c558d3d704e2ae6e5f070583",
+    "matches": true,
+    "loss_difference": 0.0,
+    "seconds": 4.784091500001523
+  },
+  {
+    "job": [
+      101,
+      360,
+      1,
+      "attn",
+      256,
+      "local",
+      1
+    ],
+    "file": "attn_360_local_1_101_256.safetensors",
+    "expected": "66a92f34edb21264313bf4bc52c0d548fb875c6bf74232cd82bdd22e62c2de60",
+    "actual": "66a92f34edb21264313bf4bc52c0d548fb875c6bf74232cd82bdd22e62c2de60",
+    "matches": true,
+    "loss_difference": 0.0,
+    "seconds": 11.219132700000046
+  }
+]

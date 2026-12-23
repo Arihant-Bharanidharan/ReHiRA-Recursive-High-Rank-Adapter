@@ -1,0 +1,7 @@
+{
+  "stage": "variants",
+  "job": [17, 512, 8, "attn", 64, "async", 1],
+  "result": "interrupted",
+  "observations": "The first two-stream CUDA graph trial did not finish after several minutes. GPU utilization remained at 100 percent and no measurement was emitted. The process was interrupted and the GPU returned to idle. No quality or timing value is assigned.",
+  "action": "Removed the asynchronous variant from scheduled jobs. Its implementation remains available for diagnosing stream dependencies."
+}
