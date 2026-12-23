@@ -1,0 +1,167 @@
+{
+  "task_count": 7,
+  "seeds": [
+    17,
+    37,
+    73
+  ],
+  "steps": 48,
+  "examples_per_job": 192,
+  "padded_token_positions_per_job": 12288,
+  "stages": {
+    "867K": {
+      "completed_rows": 84,
+      "modes": {
+        "H01_overlap16_cycle32": {
+          "n": 21,
+          "mean_relational_accuracy": 0.2552083333333333,
+          "mean_lm_loss": 0.9141435875956502,
+          "mean_seconds": 4.061177047619042,
+          "max_allocated_vram_bytes": 77716992,
+          "max_reserved_vram_bytes": 100663296
+        },
+        "dense_867k": {
+          "n": 21,
+          "mean_relational_accuracy": 0.24479166666666666,
+          "mean_lm_loss": 0.9046482058862845,
+          "mean_seconds": 3.713609276190428,
+          "max_allocated_vram_bytes": 85491200,
+          "max_reserved_vram_bytes": 100663296
+        },
+        "phase_ii_direct_x2": {
+          "n": 21,
+          "mean_relational_accuracy": 0.25595238095238093,
+          "mean_lm_loss": 0.9143879748880863,
+          "mean_seconds": 3.1578040142857433,
+          "max_allocated_vram_bytes": 83432960,
+          "max_reserved_vram_bytes": 100663296
+        },
+        "smaller_dense_673k": {
+          "n": 21,
+          "mean_relational_accuracy": 0.25,
+          "mean_lm_loss": 0.9221025611318293,
+          "mean_seconds": 2.9782002428571235,
+          "max_allocated_vram_bytes": 82095104,
+          "max_reserved_vram_bytes": 100663296
+        }
+      },
+      "timing_note": "As recorded by the original 867K script."
+    },
+    "6.589M": {
+      "completed_rows": 84,
+      "modes": {
+        "H01_overlap16_cycle32_6m": {
+          "n": 21,
+          "mean_relational_accuracy": 0.27455357142857145,
+          "mean_lm_loss": 0.8795801864138671,
+          "mean_seconds": 4.891619933333372,
+          "max_allocated_vram_bytes": 161974272,
+          "max_reserved_vram_bytes": 176160768
+        },
+        "dense_parent_6m": {
+          "n": 21,
+          "mean_relational_accuracy": 0.3169642857142857,
+          "mean_lm_loss": 0.8587593530260381,
+          "mean_seconds": 4.459968719047581,
+          "max_allocated_vram_bytes": 153687040,
+          "max_reserved_vram_bytes": 171966464
+        },
+        "phase_ii_direct_x2_6m": {
+          "n": 21,
+          "mean_relational_accuracy": 0.27827380952380953,
+          "mean_lm_loss": 0.8782410873543649,
+          "mean_seconds": 4.431115442857065,
+          "max_allocated_vram_bytes": 163024896,
+          "max_reserved_vram_bytes": 176160768
+        },
+        "smaller_dense_5m": {
+          "n": 21,
+          "mean_relational_accuracy": 0.4010416666666667,
+          "mean_lm_loss": 0.7922434243595317,
+          "mean_seconds": 4.122660395238156,
+          "max_allocated_vram_bytes": 125584384,
+          "max_reserved_vram_bytes": 130023424
+        }
+      },
+      "timing_note": "Preliminary. Validation built autograd graphs."
+    },
+    "25.337M": {
+      "completed_rows": 84,
+      "modes": {
+        "H01_overlap16_cycle32_25m": {
+          "n": 21,
+          "mean_relational_accuracy": 0.27157738095238093,
+          "mean_lm_loss": 0.9110637818950982,
+          "mean_seconds": 29.973964552380842,
+          "max_allocated_vram_bytes": 440446464,
+          "max_reserved_vram_bytes": 494927872
+        },
+        "dense_parent_25m": {
+          "n": 21,
+          "mean_relational_accuracy": 0.2961309523809524,
+          "mean_lm_loss": 0.9174650592640752,
+          "mean_seconds": 24.496509509523744,
+          "max_allocated_vram_bytes": 436233216,
+          "max_reserved_vram_bytes": 515899392
+        },
+        "phase_ii_direct_x2_25m": {
+          "n": 21,
+          "mean_relational_accuracy": 0.2708333333333333,
+          "mean_lm_loss": 0.9146631573814721,
+          "mean_seconds": 26.263059404761883,
+          "max_allocated_vram_bytes": 432664576,
+          "max_reserved_vram_bytes": 494927872
+        },
+        "smaller_dense_19m": {
+          "n": 21,
+          "mean_relational_accuracy": 0.27827380952380953,
+          "mean_lm_loss": 0.914279489822331,
+          "mean_seconds": 22.646465266666684,
+          "max_allocated_vram_bytes": 346075136,
+          "max_reserved_vram_bytes": 381681664
+        }
+      },
+      "timing_note": "No-gradient periodic validation."
+    }
+  },
+  "interpretation": "Exploratory synthetic-task observations. Task templates and symbol alphabets recur across train and held-out structures, so capability claims and pooled accuracy are not qualified.",
+  "interaction_probes": {
+    "overlap_gradient_cosine": {
+      "rows": 21,
+      "mean": 0.8699251447024283,
+      "sd": 0.07606806823415602,
+      "min": 0.7009003727914069,
+      "max": 0.9733230639024807,
+      "scope": "867K only"
+    },
+    "relative_cross_hvp_to_gradient": {
+      "rows": 21,
+      "mean": 5.0490142090850485,
+      "sd": 1.6493628294111398,
+      "min": 3.523807202371714,
+      "max": 10.142437492460658,
+      "scope": "867K only"
+    }
+  },
+  "activation_correlation_25_337M": {
+    "H01_overlap16_cycle32_25m": {
+      "n": 21,
+      "mean_matrix_cosine": 0.6793529475083298,
+      "sd_matrix_cosine": 0.03718364881739335,
+      "mean_relative_frobenius_error": 0.9171847797118099
+    },
+    "phase_ii_direct_x2_25m": {
+      "n": 21,
+      "mean_matrix_cosine": 0.6866968462534362,
+      "sd_matrix_cosine": 0.049206157972825945,
+      "mean_relative_frobenius_error": 0.9085990237564224
+    }
+  },
+  "canonical_representation_files": {
+    "867K": "SYNAPSE_REPRESENTATIONS.jsonl",
+    "25.337M": "SYNAPSE_REPRESENTATIONS_25M_V2.jsonl",
+    "25.337M_activation_correlation": "SYNAPSE_ACTIVATION_CORRELATION_25M.jsonl",
+    "867K_fragment_gradient": "SYNAPSE_FRAGMENT_GRADIENTS_867K.jsonl",
+    "867K_cross_hessian": "SYNAPSE_CROSS_HESSIAN_867K_V2.jsonl"
+  }
+}

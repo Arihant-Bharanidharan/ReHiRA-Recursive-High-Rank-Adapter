@@ -1,0 +1,77 @@
+{
+  "stage": "867328 parameters only",
+  "tasks": [
+    "associative_recall",
+    "compositional_reasoning",
+    "graph_relationship",
+    "long_range_dependency",
+    "multi_hop",
+    "transitive_inference",
+    "variable_binding"
+  ],
+  "seeds": [
+    17,
+    37,
+    73
+  ],
+  "steps": 48,
+  "examples_per_job": 192,
+  "heldout_examples_per_task_seed": 64,
+  "mean_accuracy_by_mode": {
+    "H01_overlap16_cycle32": 0.2552083333333333,
+    "dense_867k": 0.24479166666666669,
+    "phase_ii_direct_x2": 0.25595238095238093,
+    "smaller_dense_673k": 0.25
+  },
+  "task_means": {
+    "associative_recall": {
+      "dense_867k": 0.125,
+      "smaller_dense_673k": 0.1875,
+      "phase_ii_direct_x2": 0.13541666666666666,
+      "H01_overlap16_cycle32": 0.13541666666666666
+    },
+    "compositional_reasoning": {
+      "dense_867k": 0.13020833333333334,
+      "smaller_dense_673k": 0.13020833333333334,
+      "phase_ii_direct_x2": 0.13020833333333334,
+      "H01_overlap16_cycle32": 0.13020833333333334
+    },
+    "graph_relationship": {
+      "dense_867k": 0.546875,
+      "smaller_dense_673k": 0.5208333333333334,
+      "phase_ii_direct_x2": 0.5625,
+      "H01_overlap16_cycle32": 0.5625
+    },
+    "long_range_dependency": {
+      "dense_867k": 0.14583333333333334,
+      "smaller_dense_673k": 0.13541666666666666,
+      "phase_ii_direct_x2": 0.15625,
+      "H01_overlap16_cycle32": 0.14583333333333334
+    },
+    "multi_hop": {
+      "dense_867k": 0.15625,
+      "smaller_dense_673k": 0.15625,
+      "phase_ii_direct_x2": 0.15625,
+      "H01_overlap16_cycle32": 0.16145833333333334
+    },
+    "transitive_inference": {
+      "dense_867k": 0.4947916666666667,
+      "smaller_dense_673k": 0.4947916666666667,
+      "phase_ii_direct_x2": 0.5364583333333334,
+      "H01_overlap16_cycle32": 0.5364583333333334
+    },
+    "variable_binding": {
+      "dense_867k": 0.11458333333333333,
+      "smaller_dense_673k": 0.125,
+      "phase_ii_direct_x2": 0.11458333333333333,
+      "H01_overlap16_cycle32": 0.11458333333333333
+    }
+  },
+  "limitations": [
+    "Short 48-step screening budget",
+    "Answer accuracy is near chance on most tasks",
+    "No activation CKA or Hessian interaction measurements yet",
+    "No 6.589M or 25.337M relational runs yet",
+    "Matched capability acceleration is not established"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "25.337M",
+  "reference": "dense parent",
+  "definition": "Feature correlation matrices from 512 sampled held-out token activations per layer. Matrix cosine and relative Frobenius error averaged over four FFN normalization layers.",
+  "results": {
+    "H01_overlap16_cycle32_25m": {
+      "n": 21,
+      "mean_matrix_cosine": 0.6793529475083298,
+      "sd_matrix_cosine": 0.03718364881739335,
+      "mean_relative_frobenius_error": 0.9171847797118099
+    },
+    "phase_ii_direct_x2_25m": {
+      "n": 21,
+      "mean_matrix_cosine": 0.6866968462534362,
+      "sd_matrix_cosine": 0.049206157972825945,
+      "mean_relative_frobenius_error": 0.9085990237564224
+    }
+  }
+}

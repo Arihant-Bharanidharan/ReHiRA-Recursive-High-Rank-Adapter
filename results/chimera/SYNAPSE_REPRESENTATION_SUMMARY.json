@@ -1,0 +1,81 @@
+{
+  "stage": "867K",
+  "n_pairs_per_alternative": {
+    "smaller_dense_673k": 21,
+    "phase_ii_direct_x2": 21,
+    "H01_overlap16_cycle32": 21
+  },
+  "overall": {
+    "smaller_dense_673k": {
+      "mean_CKA": 0.6901449861345657,
+      "sd_CKA": 0.059574048947230056,
+      "min_CKA": 0.601861701069133,
+      "max_CKA": 0.8030604394530423,
+      "mean_effective_update_rank": 67.1274682701668,
+      "effective_rank_span": [
+        60.29436350362669,
+        72.35816645952545
+      ]
+    },
+    "phase_ii_direct_x2": {
+      "mean_CKA": 0.9538068386594456,
+      "sd_CKA": 0.016348862133276455,
+      "min_CKA": 0.9139338381891908,
+      "max_CKA": 0.9700447045656864,
+      "mean_effective_update_rank": 75.90874833455608,
+      "effective_rank_span": [
+        71.11886204912194,
+        80.3385120303325
+      ]
+    },
+    "H01_overlap16_cycle32": {
+      "mean_CKA": 0.9553389790893217,
+      "sd_CKA": 0.015818165669139142,
+      "min_CKA": 0.9160668477591472,
+      "max_CKA": 0.9700571806610141,
+      "mean_effective_update_rank": 75.82547979958659,
+      "effective_rank_span": [
+        70.9886105761775,
+        80.33233436173578
+      ]
+    }
+  },
+  "by_task": {
+    "associative_recall": {
+      "smaller_dense_673k": 0.6811952723727998,
+      "phase_ii_direct_x2": 0.9536153526094825,
+      "H01_overlap16_cycle32": 0.9548537838151697
+    },
+    "compositional_reasoning": {
+      "smaller_dense_673k": 0.719900552365987,
+      "phase_ii_direct_x2": 0.9377153274712858,
+      "H01_overlap16_cycle32": 0.9396589992424329
+    },
+    "graph_relationship": {
+      "smaller_dense_673k": 0.6341834573395425,
+      "phase_ii_direct_x2": 0.9628571578885338,
+      "H01_overlap16_cycle32": 0.9642661540417867
+    },
+    "long_range_dependency": {
+      "smaller_dense_673k": 0.761570511895409,
+      "phase_ii_direct_x2": 0.9357810135797253,
+      "H01_overlap16_cycle32": 0.9381572211510562
+    },
+    "multi_hop": {
+      "smaller_dense_673k": 0.648641221296351,
+      "phase_ii_direct_x2": 0.9611830910705024,
+      "H01_overlap16_cycle32": 0.9624228944847693
+    },
+    "transitive_inference": {
+      "smaller_dense_673k": 0.64148589809152,
+      "phase_ii_direct_x2": 0.9618650653813933,
+      "H01_overlap16_cycle32": 0.9628488421624863
+    },
+    "variable_binding": {
+      "smaller_dense_673k": 0.7440379895803504,
+      "phase_ii_direct_x2": 0.9636308626151963,
+      "H01_overlap16_cycle32": 0.9651649587275513
+    }
+  },
+  "method": "Linear CKA on 512 sampled held-out token activations per Transformer FFN normalization layer; FP64 Gram matrices. Update effective rank uses FP64 SVD of reconstructed parent FFN input projection deltas."
+}
