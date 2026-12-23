@@ -1,0 +1,152 @@
+[
+  {
+    "candidate": "nonoverlap_square",
+    "description": "balanced non-overlapping hidden blocks",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.2681696946434135,
+    "mean_equal_token_speedup": 0.7999316872556378,
+    "mean_flop_fraction": 0.25,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "overlap_square",
+    "description": "normalized overlapping hidden blocks",
+    "screen_status": "PASS",
+    "mean_relative_degradation": 0.1369019135672207,
+    "mean_equal_token_speedup": 0.7269418198937757,
+    "mean_flop_fraction": 0.625,
+    "classification": "SCREEN_PASS",
+    "reason": "screen pass"
+  },
+  {
+    "candidate": "recursive_square",
+    "description": "two-level block schedule",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.2681696946434135,
+    "mean_equal_token_speedup": 1.0288591912603249,
+    "mean_flop_fraction": 0.25,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "adaptive_geometry",
+    "description": "unequal blocks selected by magnitude",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.2275968173846886,
+    "mean_equal_token_speedup": 0.6251839575424434,
+    "mean_flop_fraction": 0.125,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "hessian_guided",
+    "description": "curvature-proxy block selection",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.2275968173846886,
+    "mean_equal_token_speedup": 0.9377953115546039,
+    "mean_flop_fraction": 0.125,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "gradient_correlation",
+    "description": "gradient-correlation block selection",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.2665090772659883,
+    "mean_equal_token_speedup": 0.7913657814768239,
+    "mean_flop_fraction": 0.25,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "cached_boundary",
+    "description": "stale parent boundary cache",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.2681696946434135,
+    "mean_equal_token_speedup": 0.7113490225058254,
+    "mean_flop_fraction": 0.25,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "synthetic_boundary",
+    "description": "surrogate boundary update",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.2681696946434135,
+    "mean_equal_token_speedup": 0.8122512763687159,
+    "mean_flop_fraction": 0.25,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "adaptive_interaction",
+    "description": "two active blocks chosen by magnitude",
+    "screen_status": "PASS",
+    "mean_relative_degradation": 0.17444120285786494,
+    "mean_equal_token_speedup": 0.5204485475806743,
+    "mean_flop_fraction": 0.5,
+    "classification": "SCREEN_PASS",
+    "reason": "screen pass"
+  },
+  {
+    "candidate": "periodic_reconciliation",
+    "description": "local updates with periodic dense reconciliation",
+    "screen_status": "PASS",
+    "mean_relative_degradation": 0.18746639541025475,
+    "mean_equal_token_speedup": 0.6895139874209025,
+    "mean_flop_fraction": 0.4375,
+    "classification": "SCREEN_PASS",
+    "reason": "screen pass"
+  },
+  {
+    "candidate": "consensus_optimization",
+    "description": "all local proposals integrated into one parent",
+    "screen_status": "PASS",
+    "mean_relative_degradation": 0.029347107836528014,
+    "mean_equal_token_speedup": 0.2289713103804293,
+    "mean_flop_fraction": 1.0,
+    "classification": "SCREEN_PASS",
+    "reason": "screen pass"
+  },
+  {
+    "candidate": "recursive_hadamard",
+    "description": "Hadamard residual correction at reconciliation",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.20383132976124632,
+    "mean_equal_token_speedup": 0.872015496111462,
+    "mean_flop_fraction": 0.25,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "additive_multiplicative",
+    "description": "additive plus multiplicative residual integration",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.26739935334942927,
+    "mean_equal_token_speedup": 0.764667739669708,
+    "mean_flop_fraction": 0.25,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "dynamic_sparse_dense",
+    "description": "masked updates with dense parent state",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.3222573677090419,
+    "mean_equal_token_speedup": 0.706056784389082,
+    "mean_flop_fraction": 0.25,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  },
+  {
+    "candidate": "hardware_aware",
+    "description": "packed active block scheduling",
+    "screen_status": "REJECT",
+    "mean_relative_degradation": 0.2681696946434135,
+    "mean_equal_token_speedup": 1.0135689193485335,
+    "mean_flop_fraction": 0.25,
+    "classification": "ALTERNATIVE_FAILURE",
+    "reason": "quality or architecture gate"
+  }
+]

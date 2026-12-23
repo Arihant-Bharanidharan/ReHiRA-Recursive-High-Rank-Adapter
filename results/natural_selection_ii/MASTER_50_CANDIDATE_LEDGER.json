@@ -1,0 +1,513 @@
+{
+  "incumbent": "Phase II core",
+  "generation_1": {
+    "count": 15,
+    "evidence": "results/natural_selection/TOURNAMENT.json",
+    "benchmark": "controlled MLP, generation-specific settings",
+    "qualification": "exploratory only"
+  },
+  "generation_2": {
+    "count": 15,
+    "evidence": "results/natural_selection_ii/SECOND_GENERATION.json",
+    "benchmark": "linear-system screen",
+    "qualification": "unqualified; hand-assigned FLOP fractions are invalid workload measurements"
+  },
+  "generation_3": {
+    "count": 20,
+    "names": [
+      "Monarch structured matrices",
+      "Block Tensor-Train",
+      "SCAFFOLD control variates",
+      "Block Kaczmarz projection",
+      "Schur complement correction",
+      "Strassen multiplication",
+      "Winograd multiplication",
+      "Householder transformations",
+      "Cayley transformations",
+      "Wavelet decomposition",
+      "Multilevel Monte Carlo gradient estimation",
+      "Chebyshev acceleration",
+      "Anderson acceleration",
+      "Krylov subspace correction",
+      "K-FAC preconditioning",
+      "Shampoo preconditioning",
+      "Extragradient optimisation",
+      "Bregman proximal optimisation",
+      "Graph Laplacian reconciliation",
+      "Douglas-Rachford operator splitting"
+    ],
+    "status": "PROVISIONAL_COMMON_MLP_SCREEN_EXECUTED",
+    "evidence": "results/colosseum/common_arena_generations_2_3.json",
+    "caveat": "operator-family prototypes, not faithful implementations of every named publication"
+  },
+  "common_benchmark": "PROVISIONAL 16-32-8 MLP, 105 runs, three seeds for 35 generation-2/3 operators. Generation-1 and Phase-II baselines not yet run under this common protocol.",
+  "transformer_screening": "NOT_RUN",
+  "cuda": "ISOLATED_INSTALL_IN_PROGRESS_OR_BLOCKED",
+  "champion": "Phase II core",
+  "phase_vii": "NOT_AUTHORIZED_PENDING_QUALIFICATION",
+  "cuda_tournament_addendum": {
+    "generated_at_utc": "2026-12-22",
+    "candidate_count": 50,
+    "candidate_entries": [
+      {
+        "generation": 1,
+        "generation_index": 1,
+        "candidate": "nonoverlap_square",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 2,
+        "candidate": "overlap_square",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 3,
+        "candidate": "recursive_square",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 4,
+        "candidate": "adaptive_geometry",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 5,
+        "candidate": "hessian_guided",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 6,
+        "candidate": "gradient_correlation",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 7,
+        "candidate": "cached_boundary",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 8,
+        "candidate": "synthetic_boundary",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 9,
+        "candidate": "adaptive_interaction",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 10,
+        "candidate": "periodic_reconciliation",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 11,
+        "candidate": "consensus_optimization",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 12,
+        "candidate": "recursive_hadamard",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 13,
+        "candidate": "additive_multiplicative",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 14,
+        "candidate": "dynamic_sparse_dense",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 1,
+        "generation_index": 15,
+        "candidate": "hardware_aware",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 1,
+        "candidate": "shira_sparse",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 2,
+        "candidate": "dynamic_shira",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 3,
+        "candidate": "bhra",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 4,
+        "candidate": "kronecker",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 5,
+        "candidate": "butterfly",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 6,
+        "candidate": "circulant",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 7,
+        "candidate": "multigrid",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 8,
+        "candidate": "schwarz",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 9,
+        "candidate": "admm",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 10,
+        "candidate": "random_masks",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 11,
+        "candidate": "error_feedback",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 12,
+        "candidate": "delayed_gradient",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 13,
+        "candidate": "reversible",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 14,
+        "candidate": "adaptive_frequency",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 2,
+        "generation_index": 15,
+        "candidate": "hierarchical",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 1,
+        "candidate": "monarch",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 2,
+        "candidate": "tensor_train",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 3,
+        "candidate": "scaffold",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 4,
+        "candidate": "block_kaczmarz",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 5,
+        "candidate": "schur",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 6,
+        "candidate": "strassen",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 7,
+        "candidate": "winograd",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 8,
+        "candidate": "householder",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 9,
+        "candidate": "cayley",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 10,
+        "candidate": "wavelet",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 11,
+        "candidate": "mlmc",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 12,
+        "candidate": "chebyshev",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 13,
+        "candidate": "anderson",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 14,
+        "candidate": "krylov",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 15,
+        "candidate": "kfac",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 16,
+        "candidate": "shampoo",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 17,
+        "candidate": "extragradient",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 18,
+        "candidate": "bregman",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 19,
+        "candidate": "graph_laplacian",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      },
+      {
+        "generation": 3,
+        "generation_index": 20,
+        "candidate": "douglas_rachford",
+        "prototype_source": "experiments/natural_selection/common_arena.py",
+        "prototype_fidelity": "NOT_QUALIFIED",
+        "transformer_run": "NOT_RUN",
+        "reason": "Existing common-arena implementation is an MLP gradient-transform prototype, not a faithful implementation of this mechanism on the Transformer parent."
+      }
+    ],
+    "actual_phase2_gpu_experiments": {
+      "stage1": "results/colosseum/cuda_phase2_variants.jsonl",
+      "stage2": "results/colosseum/cuda_stage2_6_6m.jsonl",
+      "stage3": "results/colosseum/cuda_stage3_25m.jsonl",
+      "matched_quality": "results/colosseum/cuda_stage3_matched_quality.jsonl"
+    },
+    "conclusion": "The GPU runs qualify protected Phase II modes at three scales but do not complete the 50-candidate arena. All five 25.34M modes were slower than dense at matched quality. Phase II remains incumbent and Phase VII remains blocked.",
+    "rank_correction": "Initial inline Stage 2 effective-rank values are invalid. Corrected FP64 retest rows are in results/colosseum/cuda_rank_retest.jsonl and are the values used in CUDA_TOURNAMENT_SUMMARY.json.",
+    "superseded_scale_probe": "A preserved 5,117,056-parameter d=320 pass is not counted as Stage 2. The requested scale continuation used d=364 at 6,589,384 parameters."
+  }
+}

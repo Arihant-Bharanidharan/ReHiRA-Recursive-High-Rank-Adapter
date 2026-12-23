@@ -1,0 +1,276 @@
+{
+  "leaderboard": [
+    {
+      "generation": 1,
+      "candidate": "nonoverlap_square",
+      "description": "balanced non-overlapping hidden blocks",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 0.7999316872556378,
+      "mean_flop_fraction": 0.25,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "overlap_square",
+      "description": "normalized overlapping hidden blocks",
+      "screen_status": "PASS",
+      "mean_relative_degradation": 0.1369019135672207,
+      "mean_equal_token_speedup": 0.7269418198937757,
+      "mean_flop_fraction": 0.625,
+      "classification": "SCREEN_PASS",
+      "reason": "screen pass"
+    },
+    {
+      "generation": 1,
+      "candidate": "recursive_square",
+      "description": "two-level block schedule",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 1.0288591912603249,
+      "mean_flop_fraction": 0.25,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "adaptive_geometry",
+      "description": "unequal blocks selected by magnitude",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.2275968173846886,
+      "mean_equal_token_speedup": 0.6251839575424434,
+      "mean_flop_fraction": 0.125,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "hessian_guided",
+      "description": "curvature-proxy block selection",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.2275968173846886,
+      "mean_equal_token_speedup": 0.9377953115546039,
+      "mean_flop_fraction": 0.125,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "gradient_correlation",
+      "description": "gradient-correlation block selection",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.2665090772659883,
+      "mean_equal_token_speedup": 0.7913657814768239,
+      "mean_flop_fraction": 0.25,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "cached_boundary",
+      "description": "stale parent boundary cache",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 0.7113490225058254,
+      "mean_flop_fraction": 0.25,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "synthetic_boundary",
+      "description": "surrogate boundary update",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 0.8122512763687159,
+      "mean_flop_fraction": 0.25,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "adaptive_interaction",
+      "description": "two active blocks chosen by magnitude",
+      "screen_status": "PASS",
+      "mean_relative_degradation": 0.17444120285786494,
+      "mean_equal_token_speedup": 0.5204485475806743,
+      "mean_flop_fraction": 0.5,
+      "classification": "SCREEN_PASS",
+      "reason": "screen pass"
+    },
+    {
+      "generation": 1,
+      "candidate": "periodic_reconciliation",
+      "description": "local updates with periodic dense reconciliation",
+      "screen_status": "PASS",
+      "mean_relative_degradation": 0.18746639541025475,
+      "mean_equal_token_speedup": 0.6895139874209025,
+      "mean_flop_fraction": 0.4375,
+      "classification": "SCREEN_PASS",
+      "reason": "screen pass"
+    },
+    {
+      "generation": 1,
+      "candidate": "consensus_optimization",
+      "description": "all local proposals integrated into one parent",
+      "screen_status": "PASS",
+      "mean_relative_degradation": 0.029347107836528014,
+      "mean_equal_token_speedup": 0.2289713103804293,
+      "mean_flop_fraction": 1.0,
+      "classification": "SCREEN_PASS",
+      "reason": "screen pass"
+    },
+    {
+      "generation": 1,
+      "candidate": "recursive_hadamard",
+      "description": "Hadamard residual correction at reconciliation",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.20383132976124632,
+      "mean_equal_token_speedup": 0.872015496111462,
+      "mean_flop_fraction": 0.25,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "additive_multiplicative",
+      "description": "additive plus multiplicative residual integration",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.26739935334942927,
+      "mean_equal_token_speedup": 0.764667739669708,
+      "mean_flop_fraction": 0.25,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "dynamic_sparse_dense",
+      "description": "masked updates with dense parent state",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.3222573677090419,
+      "mean_equal_token_speedup": 0.706056784389082,
+      "mean_flop_fraction": 0.25,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 1,
+      "candidate": "hardware_aware",
+      "description": "packed active block scheduling",
+      "screen_status": "REJECT",
+      "mean_relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 1.0135689193485335,
+      "mean_flop_fraction": 0.25,
+      "classification": "ALTERNATIVE_FAILURE",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "generation": 2,
+      "candidate": "shira_sparse",
+      "status": "ALTERNATIVE_FAILURE",
+      "relative_degradation": 0.28459833724696676,
+      "mean_flop_fraction": 0.25
+    },
+    {
+      "generation": 2,
+      "candidate": "dynamic_shira",
+      "status": "PASS",
+      "relative_degradation": 0.031031900485478697,
+      "mean_flop_fraction": 0.3499999999999999
+    },
+    {
+      "generation": 2,
+      "candidate": "bhra_block_hadamard",
+      "status": "PASS",
+      "relative_degradation": 0.015303919198676427,
+      "mean_flop_fraction": 1.0
+    },
+    {
+      "generation": 2,
+      "candidate": "kronecker_full_rank",
+      "status": "PASS",
+      "relative_degradation": 0.10505522809235956,
+      "mean_flop_fraction": 0.8000000000000002
+    },
+    {
+      "generation": 2,
+      "candidate": "butterfly_structured",
+      "status": "PASS",
+      "relative_degradation": 0.06447853837508795,
+      "mean_flop_fraction": 0.5
+    },
+    {
+      "generation": 2,
+      "candidate": "circulant_update",
+      "status": "ALTERNATIVE_FAILURE",
+      "relative_degradation": 0.4748911716347735,
+      "mean_flop_fraction": 0.3
+    },
+    {
+      "generation": 2,
+      "candidate": "multigrid_reconcile",
+      "status": "PASS",
+      "relative_degradation": -0.0020556634246825154,
+      "mean_flop_fraction": 0.8000000000000002
+    },
+    {
+      "generation": 2,
+      "candidate": "schwarz_overlap",
+      "status": "PASS",
+      "relative_degradation": -0.03860253827945844,
+      "mean_flop_fraction": 1.1
+    },
+    {
+      "generation": 2,
+      "candidate": "admm_consensus",
+      "status": "PASS",
+      "relative_degradation": 0.014050559920605851,
+      "mean_flop_fraction": 1.2
+    },
+    {
+      "generation": 2,
+      "candidate": "random_full_rank_masks",
+      "status": "PASS",
+      "relative_degradation": 0.09193465211446698,
+      "mean_flop_fraction": 0.5
+    },
+    {
+      "generation": 2,
+      "candidate": "error_feedback",
+      "status": "PASS",
+      "relative_degradation": 0.00043682018344585555,
+      "mean_flop_fraction": 0.6999999999999998
+    },
+    {
+      "generation": 2,
+      "candidate": "delayed_gradient",
+      "status": "PASS",
+      "relative_degradation": 0.17389783775498446,
+      "mean_flop_fraction": 0.5
+    },
+    {
+      "generation": 2,
+      "candidate": "reversible_activation",
+      "status": "PASS",
+      "relative_degradation": 0.0,
+      "mean_flop_fraction": 1.0
+    },
+    {
+      "generation": 2,
+      "candidate": "adaptive_frequency",
+      "status": "PASS",
+      "relative_degradation": 0.16191465205083078,
+      "mean_flop_fraction": 0.5
+    },
+    {
+      "generation": 2,
+      "candidate": "hierarchical_interaction",
+      "status": "PASS",
+      "relative_degradation": -0.020989363150638558,
+      "mean_flop_fraction": 0.6
+    }
+  ],
+  "incumbent": "phase2_core",
+  "champion": "phase2_core"
+}

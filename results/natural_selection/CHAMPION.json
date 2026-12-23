@@ -1,0 +1,7 @@
+{
+  "champion": "phase2_core",
+  "implementation": "experiments/convergence/serial.py",
+  "sha256": "be11bbd054ca5b4c5faf145c82884c4f001b1297c65f460b97c55a5fde43b882",
+  "immutable_reference": true,
+  "reason": "No finalist achieved reproducible matched-quality acceleration"
+}

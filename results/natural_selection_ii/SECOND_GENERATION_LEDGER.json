@@ -1,0 +1,24 @@
+{
+  "candidates": [
+    {"name":"SHiRA-inspired sparse high-rank fragmentation","published_basis":"Pan et al., NeurIPS 2024 SHiRA","screen":"shira_sparse"},
+    {"name":"Dynamic SHiRA fragmentation","published_basis":"dynamic sparse mask alternative","screen":"dynamic_shira"},
+    {"name":"BHRA-inspired fragmentation","published_basis":"Block Hadamard high-rank adaptation","screen":"bhra_block_hadamard"},
+    {"name":"Kronecker-structured update","published_basis":"separable matrix structure","screen":"kronecker_full_rank"},
+    {"name":"Butterfly-structured transformation","published_basis":"Dao et al. ICML 2019 butterfly factorization","screen":"butterfly_structured"},
+    {"name":"Block-circulant update","published_basis":"circulant convolution structure","screen":"circulant_update"},
+    {"name":"Multigrid reconciliation","published_basis":"coarse-to-fine residual correction","screen":"multigrid_reconcile"},
+    {"name":"Schwarz domain decomposition","published_basis":"overlapping domain decomposition","screen":"schwarz_overlap"},
+    {"name":"ADMM weight integration","published_basis":"consensus constrained optimization","screen":"admm_consensus"},
+    {"name":"Randomized full-rank sparse masks","published_basis":"rotating coordinate masks","screen":"random_full_rank_masks"},
+    {"name":"Error feedback","published_basis":"residual accumulation for omitted updates","screen":"error_feedback"},
+    {"name":"Delayed gradient","published_basis":"bounded-staleness gradient update","screen":"delayed_gradient"},
+    {"name":"Reversible activation","published_basis":"reversible residual computation","screen":"reversible_activation"},
+    {"name":"Adaptive computation frequency","published_basis":"importance weighted update schedule","screen":"adaptive_frequency"},
+    {"name":"Hierarchical interaction approximation","published_basis":"structured coarse cross-block correction","screen":"hierarchical_interaction"}
+  ],
+  "runtime": {"torch":"2.6.0+cpu","cuda":false,"mx450_visible":true},
+  "benchmark_scope":"exploratory linear-system screen only. The recorded flops_relative values were hand-assigned mechanism labels rather than operation counters and are invalid as workload measurements. No established MLP or Transformer qualification was executed.",
+  "screening_status":"UNQUALIFIED",
+  "transformer_screening":"NOT_RUN",
+  "champion":"Phase II core"
+}
