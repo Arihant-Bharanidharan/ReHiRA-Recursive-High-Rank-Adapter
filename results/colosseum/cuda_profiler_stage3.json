@@ -1,0 +1,5708 @@
+[
+  {
+    "candidate": "dense_parent",
+    "d": 720,
+    "x": 1,
+    "steps": 2,
+    "profiled_tokens": 512,
+    "profiler_flops_sum": 102676561920,
+    "events": [
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 90490.09999999963,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 86087.20000000019,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 10177.500000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 8971.000000001863,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4742.700000000186,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 6381.899999999441,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 3565.399999999441,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            2880,
+            720
+          ],
+          [
+            2880
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 6862.600000000559,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2880
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            2880
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 3854.5999999996275,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 5561.799999999814,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            256,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 16986931200,
+        "cpu_time_total_us": 3484.500000002794,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 2,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2366.0999999996275,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 1396.7000000001863,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: AddmmBackward0",
+        "calls": 26,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 62695.00000000093,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256,
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2996.100000000559,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            256,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 377487360,
+        "cpu_time_total_us": 1705.5,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: MmBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 9766.0,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "MmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 8653.799999999814,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            2880,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 16986931200,
+        "cpu_time_total_us": 10831.500000001863,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            2880
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 1359.0999999986961,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2880
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 17192.0,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 6905.100000000559,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1164.5999999996275,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1414.5,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 36793.09999999963,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 35783.400000001304,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 35071.300000000745,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 26685.0,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 8759.799999999814,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ],
+          [
+            2160,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1622.4999999990687,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1097.4000000003725,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2203.7000000001863,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 603.7999999998137,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 3280.100000000559,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2962.600000000559,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1050.4000000013039,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2447.399999999441,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 973.4000000003725,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2880,
+            720
+          ],
+          [
+            2880
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2111.699999999255,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2880
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2880
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 537.6000000005588,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1533.3999999994412,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            512,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 599.7000000001863,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 1,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 631.1000000005588,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 1,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 210.09999999962747,
+        "cuda_time_total_us": null
+      }
+    ],
+    "profiler": "torch.profiler with_flops=True",
+    "device": "NVIDIA GeForce MX450",
+    "note": "profile-only pass; do not use these runtimes"
+  },
+  {
+    "candidate": "mean_x2",
+    "d": 720,
+    "x": 2,
+    "steps": 2,
+    "profiled_tokens": 512,
+    "profiler_flops_sum": 77196165120,
+    "events": [
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4387.699999999953,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1526.9999999998836,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 6284.300000000047,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 5791.400000000023,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2291.3000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4776.199999999837,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1625.5000000002328,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            1440,
+            720
+          ],
+          [
+            1440
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4848.599999999977,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            1440
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            1440
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 4246732800,
+        "cpu_time_total_us": 1823.6999999999534,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            1440
+          ],
+          [
+            1440,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 3528.3000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            256,
+            1440
+          ],
+          [
+            1440,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 2833.6999999999534,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 2,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2081.2000000001863,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 653.3999999999069,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: AddmmBackward0",
+        "calls": 26,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 68450.69999999995,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256,
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2425.100000000093,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            256,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 377487360,
+        "cpu_time_total_us": 783.4999999998836,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: MmBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 20470.299999999814,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "MmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 19725.600000000326,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            1440,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 2546.999999999767,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            1440
+          ]
+        ],
+        "profiler_flops": 4246732800,
+        "cpu_time_total_us": 1398.4000000001397,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            1440
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 8229.199999999604,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 25301.199999999837,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1796.2000000000698,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1181.1999999999534,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 31995.5,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 31134.300000000047,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 30667.59999999986,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 9590.000000000116,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 22826.500000000116,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ],
+          [
+            2160,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1336.4000000001397,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 912.4999999998836,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2186.8000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 629.2999999998137,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2813.399999999907,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2534.1999999999534,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1004.0,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2151.8000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 809.4000000001397,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2880,
+            720
+          ],
+          [
+            2880
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1955.6999999999534,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2880
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2880
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 521.2000000004191,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1144.6000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            512,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 421.5,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 1,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 536.3000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 1,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 164.0,
+        "cuda_time_total_us": null
+      }
+    ],
+    "profiler": "torch.profiler with_flops=True",
+    "device": "NVIDIA GeForce MX450",
+    "note": "profile-only pass; do not use these runtimes"
+  },
+  {
+    "candidate": "variance_x2",
+    "d": 720,
+    "x": 2,
+    "steps": 2,
+    "profiled_tokens": 512,
+    "profiler_flops_sum": 77196165120,
+    "events": [
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4407.300000000279,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1452.2999999998137,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 5687.300000000163,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 5206.200000000303,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2027.3999999999069,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4217.199999999837,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1553.8000000002794,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            1440,
+            720
+          ],
+          [
+            1440
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4187.60000000021,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            1440
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            1440
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 4246732800,
+        "cpu_time_total_us": 1387.9000000002561,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            1440
+          ],
+          [
+            1440,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2585.0999999999767,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            256,
+            1440
+          ],
+          [
+            1440,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 2525.0,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 2,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1037.0999999999767,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 307.5999999999767,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: AddmmBackward0",
+        "calls": 26,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 68519.90000000026,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256,
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2555.29999999993,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            256,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 377487360,
+        "cpu_time_total_us": 858.5000000001164,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: MmBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 9936.299999999697,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "MmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 9016.899999999907,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            1440,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 3112.5999999998603,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            1440
+          ]
+        ],
+        "profiler_flops": 4246732800,
+        "cpu_time_total_us": 1575.5999999999767,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            1440
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 25433.900000000605,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 24445.500000000116,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1671.8999999999069,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1337.0999999999767,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 35093.30000000028,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 34134.60000000021,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 33426.099999999744,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 11580.400000000373,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 6988.199999999721,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ],
+          [
+            2160,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1412.6000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 777.2000000001863,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1551.5999999998603,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 485.39999999967404,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2553.100000000326,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2362.600000000093,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 851.4999999997672,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1648.0000000002328,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 504.80000000004657,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2880,
+            720
+          ],
+          [
+            2880
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1777.5,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2880
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2880
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 778.9000000001397,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1052.0999999998603,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            512,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 361.10000000032596,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 1,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1094.1000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 1,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 327.0999999998603,
+        "cuda_time_total_us": null
+      }
+    ],
+    "profiler": "torch.profiler with_flops=True",
+    "device": "NVIDIA GeForce MX450",
+    "note": "profile-only pass; do not use these runtimes"
+  },
+  {
+    "candidate": "correct_x2",
+    "d": 720,
+    "x": 2,
+    "steps": 2,
+    "profiled_tokens": 512,
+    "profiler_flops_sum": 77196165120,
+    "events": [
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4824.699999999953,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1638.6000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 6021.000000000058,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 5524.90000000014,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2205.4000000000233,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4317.900000000023,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1498.299999999872,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            1440,
+            720
+          ],
+          [
+            1440
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4077.800000000105,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            1440
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            1440
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 4246732800,
+        "cpu_time_total_us": 1339.1000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            1440
+          ],
+          [
+            1440,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2687.500000000233,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            256,
+            1440
+          ],
+          [
+            1440,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 3052.7000000003027,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 2,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 862.5999999998603,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 272.19999999995343,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: AddmmBackward0",
+        "calls": 26,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 57006.69999999972,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256,
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 997.8000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            256,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 377487360,
+        "cpu_time_total_us": 380.9000000000233,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: MmBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 7817.59999999986,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "MmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 7074.09999999986,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            1440,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 2658.2999999998137,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            1440
+          ]
+        ],
+        "profiler_flops": 4246732800,
+        "cpu_time_total_us": 1325.800000000163,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            1440
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 10854.500000000233,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 23658.199999999837,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1490.5,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1272.2000000000698,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 23444.300000000047,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 22176.100000000093,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 21294.400000000023,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 11159.800000000047,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 9900.199999999953,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ],
+          [
+            2160,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1979.5,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1571.7999999999302,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1954.8999999999069,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 526.100000000326,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2718.299999999581,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2419.7000000001863,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1052.3000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2818.100000000093,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 731.0,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2880,
+            720
+          ],
+          [
+            2880
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1774.3000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2880
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2880
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 511.70000000018626,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1227.2999999998137,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            512,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 444.99999999976717,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 1,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 665.1000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 1,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 211.80000000004657,
+        "cuda_time_total_us": null
+      }
+    ],
+    "profiler": "torch.profiler with_flops=True",
+    "device": "NVIDIA GeForce MX450",
+    "note": "profile-only pass; do not use these runtimes"
+  },
+  {
+    "candidate": "direct_x2",
+    "d": 720,
+    "x": 2,
+    "steps": 2,
+    "profiled_tokens": 512,
+    "profiler_flops_sum": 77196165120,
+    "events": [
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4443.799999999988,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1587.5999999999767,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 5374.199999999895,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4900.000000000058,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1898.7000000000116,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 4390.799999999988,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1612.6000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            1440,
+            720
+          ],
+          [
+            1440
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 5664.600000000035,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            1440
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            1440
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 4246732800,
+        "cpu_time_total_us": 1917.4000000000815,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            1440
+          ],
+          [
+            1440,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 3000.399999999907,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            256,
+            1440
+          ],
+          [
+            1440,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 2364.1999999999534,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 2,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1018.2999999999884,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 317.5,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: AddmmBackward0",
+        "calls": 26,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 75165.29999999976,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256,
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1628.0000000000582,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            256,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 377487360,
+        "cpu_time_total_us": 617.9999999999418,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: MmBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 18519.89999999979,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "MmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 17856.199999999837,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            1440,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 2071.899999999907,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            1440
+          ]
+        ],
+        "profiler_flops": 4246732800,
+        "cpu_time_total_us": 1063.0,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            1440
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 7052.700000000128,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 20051.500000000175,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1217.100000000035,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            720,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 1020.0000000001164,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 30317.200000000186,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 29259.099999999977,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 28519.59999999986,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 21695.900000000023,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 38714.80000000005,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ],
+          [
+            2160,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 1413.699999999837,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 8,
+        "input_shapes": [
+          [
+            2160,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 31645.599999999977,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1519.8999999999069,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 446.90000000037253,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2284.500000000233,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2107.7000000001863,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 854.6000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1684.1999999999534,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 561.6999999999534,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2880,
+            720
+          ],
+          [
+            2880
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1511.9000000001397,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2880
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2880
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 419.80000000004657,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1145.3000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            512,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 344.80000000004657,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 1,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 450.10000000009313,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 1,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 137.39999999990687,
+        "cuda_time_total_us": null
+      }
+    ],
+    "profiler": "torch.profiler with_flops=True",
+    "device": "NVIDIA GeForce MX450",
+    "note": "profile-only pass; do not use these runtimes"
+  },
+  {
+    "candidate": "uneven_x2",
+    "d": 720,
+    "x": 2,
+    "steps": 2,
+    "profiled_tokens": 512,
+    "profiler_flops_sum": 77196165120,
+    "events": [
+      {
+        "operator": "aten::linear",
+        "calls": 12,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 5683.300000000163,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 12,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 9555148800,
+        "cpu_time_total_us": 1958.0000000002328,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 6079.800000000047,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 5580.399999999907,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2081.3999999997905,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 12,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 8289.299999999814,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 12,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 3185049600,
+        "cpu_time_total_us": 3127.2999999998137,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 4,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2894.8000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 20,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            720
+          ]
+        ],
+        "profiler_flops": 5308416000,
+        "cpu_time_total_us": 5094.499999999884,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 2,
+        "input_shapes": [
+          [
+            4,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1509.6000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 681.4000000000233,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: AddmmBackward0",
+        "calls": 26,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 125172.00000000047,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 2,
+        "input_shapes": [
+          [
+            256,
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2219.3000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            256,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 377487360,
+        "cpu_time_total_us": 714.4000000000233,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: MmBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 21970.500000000116,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "MmBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 20983.700000000303,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            720,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 4246732800,
+        "cpu_time_total_us": 3499.9000000001397,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 12,
+        "input_shapes": [
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 43344.00000000035,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 22671.699999999837,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "ScaledDotProductEfficientAttentionBackward0",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 21562.70000000042,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [],
+          [
+            4,
+            4,
+            64,
+            180
+          ],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 20756.40000000014,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_backward",
+        "calls": 8,
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [
+            4,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            4,
+            4,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 12237.500000000233,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "AddmmBackward0",
+        "calls": 12,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 69239.99999999942,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            256,
+            2160
+          ],
+          [
+            2160,
+            720
+          ]
+        ],
+        "profiler_flops": 12740198400,
+        "cpu_time_total_us": 2624.29999999993,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 16,
+        "input_shapes": [
+          [
+            2160,
+            256
+          ],
+          [
+            256,
+            720
+          ]
+        ],
+        "profiler_flops": 12740198400,
+        "cpu_time_total_us": 17237.899999999558,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 4,
+        "input_shapes": [
+          [
+            4,
+            64,
+            2160
+          ],
+          [
+            2160,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1318.5,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            256,
+            720
+          ],
+          [
+            720,
+            2160
+          ]
+        ],
+        "profiler_flops": 3185049600,
+        "cpu_time_total_us": 820.8000000002794,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2160,
+            720
+          ],
+          [
+            2160
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2196.8000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2160
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2160
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 6370099200,
+        "cpu_time_total_us": 710.0,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::scaled_dot_product_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2488.2999999998137,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_scaled_dot_product_efficient_attention",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [
+            8,
+            4,
+            64,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2139.0,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::_efficient_attention_forward",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [
+            8,
+            64,
+            4,
+            180
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 787.6999999997206,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1692.600000000326,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            720
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            720
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 2123366400,
+        "cpu_time_total_us": 646.1000000000931,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            2880,
+            720
+          ],
+          [
+            2880
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 2301.500000000233,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            2880
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            2880
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 705.8000000000466,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::matmul",
+        "calls": 4,
+        "input_shapes": [
+          [
+            8,
+            64,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1577.7999999998137,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::mm",
+        "calls": 4,
+        "input_shapes": [
+          [
+            512,
+            2880
+          ],
+          [
+            2880,
+            720
+          ]
+        ],
+        "profiler_flops": 8493465600,
+        "cpu_time_total_us": 539.5999999998603,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::linear",
+        "calls": 1,
+        "input_shapes": [
+          [
+            8,
+            64,
+            720
+          ],
+          [
+            256,
+            720
+          ],
+          [
+            256
+          ]
+        ],
+        "profiler_flops": 0,
+        "cpu_time_total_us": 1190.5999999998603,
+        "cuda_time_total_us": null
+      },
+      {
+        "operator": "aten::addmm",
+        "calls": 1,
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            512,
+            720
+          ],
+          [
+            720,
+            256
+          ],
+          [],
+          []
+        ],
+        "profiler_flops": 188743680,
+        "cpu_time_total_us": 285.30000000004657,
+        "cuda_time_total_us": null
+      }
+    ],
+    "profiler": "torch.profiler with_flops=True",
+    "device": "NVIDIA GeForce MX450",
+    "note": "profile-only pass; do not use these runtimes"
+  }
+]

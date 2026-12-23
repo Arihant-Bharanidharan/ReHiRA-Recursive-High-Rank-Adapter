@@ -1,0 +1,355 @@
+{
+  "baseline_comparison": "NOT_AVAILABLE",
+  "rows": [
+    {
+      "candidate": "shira_sparse",
+      "runs": 3,
+      "mean_validation_loss": 14.616143862406412,
+      "mean_seconds": 0.30062980000002426,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "dynamic_shira",
+      "runs": 3,
+      "mean_validation_loss": 13.656757672627768,
+      "mean_seconds": 0.4865395333329919,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 0.8428217768669128,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "bhra",
+      "runs": 3,
+      "mean_validation_loss": 13.328368186950684,
+      "mean_seconds": 0.21210853333316967,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "kronecker",
+      "runs": 3,
+      "mean_validation_loss": 13.325483957926432,
+      "mean_seconds": 0.1917110333333767,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "butterfly",
+      "runs": 3,
+      "mean_validation_loss": 14.225646018981934,
+      "mean_seconds": 0.17861976666669457,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "circulant",
+      "runs": 3,
+      "mean_validation_loss": 14.967978159586588,
+      "mean_seconds": 0.15581489999991996,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "multigrid",
+      "runs": 3,
+      "mean_validation_loss": 13.17164675394694,
+      "mean_seconds": 0.18849686666665852,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "schwarz",
+      "runs": 3,
+      "mean_validation_loss": 13.3255828221639,
+      "mean_seconds": 0.21319423333322143,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "admm",
+      "runs": 3,
+      "mean_validation_loss": 13.339325904846191,
+      "mean_seconds": 0.2701445333335262,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "random_masks",
+      "runs": 3,
+      "mean_validation_loss": 14.616143862406412,
+      "mean_seconds": 0.3796506333331611,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "error_feedback",
+      "runs": 3,
+      "mean_validation_loss": 13.337141354878744,
+      "mean_seconds": 0.5087583666666736,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "delayed_gradient",
+      "runs": 3,
+      "mean_validation_loss": 13.32815678914388,
+      "mean_seconds": 0.2092132666669689,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "reversible",
+      "runs": 3,
+      "mean_validation_loss": 13.3255828221639,
+      "mean_seconds": 0.12091053333339612,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "adaptive_frequency",
+      "runs": 3,
+      "mean_validation_loss": 3.1684272289276123,
+      "mean_seconds": 0.21021866666645414,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "hierarchical",
+      "runs": 3,
+      "mean_validation_loss": 13.325483957926432,
+      "mean_seconds": 0.2096158666666573,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "monarch",
+      "runs": 3,
+      "mean_validation_loss": 14.225646018981934,
+      "mean_seconds": 0.195912433333433,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "tensor_train",
+      "runs": 3,
+      "mean_validation_loss": 14.967978159586588,
+      "mean_seconds": 0.16693723333325275,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "scaffold",
+      "runs": 3,
+      "mean_validation_loss": 13.32815678914388,
+      "mean_seconds": 0.18485316666647122,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "block_kaczmarz",
+      "runs": 3,
+      "mean_validation_loss": 13.325483957926432,
+      "mean_seconds": 0.21070823333320732,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "schur",
+      "runs": 3,
+      "mean_validation_loss": 13.325483957926432,
+      "mean_seconds": 0.18768289999995127,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "strassen",
+      "runs": 3,
+      "mean_validation_loss": 13.325483957926432,
+      "mean_seconds": 0.24013213333364547,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "winograd",
+      "runs": 3,
+      "mean_validation_loss": 13.325483957926432,
+      "mean_seconds": 0.3109850333336605,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "householder",
+      "runs": 3,
+      "mean_validation_loss": 13.3255828221639,
+      "mean_seconds": 0.15715853333313134,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "cayley",
+      "runs": 3,
+      "mean_validation_loss": 13.3255828221639,
+      "mean_seconds": 0.1702560333336199,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "wavelet",
+      "runs": 3,
+      "mean_validation_loss": 14.225646018981934,
+      "mean_seconds": 0.2651450333332832,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "mlmc",
+      "runs": 3,
+      "mean_validation_loss": 13.337141354878744,
+      "mean_seconds": 0.5863787333331251,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "chebyshev",
+      "runs": 3,
+      "mean_validation_loss": 13.17164675394694,
+      "mean_seconds": 0.1997707333333286,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "anderson",
+      "runs": 3,
+      "mean_validation_loss": 13.325483957926432,
+      "mean_seconds": 0.22513130000000578,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "krylov",
+      "runs": 3,
+      "mean_validation_loss": 13.17164675394694,
+      "mean_seconds": 0.17657376666647906,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "kfac",
+      "runs": 3,
+      "mean_validation_loss": 3.1684272289276123,
+      "mean_seconds": 0.20442496666692023,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "shampoo",
+      "runs": 3,
+      "mean_validation_loss": 3.1684272289276123,
+      "mean_seconds": 0.20802800000001298,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "extragradient",
+      "runs": 3,
+      "mean_validation_loss": 13.325483957926432,
+      "mean_seconds": 0.20972243333350585,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "bregman",
+      "runs": 3,
+      "mean_validation_loss": 13.339325904846191,
+      "mean_seconds": 0.21006176666681617,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "graph_laplacian",
+      "runs": 3,
+      "mean_validation_loss": 13.325483957926432,
+      "mean_seconds": 0.2038308666666732,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    },
+    {
+      "candidate": "douglas_rachford",
+      "runs": 3,
+      "mean_validation_loss": 13.339325904846191,
+      "mean_seconds": 0.1766979999999118,
+      "mean_analytical_flops": 884736,
+      "mean_update_effective_rank": Infinity,
+      "mean_coverage": 1.0,
+      "profiler_calls_per_run": 132
+    }
+  ]
+}
