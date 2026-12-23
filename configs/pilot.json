@@ -1,0 +1,9 @@
+{
+  "factors": [1, 2, 4, 8, 16, 32],
+  "context": 128, "windows": 8, "seed": 117,
+  "rank": 4, "cycles": 2,
+  "weight_limit": 0.001, "ppl_limit": 1.01, "agreement_min": 0.99,
+  "seeds": [17, 37, 73],
+  "widths": [144, 320, 448, 720],
+  "fixed_steps": 24, "sequence": 64, "batch": 4
+}

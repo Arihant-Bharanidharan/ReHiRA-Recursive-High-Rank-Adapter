@@ -1,0 +1,11 @@
+{
+  "explore":[17,37,73], "confirm":[101,131,163,197,211],
+  "widths":[144,320,448,720,1024], "X":[1,2,4,8,16,32],
+  "batch":4, "context":64, "validation_rows":8,
+  "lr":0.001, "cycle":8, "screen_steps":24, "scale_steps":32,
+  "confirm_steps":96, "target_nats":3.0, "memory_cap_mib":512,
+  "tiers":[0.01,0.05,0.10,0.20],
+  "python_train":["ast","argparse","base64","bz2","calendar","codecs","collections/__init__","configparser","contextlib","csv","dataclasses","datetime","decimal","difflib","doctest","enum","fractions","functools","glob","gzip","inspect","ipaddress","json/decoder","json/encoder","logging/__init__","os","pathlib","pickle","pprint","random","shutil","socket","statistics","string","subprocess","sysconfig","tarfile","tempfile","textwrap","threading","traceback","typing","unittest/case","urllib/parse","uuid","warnings","weakref","zipfile/__init__"],
+  "python_val":["copy","http/client","fnmatch","heapq","numbers","queue","selectors","tokenize"],
+  "python_test":["bisect","cmd","colorsys","filecmp","graphlib","plistlib","reprlib","wave"]
+}

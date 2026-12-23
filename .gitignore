@@ -1,0 +1,6 @@
+*.pt
+*.safetensors
+*.npy
+*.npz
+*.pyc
+__pycache__/

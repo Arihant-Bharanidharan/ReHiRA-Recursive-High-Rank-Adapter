@@ -1,0 +1,10 @@
+{
+  "phase": "V",
+  "tracks": {"A": "core", "B": "reconstruction", "C": "superlinear"},
+  "square_dimensions": [32, 64, 128],
+  "square_subdivisions": [1, 2, 4, 8],
+  "high_rank_sizes": [2, 4, 8, 16, 32],
+  "cpu_threads": 2,
+  "gpu_required_for_qualification": true,
+  "quality_tiers": {"S": 0.01, "A": 0.05, "B": 0.10, "C": 0.20}
+}

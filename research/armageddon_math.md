@@ -1,0 +1,15 @@
+# Fragmentation and convergence
+
+For p > 1 and positive sizes nᵢ with sum N, convexity gives Σnᵢᵖ ≥ Nᵖ/Xᵖ⁻¹. Thus balanced fragments minimize an ideal separable cost. Integer balance uses floor(N/X) and ceil(N/X). If p ≤ 1 the assumptions change and fragmentation can increase that cost. The number of attention heads, vocabulary interfaces, activation sizes and kernel shapes constrain feasible balanced partitions.
+
+For recursive branching factor X and depth d, the identity applies to Xᵈ equally sized leaves only if the same cost law applies at every size. The ideal term becomes kNᵖ/Xᵈ⁽ᵖ⁻¹⁾. A tree reducing V-dimensional messages costs at least Ω((Xᵈ−1)V) arithmetic for an explicit sum, with Ω(dV) depth under parallel execution. Sequential wall time includes every leaf, boundary preparation and integration. The experiment tests output-logit trees, where arithmetic order produces roundoff. It does not prove weight-space compatibility.
+
+Under a shared work fraction u, a fragmentable fraction f = 1−u and normalized overhead h(X), S(X) = [u + f/Xᵖ⁻¹ + h(X)]⁻¹. Nonnegative overhead bounds S by 1/u. A shared parameter fraction need not equal shared time or shared FLOPs. In the Phase II graph, 8.74M of 25.34M parameters remain in shared modules. Measuring f = 0.99 would require a decomposition of actual time into independent shared, fragmentable and overhead parts. f and an unrestricted h are not jointly identifiable from a speed curve.
+
+A sampled fragment produces a stochastic gradient ĝ. The condition ‖Eĝ−g‖ ≤ δ‖g‖ with δ < 1 guarantees gᵀEĝ ≥ (1−δ)‖g‖². If L has β-Lipschitz gradient, the descent lemma gives E[L(θ−ηĝ)] ≤ L(θ) − ηgᵀEĝ + (βη²/2)E‖ĝ‖². Quality-matched savings therefore require controlling both gradient bias and variance, plus the time to reach the target. Directional agreement alone is insufficient. A block expansion adds Σᵢ<ⱼ ΔᵢᵀHᵢⱼΔⱼ. Its magnitude is bounded by Σᵢ<ⱼ ‖Hᵢⱼ‖₂ ‖Δᵢ‖ ‖Δⱼ‖. The Phase II HVP probes measure particular directions, not the full operator norm.
+
+If recursive integration obeys eₗ₊₁ ≤ ρₗeₗ+εₗ, then e_d ≤ (∏ₗρₗ)e₀ + Σⱼ εⱼ∏ₗ>ⱼρₗ. Local errors can compound when ρ exceeds one. The float rounding tests characterize a small ε for logit averaging alone. They do not bound representation mismatch.
+
+For a Hadamard update W⊙BA, rank is at most min(m,n,rank(W)rank(BA)). Full matrix rank is compatible with only r(m+n−r) generic factor degrees of freedom. In particular rank-one modulation rescales rows and columns of W. Pure multiplicative updates cannot recover nonzero values at positions where W starts zero. The Phase II correction provides the empirical update-magnitude test and analytical reconstruction controls.
+
+The leaf implementation uses independent full-rank matrices, but its average-logit ensemble is not the original single model. Wider depth or more leaves adds parameters and integration work. The output is a dense logit vector. Sparse controls preserve half of the FFN weight entries. Only packed structured channels reduce executed dense matrix dimensions on this device.
