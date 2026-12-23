@@ -1,0 +1,9 @@
+[
+  {"id":"phase2_overlap","track":"A_CORE","classification":"CORE_RESULT","status":"PRESERVED","evidence":"research/CONVERGENCE.md","note":"0.64% relative loss degradation and 1.33x equal-token result remain configuration-specific."},
+  {"id":"phase3_predictor_bank","track":"diagnostic","classification":"ALTERNATIVE_FAILURE","status":"PRESERVED","evidence":"research/ARMAGEDDON.md","note":"Complete predictors with logit reduction do not satisfy unified-parent constitution."},
+  {"id":"phase4_row_fragmentation","track":"C_SUPERLINEAR","classification":"HYPOTHESIS_FALSIFICATION","status":"FAILED_ALTERNATIVE","evidence":"results/reformation/quadratic_recovery.json","note":"Row ownership preserves leading matrix arithmetic."},
+  {"id":"phase4_gpt2_r0_r8","track":"B_RECONSTRUCTION","classification":"STRUCTURAL_CONTROL","status":"PASS_LIMITED","evidence":"results/reformation/resurrection_II.json","note":"Exact split/join and standard inference passed. This is not fragmented pretraining evidence."},
+  {"id":"phase5_square_full_grid","track":"C_SUPERLINEAR","classification":"ALTERNATIVE_CONTROL","status":"PASS_ZERO_ERROR_CONTROL","evidence":"results/reformation/square_fragmentation.json","note":"Full grid reconstructs the parent but executes all block products."},
+  {"id":"phase5_square_selective","track":"C_SUPERLINEAR","classification":"ALTERNATIVE_FAILURE","status":"FAILED_ERROR_GATE","evidence":"results/reformation/square_fragmentation.json","note":"Selective blocks reduce interactions but produce large functional error."},
+  {"id":"phase5_cuda","track":"hardware","classification":"EXPERIMENTAL_BLOCKER","status":"BLOCKED","evidence":"results/reformation/qualification.json","note":"MX450 is visible to nvidia-smi, but available PyTorch is CPU-only."}
+]

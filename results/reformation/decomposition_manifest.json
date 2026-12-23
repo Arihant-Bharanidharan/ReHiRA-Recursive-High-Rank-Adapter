@@ -1,0 +1,2004 @@
+{
+  "version": "IV.1",
+  "x": 2,
+  "tensor_count": 148,
+  "parameter_count": 124439808,
+  "fragment_parameter_counts": [
+    62219904,
+    62219904
+  ],
+  "coverage": 124439808,
+  "overlap_parameters": 0,
+  "overlap_overhead": 0.0,
+  "architecture": "parent state-dict schema",
+  "inference": "single reconstructed parent",
+  "fragments": [
+    [
+      {
+        "tensor": "h.3.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 0,
+        "global_stop": 768
+      },
+      {
+        "tensor": "h.2.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 768,
+        "global_stop": 3840
+      },
+      {
+        "tensor": "h.3.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 3840,
+        "global_stop": 4608
+      },
+      {
+        "tensor": "h.0.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 4608,
+        "global_stop": 594432
+      },
+      {
+        "tensor": "h.5.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 594432,
+        "global_stop": 595200
+      },
+      {
+        "tensor": "h.1.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 595200,
+        "global_stop": 2364672
+      },
+      {
+        "tensor": "ln_f.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 2364672,
+        "global_stop": 2365440
+      },
+      {
+        "tensor": "h.9.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 2365440,
+        "global_stop": 2367744
+      },
+      {
+        "tensor": "h.0.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 2367744,
+        "global_stop": 2368512
+      },
+      {
+        "tensor": "h.8.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 2368512,
+        "global_stop": 4727808
+      },
+      {
+        "tensor": "h.3.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 4727808,
+        "global_stop": 4730112
+      },
+      {
+        "tensor": "h.3.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 4730112,
+        "global_stop": 4733184
+      },
+      {
+        "tensor": "h.5.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 4733184,
+        "global_stop": 4735488
+      },
+      {
+        "tensor": "h.0.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 4735488,
+        "global_stop": 4738560
+      },
+      {
+        "tensor": "h.4.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 4738560,
+        "global_stop": 5328384
+      },
+      {
+        "tensor": "h.5.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 5328384,
+        "global_stop": 5329152
+      },
+      {
+        "tensor": "h.11.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 5329152,
+        "global_stop": 5329920
+      },
+      {
+        "tensor": "h.9.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 5329920,
+        "global_stop": 7099392
+      },
+      {
+        "tensor": "h.2.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 7099392,
+        "global_stop": 7101696
+      },
+      {
+        "tensor": "h.6.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 7101696,
+        "global_stop": 9460992
+      },
+      {
+        "tensor": "h.7.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 9460992,
+        "global_stop": 9461760
+      },
+      {
+        "tensor": "h.9.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 9461760,
+        "global_stop": 9464832
+      },
+      {
+        "tensor": "h.8.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 9464832,
+        "global_stop": 10054656
+      },
+      {
+        "tensor": "h.5.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 10054656,
+        "global_stop": 10055424
+      },
+      {
+        "tensor": "h.5.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 10055424,
+        "global_stop": 10056192
+      },
+      {
+        "tensor": "h.11.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 10056192,
+        "global_stop": 10056960
+      },
+      {
+        "tensor": "h.11.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 10056960,
+        "global_stop": 12416256
+      },
+      {
+        "tensor": "h.9.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 12416256,
+        "global_stop": 12417024
+      },
+      {
+        "tensor": "h.4.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 12417024,
+        "global_stop": 12417792
+      },
+      {
+        "tensor": "h.7.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 12417792,
+        "global_stop": 12418560
+      },
+      {
+        "tensor": "h.11.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 12418560,
+        "global_stop": 12419328
+      },
+      {
+        "tensor": "h.1.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 12419328,
+        "global_stop": 12420096
+      },
+      {
+        "tensor": "h.4.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 12420096,
+        "global_stop": 12423168
+      },
+      {
+        "tensor": "h.8.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 12423168,
+        "global_stop": 14192640
+      },
+      {
+        "tensor": "h.2.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 14192640,
+        "global_stop": 14782464
+      },
+      {
+        "tensor": "h.0.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 14782464,
+        "global_stop": 14783232
+      },
+      {
+        "tensor": "h.10.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 14783232,
+        "global_stop": 17142528
+      },
+      {
+        "tensor": "h.2.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 17142528,
+        "global_stop": 17143296
+      },
+      {
+        "tensor": "h.2.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 17143296,
+        "global_stop": 17144064
+      },
+      {
+        "tensor": "h.11.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 17144064,
+        "global_stop": 17146368
+      },
+      {
+        "tensor": "ln_f.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 17146368,
+        "global_stop": 17147136
+      },
+      {
+        "tensor": "h.0.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 17147136,
+        "global_stop": 17149440
+      },
+      {
+        "tensor": "h.5.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 17149440,
+        "global_stop": 17152512
+      },
+      {
+        "tensor": "h.7.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 17152512,
+        "global_stop": 17153280
+      },
+      {
+        "tensor": "h.6.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 17153280,
+        "global_stop": 19512576
+      },
+      {
+        "tensor": "h.1.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 19512576,
+        "global_stop": 19513344
+      },
+      {
+        "tensor": "h.1.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 19513344,
+        "global_stop": 19514112
+      },
+      {
+        "tensor": "h.4.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 19514112,
+        "global_stop": 19514880
+      },
+      {
+        "tensor": "h.10.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 19514880,
+        "global_stop": 21874176
+      },
+      {
+        "tensor": "h.11.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 21874176,
+        "global_stop": 23643648
+      },
+      {
+        "tensor": "h.0.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 23643648,
+        "global_stop": 26002944
+      },
+      {
+        "tensor": "h.10.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 26002944,
+        "global_stop": 27772416
+      },
+      {
+        "tensor": "h.8.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 27772416,
+        "global_stop": 27773184
+      },
+      {
+        "tensor": "h.11.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 27773184,
+        "global_stop": 27776256
+      },
+      {
+        "tensor": "h.7.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 27776256,
+        "global_stop": 29545728
+      },
+      {
+        "tensor": "h.7.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 29545728,
+        "global_stop": 29548800
+      },
+      {
+        "tensor": "h.11.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 29548800,
+        "global_stop": 30138624
+      },
+      {
+        "tensor": "h.1.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 30138624,
+        "global_stop": 32497920
+      },
+      {
+        "tensor": "h.6.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 32497920,
+        "global_stop": 32498688
+      },
+      {
+        "tensor": "h.8.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 32498688,
+        "global_stop": 32499456
+      },
+      {
+        "tensor": "h.10.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 32499456,
+        "global_stop": 32500224
+      },
+      {
+        "tensor": "h.4.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 32500224,
+        "global_stop": 32500992
+      },
+      {
+        "tensor": "h.4.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 32500992,
+        "global_stop": 32503296
+      },
+      {
+        "tensor": "h.9.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 32503296,
+        "global_stop": 34862592
+      },
+      {
+        "tensor": "h.1.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 34862592,
+        "global_stop": 34863360
+      },
+      {
+        "tensor": "h.11.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 34863360,
+        "global_stop": 37222656
+      },
+      {
+        "tensor": "h.6.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 37222656,
+        "global_stop": 37223424
+      },
+      {
+        "tensor": "h.9.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 37223424,
+        "global_stop": 37224192
+      },
+      {
+        "tensor": "h.6.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 37224192,
+        "global_stop": 37224960
+      },
+      {
+        "tensor": "h.5.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 37224960,
+        "global_stop": 37225728
+      },
+      {
+        "tensor": "h.7.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 37225728,
+        "global_stop": 37226496
+      },
+      {
+        "tensor": "h.6.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 37226496,
+        "global_stop": 37816320
+      },
+      {
+        "tensor": "h.1.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 37816320,
+        "global_stop": 37817088
+      },
+      {
+        "tensor": "h.7.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 37817088,
+        "global_stop": 37817856
+      },
+      {
+        "tensor": "h.2.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 37817856,
+        "global_stop": 37818624
+      },
+      {
+        "tensor": "h.10.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 37818624,
+        "global_stop": 37820928
+      },
+      {
+        "tensor": "h.3.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 37820928,
+        "global_stop": 38410752
+      },
+      {
+        "tensor": "h.10.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 38410752,
+        "global_stop": 39000576
+      },
+      {
+        "tensor": "h.10.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 39000576,
+        "global_stop": 39001344
+      },
+      {
+        "tensor": "h.8.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 39001344,
+        "global_stop": 39004416
+      },
+      {
+        "tensor": "h.9.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 39004416,
+        "global_stop": 39594240
+      },
+      {
+        "tensor": "h.5.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 39594240,
+        "global_stop": 40184064
+      },
+      {
+        "tensor": "h.9.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 40184064,
+        "global_stop": 40184832
+      },
+      {
+        "tensor": "h.4.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 40184832,
+        "global_stop": 42544128
+      },
+      {
+        "tensor": "h.4.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 42544128,
+        "global_stop": 44313600
+      },
+      {
+        "tensor": "h.3.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 44313600,
+        "global_stop": 44314368
+      },
+      {
+        "tensor": "h.5.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 44314368,
+        "global_stop": 44315136
+      },
+      {
+        "tensor": "h.8.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 44315136,
+        "global_stop": 44315904
+      },
+      {
+        "tensor": "h.4.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 44315904,
+        "global_stop": 44316672
+      },
+      {
+        "tensor": "h.0.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 44316672,
+        "global_stop": 44317440
+      },
+      {
+        "tensor": "h.6.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 44317440,
+        "global_stop": 46086912
+      },
+      {
+        "tensor": "h.10.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 46086912,
+        "global_stop": 46087680
+      },
+      {
+        "tensor": "h.1.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 46087680,
+        "global_stop": 46088448
+      },
+      {
+        "tensor": "h.7.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 46088448,
+        "global_stop": 48447744
+      },
+      {
+        "tensor": "h.2.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 48447744,
+        "global_stop": 48448512
+      },
+      {
+        "tensor": "h.10.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 48448512,
+        "global_stop": 48449280
+      },
+      {
+        "tensor": "h.3.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 48449280,
+        "global_stop": 50808576
+      },
+      {
+        "tensor": "h.6.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 50808576,
+        "global_stop": 50811648
+      },
+      {
+        "tensor": "h.1.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 50811648,
+        "global_stop": 53170944
+      },
+      {
+        "tensor": "h.7.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 53170944,
+        "global_stop": 53173248
+      },
+      {
+        "tensor": "h.8.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 53173248,
+        "global_stop": 53174016
+      },
+      {
+        "tensor": "h.1.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 53174016,
+        "global_stop": 53176320
+      },
+      {
+        "tensor": "h.6.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 53176320,
+        "global_stop": 53178624
+      },
+      {
+        "tensor": "h.3.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 53178624,
+        "global_stop": 53179392
+      },
+      {
+        "tensor": "h.0.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 53179392,
+        "global_stop": 53180160
+      },
+      {
+        "tensor": "h.4.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 53180160,
+        "global_stop": 53180928
+      },
+      {
+        "tensor": "h.5.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 53180928,
+        "global_stop": 55540224
+      },
+      {
+        "tensor": "h.8.attn.c_attn.bias",
+        "start": 0,
+        "stop": 2304,
+        "global_start": 55540224,
+        "global_stop": 55542528
+      },
+      {
+        "tensor": "h.8.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 55542528,
+        "global_stop": 55543296
+      },
+      {
+        "tensor": "h.7.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 55543296,
+        "global_stop": 56133120
+      },
+      {
+        "tensor": "h.3.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 56133120,
+        "global_stop": 58492416
+      },
+      {
+        "tensor": "h.8.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 58492416,
+        "global_stop": 58493184
+      },
+      {
+        "tensor": "h.0.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 58493184,
+        "global_stop": 58493952
+      },
+      {
+        "tensor": "h.6.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 58493952,
+        "global_stop": 58494720
+      },
+      {
+        "tensor": "wpe.weight",
+        "start": 0,
+        "stop": 786432,
+        "global_start": 58494720,
+        "global_stop": 59281152
+      },
+      {
+        "tensor": "h.11.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 59281152,
+        "global_stop": 59281920
+      },
+      {
+        "tensor": "h.0.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 59281920,
+        "global_stop": 61051392
+      },
+      {
+        "tensor": "h.1.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 61051392,
+        "global_stop": 61054464
+      },
+      {
+        "tensor": "h.9.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 1165440,
+        "global_start": 61054464,
+        "global_stop": 62219904
+      }
+    ],
+    [
+      {
+        "tensor": "h.9.mlp.c_fc.weight",
+        "start": 1165440,
+        "stop": 2359296,
+        "global_start": 62219904,
+        "global_stop": 63413760
+      },
+      {
+        "tensor": "wte.weight",
+        "start": 0,
+        "stop": 38597376,
+        "global_start": 63413760,
+        "global_stop": 102011136
+      },
+      {
+        "tensor": "h.9.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 102011136,
+        "global_stop": 102011904
+      },
+      {
+        "tensor": "h.11.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 102011904,
+        "global_stop": 102012672
+      },
+      {
+        "tensor": "h.7.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 102012672,
+        "global_stop": 104371968
+      },
+      {
+        "tensor": "h.0.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 104371968,
+        "global_stop": 104372736
+      },
+      {
+        "tensor": "h.6.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 104372736,
+        "global_stop": 104373504
+      },
+      {
+        "tensor": "h.3.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 104373504,
+        "global_stop": 104374272
+      },
+      {
+        "tensor": "h.9.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 104374272,
+        "global_stop": 104375040
+      },
+      {
+        "tensor": "h.2.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 104375040,
+        "global_stop": 104375808
+      },
+      {
+        "tensor": "h.2.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 104375808,
+        "global_stop": 104376576
+      },
+      {
+        "tensor": "h.2.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 104376576,
+        "global_stop": 106735872
+      },
+      {
+        "tensor": "h.6.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 106735872,
+        "global_stop": 106736640
+      },
+      {
+        "tensor": "h.4.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 106736640,
+        "global_stop": 109095936
+      },
+      {
+        "tensor": "h.5.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 109095936,
+        "global_stop": 111455232
+      },
+      {
+        "tensor": "h.3.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 111455232,
+        "global_stop": 113224704
+      },
+      {
+        "tensor": "h.8.mlp.c_fc.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 113224704,
+        "global_stop": 115584000
+      },
+      {
+        "tensor": "h.2.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 115584000,
+        "global_stop": 117943296
+      },
+      {
+        "tensor": "h.1.attn.c_proj.weight",
+        "start": 0,
+        "stop": 589824,
+        "global_start": 117943296,
+        "global_stop": 118533120
+      },
+      {
+        "tensor": "h.7.ln_1.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 118533120,
+        "global_stop": 118533888
+      },
+      {
+        "tensor": "h.10.ln_2.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 118533888,
+        "global_stop": 118534656
+      },
+      {
+        "tensor": "h.10.mlp.c_fc.bias",
+        "start": 0,
+        "stop": 3072,
+        "global_start": 118534656,
+        "global_stop": 118537728
+      },
+      {
+        "tensor": "h.10.ln_1.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 118537728,
+        "global_stop": 118538496
+      },
+      {
+        "tensor": "h.4.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 118538496,
+        "global_stop": 118539264
+      },
+      {
+        "tensor": "h.11.mlp.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 118539264,
+        "global_stop": 118540032
+      },
+      {
+        "tensor": "h.3.ln_2.weight",
+        "start": 0,
+        "stop": 768,
+        "global_start": 118540032,
+        "global_stop": 118540800
+      },
+      {
+        "tensor": "h.5.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 118540800,
+        "global_stop": 120310272
+      },
+      {
+        "tensor": "h.9.attn.c_proj.bias",
+        "start": 0,
+        "stop": 768,
+        "global_start": 120310272,
+        "global_stop": 120311040
+      },
+      {
+        "tensor": "h.0.mlp.c_proj.weight",
+        "start": 0,
+        "stop": 2359296,
+        "global_start": 120311040,
+        "global_stop": 122670336
+      },
+      {
+        "tensor": "h.2.attn.c_attn.weight",
+        "start": 0,
+        "stop": 1769472,
+        "global_start": 122670336,
+        "global_stop": 124439808
+      }
+    ]
+  ],
+  "tensors": {
+    "h.3.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "ln_f.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "ln_f.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.attn.c_attn.bias": {
+      "shape": [
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "wpe.weight": {
+      "shape": [
+        1024,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "wte.weight": {
+      "shape": [
+        50257,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.6.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.8.mlp.c_fc.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.1.attn.c_proj.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.7.ln_1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.ln_2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.mlp.c_fc.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.10.ln_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.4.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.11.mlp.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.3.ln_2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.5.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.9.attn.c_proj.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.0.mlp.c_proj.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32"
+    },
+    "h.2.attn.c_attn.weight": {
+      "shape": [
+        768,
+        2304
+      ],
+      "dtype": "torch.float32"
+    }
+  }
+}

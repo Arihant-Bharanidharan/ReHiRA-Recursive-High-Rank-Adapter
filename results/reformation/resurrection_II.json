@@ -1,0 +1,150 @@
+[
+  {
+    "gate": "R0",
+    "x": 1,
+    "tensor_error": 0.0,
+    "state_digest_equal": true,
+    "integration_s": 0.5430820999999924,
+    "parameter_count": 124439808,
+    "overlap_overhead": 0.0,
+    "qualified": true
+  },
+  {
+    "gate": "R0",
+    "x": 2,
+    "tensor_error": 0.0,
+    "state_digest_equal": true,
+    "integration_s": 3.122839699999986,
+    "parameter_count": 124439808,
+    "overlap_overhead": 0.0,
+    "qualified": true
+  },
+  {
+    "gate": "R0",
+    "x": 4,
+    "tensor_error": 0.0,
+    "state_digest_equal": true,
+    "integration_s": 6.050753399999849,
+    "parameter_count": 124439808,
+    "overlap_overhead": 0.0,
+    "qualified": true
+  },
+  {
+    "gate": "R0",
+    "x": 8,
+    "tensor_error": 0.0,
+    "state_digest_equal": true,
+    "integration_s": 8.507454399999915,
+    "parameter_count": 124439808,
+    "overlap_overhead": 0.0,
+    "qualified": true
+  },
+  {
+    "gate": "R1",
+    "x": 2,
+    "tensor": "h.0.mlp.c_fc.weight",
+    "ownership": "fragment_0",
+    "perturbation": 1e-05,
+    "max_logit": 0.01079559326171875,
+    "logit_kl": -2.1208861653576605e-06,
+    "hidden_cosine": 1.0,
+    "top1_agreement": 1.0,
+    "loss": 3.8497543334960938,
+    "candidate_loss": 3.8497681617736816
+  },
+  {
+    "gate": "R3",
+    "reference": "matched dense single-step",
+    "tensor": "h.0.mlp.c_fc.weight",
+    "update_norm": 1.733188946673181e-05,
+    "max_logit": 0.0144805908203125,
+    "logit_kl": -2.7390342438593507e-06,
+    "hidden_cosine": 1.0,
+    "top1_agreement": 1.0,
+    "loss": 3.8497543334960938,
+    "candidate_loss": 3.849714994430542
+  },
+  {
+    "gate": "R2",
+    "reference": "independent fragment single-step",
+    "tensor": "h.0.mlp.c_fc.weight",
+    "update_norm": 1.9658451492432505e-05,
+    "gradient_alignment": [
+      0.0
+    ],
+    "fragments": 2,
+    "steps": 1,
+    "learning_rate": 1e-05,
+    "max_logit": 0.0139923095703125,
+    "logit_kl": -3.0199989851098508e-06,
+    "hidden_cosine": 1.0,
+    "top1_agreement": 1.0,
+    "loss": 3.8497543334960938,
+    "candidate_loss": 3.849717855453491
+  },
+  {
+    "gate": "R4",
+    "reference": "independent fragment multi-step",
+    "tensor": "h.0.mlp.c_fc.weight",
+    "update_norm": 3.93166919820942e-05,
+    "gradient_alignment": [
+      0.0,
+      0.0
+    ],
+    "fragments": 2,
+    "steps": 2,
+    "learning_rate": 1e-05,
+    "max_logit": 0.02825927734375,
+    "logit_kl": -2.814886101987213e-06,
+    "hidden_cosine": 1.0,
+    "top1_agreement": 1.0,
+    "loss": 3.8497543334960938,
+    "candidate_loss": 3.8496785163879395
+  },
+  {
+    "gate": "R5",
+    "reference": "recursive high-rank reconciliation placeholder",
+    "tensor": "h.0.mlp.c_fc.weight",
+    "reconciliation": "additive residual over parent ownership masks",
+    "update_norm": 9.813431461225264e-06,
+    "gradient_alignment": [
+      0.0
+    ],
+    "fragments": 2,
+    "steps": 1,
+    "learning_rate": 5e-06,
+    "max_logit": 0.0352935791015625,
+    "logit_kl": -3.4436816349625587e-06,
+    "hidden_cosine": 1.0,
+    "top1_agreement": 1.0,
+    "loss": 3.8497543334960938,
+    "candidate_loss": 3.849658489227295
+  },
+  {
+    "gate": "R6",
+    "reference": "functional evaluation after reconstruction",
+    "max_logit": 0.0352935791015625,
+    "logit_kl": -3.4436816349625587e-06,
+    "hidden_cosine": 1.0,
+    "top1_agreement": 1.0,
+    "loss": 3.8497543334960938,
+    "candidate_loss": 3.849658489227295
+  },
+  {
+    "gate": "R7",
+    "reference": "original GPT-2 state-dict export",
+    "keys_equal": true,
+    "shapes_equal": true,
+    "parameter_count": 124439808
+  },
+  {
+    "gate": "R8",
+    "reference": "standard implementation load/inference",
+    "logit_shape": [
+      1,
+      128,
+      50257
+    ],
+    "single_model": true
+  }
+]

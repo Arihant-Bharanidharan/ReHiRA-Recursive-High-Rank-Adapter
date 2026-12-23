@@ -1,0 +1,3062 @@
+[
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 1,
+    "method": "relora",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 3.6626833000009356,
+    "setup": 0.11030849999951897,
+    "merge": 0.04141820000222651,
+    "evaluation": 0.14985589999923832,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.3381147384643555,
+        "elapsed": 1.3351306000004115
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.926271438598633,
+        "elapsed": 2.535180599999876
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.469013690948486,
+        "elapsed": 3.6626524000021163
+      }
+    ],
+    "val_loss": 4.469013690948486,
+    "throughput": 1677.4587090285504,
+    "base_mm_estimate": 40768634880,
+    "rss": 1031118848,
+    "process_peak": 1031118848,
+    "vram": 44143104,
+    "reserved": 69206016
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 1,
+    "method": "relora",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 3.78503450000062,
+    "setup": 0.06732489999922109,
+    "merge": 0.03256560000227182,
+    "evaluation": 0.112857799998892,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.375544548034668,
+        "elapsed": 1.2986444999987725
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.991428375244141,
+        "elapsed": 2.5034526999988884
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.552041053771973,
+        "elapsed": 3.7850112999985868
+      }
+    ],
+    "val_loss": 4.552041053771973,
+    "throughput": 1623.2348740808027,
+    "base_mm_estimate": 40768634880,
+    "rss": 1031147520,
+    "process_peak": 1031147520,
+    "vram": 44143104,
+    "reserved": 69206016
+  },
+  {
+    "seed": 73,
+    "width": 320,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 5117056,
+    "active_trainable": 275456,
+    "resident": 5466112,
+    "tokens": 6144,
+    "seconds": 2.8149881999997888,
+    "setup": 0.16534189999947557,
+    "merge": 0.07616549999875133,
+    "evaluation": 0.1248645999985456,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.366910457611084,
+        "elapsed": 0.7880385999997088
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.038193702697754,
+        "elapsed": 1.7000091000008979
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.724373817443848,
+        "elapsed": 2.8149350000021514
+      }
+    ],
+    "val_loss": 4.724373817443848,
+    "throughput": 2182.6023995413057,
+    "base_mm_estimate": 96636764160,
+    "rss": 1044598784,
+    "process_peak": 1044598784,
+    "vram": 77901312,
+    "reserved": 111149056
+  },
+  {
+    "seed": 73,
+    "width": 448,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 9916288,
+    "active_trainable": 385536,
+    "resident": 10404864,
+    "tokens": 6144,
+    "seconds": 4.355322799998248,
+    "setup": 0.6912721999979112,
+    "merge": 0.09686439999859431,
+    "evaluation": 0.2226991000061389,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.2527666091918945,
+        "elapsed": 2.530996800000139
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.788416862487793,
+        "elapsed": 3.4856862999986333
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.361677646636963,
+        "elapsed": 4.355287300000782
+      }
+    ],
+    "val_loss": 4.361677646636963,
+    "throughput": 1410.6876303181182,
+    "base_mm_estimate": 186025771008,
+    "rss": 1071976448,
+    "process_peak": 1072091136,
+    "vram": 117218816,
+    "reserved": 153092096
+  },
+  {
+    "seed": 73,
+    "width": 320,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 5117056,
+    "active_trainable": 5117056,
+    "resident": 5117056,
+    "tokens": 6144,
+    "seconds": 2.6519169000021066,
+    "setup": 0.22209850000217557,
+    "merge": 0.0007129000005079433,
+    "evaluation": 0.06644370000140043,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.391469955444336,
+        "elapsed": 1.1902021000023524
+      },
+      {
+        "tokens": 4096,
+        "loss": 3.087740898132324,
+        "elapsed": 1.893614600001456
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.9159038066864014,
+        "elapsed": 2.6518466000015906
+      }
+    ],
+    "val_loss": 2.9159038066864014,
+    "throughput": 2316.8146784671567,
+    "base_mm_estimate": 190253629440,
+    "rss": 1041584128,
+    "process_peak": 1072091136,
+    "vram": 134346240,
+    "reserved": 153092096
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 1,
+    "method": "recursive",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 2.7019928000008804,
+    "setup": 0.08048520000011194,
+    "merge": 0.045301099999051075,
+    "evaluation": 0.05033430000185035,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.365464687347412,
+        "elapsed": 1.0260817999987921
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.005342483520508,
+        "elapsed": 1.8724933000012243
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.631112098693848,
+        "elapsed": 2.701835399999254
+      }
+    ],
+    "val_loss": 4.631112098693848,
+    "throughput": 2273.8772656973765,
+    "base_mm_estimate": 40768634880,
+    "rss": 1033662464,
+    "process_peak": 1072091136,
+    "vram": 45756416,
+    "reserved": 153092096
+  },
+  {
+    "seed": 17,
+    "width": 320,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 20,
+    "params": 5117056,
+    "active_trainable": 275456,
+    "resident": 5466112,
+    "tokens": 5120,
+    "seconds": 1.3829569000008632,
+    "setup": 0.12493620000168448,
+    "merge": 0.031299499998567626,
+    "evaluation": 0.07549330000256305,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.359090328216553,
+        "elapsed": 0.6197900000006484
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.026299953460693,
+        "elapsed": 1.0545664000019315
+      },
+      {
+        "tokens": 5120,
+        "loss": 4.864353179931641,
+        "elapsed": 1.3829311000008602
+      }
+    ],
+    "val_loss": 4.864353179931641,
+    "throughput": 3702.2122670611093,
+    "base_mm_estimate": 80530636800,
+    "rss": 1045307392,
+    "process_peak": 1072091136,
+    "vram": 77901312,
+    "reserved": 153092096
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 1,
+    "method": "hira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 2.402555000000575,
+    "setup": 0.034994400000869064,
+    "merge": 0.0005941999988863245,
+    "evaluation": 0.04855479999969248,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.365464687347412,
+        "elapsed": 0.6803517999978794
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.005079746246338,
+        "elapsed": 1.3873368999993545
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.629709243774414,
+        "elapsed": 2.4025278000008257
+      }
+    ],
+    "val_loss": 4.629709243774414,
+    "throughput": 2557.2775649250607,
+    "base_mm_estimate": 40768634880,
+    "rss": 1036701696,
+    "process_peak": 1072091136,
+    "vram": 45756416,
+    "reserved": 153092096
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 4,
+    "params": 1086304,
+    "active_trainable": 124096,
+    "resident": 1243520,
+    "tokens": 1024,
+    "seconds": 0.297698099999252,
+    "setup": 0.06134880000172416,
+    "merge": 0.016905899999983376,
+    "evaluation": 0.021572700003162026,
+    "history": [
+      {
+        "tokens": 1024,
+        "loss": 5.654577732086182,
+        "elapsed": 0.29767610000271816
+      }
+    ],
+    "val_loss": 5.654577732086182,
+    "throughput": 3439.726353653493,
+    "base_mm_estimate": 3510632448,
+    "rss": 1036722176,
+    "process_peak": 1072091136,
+    "vram": 42824704,
+    "reserved": 153092096
+  },
+  {
+    "seed": 73,
+    "width": 448,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 40,
+    "params": 9916288,
+    "active_trainable": 385536,
+    "resident": 10404864,
+    "tokens": 10240,
+    "seconds": 2.6203162999991036,
+    "setup": 0.21217500000057044,
+    "merge": 0.05288070000096923,
+    "evaluation": 0.23478919999979553,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.2527666091918945,
+        "elapsed": 0.6760747000007541
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.788416862487793,
+        "elapsed": 1.157643200000166
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.361677646636963,
+        "elapsed": 1.6217988999997033
+      },
+      {
+        "tokens": 8192,
+        "loss": 3.981890916824341,
+        "elapsed": 2.176595199998701
+      },
+      {
+        "tokens": 10240,
+        "loss": 3.6579232215881348,
+        "elapsed": 2.6202917999980855
+      }
+    ],
+    "val_loss": 3.6579232215881348,
+    "throughput": 3907.9251615553067,
+    "base_mm_estimate": 310042951680,
+    "rss": 1061711872,
+    "process_peak": 1072091136,
+    "vram": 117219328,
+    "reserved": 153092096
+  },
+  {
+    "seed": 73,
+    "width": 448,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 9916288,
+    "active_trainable": 9916288,
+    "resident": 9916288,
+    "tokens": 6144,
+    "seconds": 2.308427900003153,
+    "setup": 0.1918522000014491,
+    "merge": 0.001301100001001032,
+    "evaluation": 0.12952749999749358,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.2608916759490967,
+        "elapsed": 0.7583496000006562
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.961422920227051,
+        "elapsed": 1.3671890000005078
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.819899320602417,
+        "elapsed": 2.30835670000306
+      }
+    ],
+    "val_loss": 2.819899320602417,
+    "throughput": 2661.551612676146,
+    "base_mm_estimate": 367823683584,
+    "rss": 1060798464,
+    "process_peak": 1072091136,
+    "vram": 219571712,
+    "reserved": 236978176
+  },
+  {
+    "seed": 37,
+    "width": 720,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 25337056,
+    "active_trainable": 25337056,
+    "resident": 25337056,
+    "tokens": 6144,
+    "seconds": 4.052349099998537,
+    "setup": 0.5618299000016123,
+    "merge": 0.001242499998625135,
+    "evaluation": 0.6081673000007868,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.163898468017578,
+        "elapsed": 1.7414588999999978
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.921557903289795,
+        "elapsed": 2.9015632000009646
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.7932167053222656,
+        "elapsed": 4.052283299999544
+      }
+    ],
+    "val_loss": 2.7932167053222656,
+    "throughput": 1516.1576281772511,
+    "base_mm_estimate": 937678602240,
+    "rss": 1124016128,
+    "process_peak": 1130061824,
+    "vram": 486840832,
+    "reserved": 536870912
+  },
+  {
+    "seed": 17,
+    "width": 720,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 25337056,
+    "active_trainable": 619456,
+    "resident": 26122112,
+    "tokens": 6144,
+    "seconds": 2.4917316000028222,
+    "setup": 0.42840460000297753,
+    "merge": 0.058564200004184386,
+    "evaluation": 0.6340186999987054,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 4.999669075012207,
+        "elapsed": 1.1004396000025736
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.399237632751465,
+        "elapsed": 1.8343429000015021
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.903085708618164,
+        "elapsed": 2.4917056000012963
+      }
+    ],
+    "val_loss": 3.903085708618164,
+    "throughput": 2465.7551399167714,
+    "base_mm_estimate": 472236687360,
+    "rss": 1142030336,
+    "process_peak": 1142030336,
+    "vram": 232845824,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 124096,
+    "resident": 1243520,
+    "tokens": 6144,
+    "seconds": 1.6031223999998474,
+    "setup": 0.07690789999833214,
+    "merge": 0.034159100003307685,
+    "evaluation": 0.044826500001363456,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.5798563957214355,
+        "elapsed": 0.5975470000012137
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.412997722625732,
+        "elapsed": 1.1554195999997319
+      },
+      {
+        "tokens": 6144,
+        "loss": 5.246475696563721,
+        "elapsed": 1.6031089999996766
+      }
+    ],
+    "val_loss": 5.246475696563721,
+    "throughput": 3832.520835589712,
+    "base_mm_estimate": 21063794688,
+    "rss": 1035771904,
+    "process_peak": 1142087680,
+    "vram": 42825216,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 448,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 40,
+    "params": 9916288,
+    "active_trainable": 9916288,
+    "resident": 9916288,
+    "tokens": 10240,
+    "seconds": 3.0075452999990375,
+    "setup": 0.19340229999943404,
+    "merge": 0.001546699997561518,
+    "evaluation": 0.21269260000553913,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.245898723602295,
+        "elapsed": 0.7633248000020103
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.961301326751709,
+        "elapsed": 1.2926282000007632
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.82763409614563,
+        "elapsed": 1.7725492999998096
+      },
+      {
+        "tokens": 8192,
+        "loss": 2.7854788303375244,
+        "elapsed": 2.444655300001614
+      },
+      {
+        "tokens": 10240,
+        "loss": 2.7411372661590576,
+        "elapsed": 3.0075193000011495
+      }
+    ],
+    "val_loss": 2.7411372661590576,
+    "throughput": 3404.7699963166897,
+    "base_mm_estimate": 613039472640,
+    "rss": 1071292416,
+    "process_peak": 1142087680,
+    "vram": 219310080,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 4,
+    "params": 1086304,
+    "active_trainable": 1086304,
+    "resident": 1086304,
+    "tokens": 1024,
+    "seconds": 0.7002621999999974,
+    "setup": 0.051194600000599166,
+    "merge": 0.0001593000015418511,
+    "evaluation": 0.01220130000001518,
+    "history": [
+      {
+        "tokens": 1024,
+        "loss": 5.188294887542725,
+        "elapsed": 0.7002173000000766
+      }
+    ],
+    "val_loss": 5.188294887542725,
+    "throughput": 1462.309403534853,
+    "base_mm_estimate": 6794772480,
+    "rss": 1034764288,
+    "process_peak": 1142087680,
+    "vram": 52839424,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 720,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 100,
+    "params": 25337056,
+    "active_trainable": 25337056,
+    "resident": 25337056,
+    "tokens": 25600,
+    "seconds": 15.00873479999791,
+    "setup": 0.39943619999758084,
+    "merge": 0.012007300003460841,
+    "evaluation": 2.6368797999966773,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.163898468017578,
+        "elapsed": 1.547944499998266
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.921557903289795,
+        "elapsed": 2.6996369999978924
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.7932167053222656,
+        "elapsed": 3.8474267999990843
+      },
+      {
+        "tokens": 8192,
+        "loss": 2.759550094604492,
+        "elapsed": 4.996735799999442
+      },
+      {
+        "tokens": 10240,
+        "loss": 2.7791712284088135,
+        "elapsed": 6.195969699998386
+      },
+      {
+        "tokens": 12288,
+        "loss": 2.7182657718658447,
+        "elapsed": 7.3491686999987
+      },
+      {
+        "tokens": 14336,
+        "loss": 2.6721408367156982,
+        "elapsed": 8.498100599997997
+      },
+      {
+        "tokens": 16384,
+        "loss": 2.652326822280884,
+        "elapsed": 9.651987699999154
+      },
+      {
+        "tokens": 18432,
+        "loss": 2.676269769668579,
+        "elapsed": 10.80459669999982
+      },
+      {
+        "tokens": 20480,
+        "loss": 2.6451330184936523,
+        "elapsed": 11.950757799997518
+      },
+      {
+        "tokens": 22528,
+        "loss": 2.6366589069366455,
+        "elapsed": 13.107190799997625
+      },
+      {
+        "tokens": 24576,
+        "loss": 2.682501792907715,
+        "elapsed": 14.286139099996944
+      },
+      {
+        "tokens": 25600,
+        "loss": 2.654904842376709,
+        "elapsed": 15.00869099999909
+      }
+    ],
+    "val_loss": 2.654904842376709,
+    "throughput": 1705.6734189215979,
+    "base_mm_estimate": 3906994176000,
+    "rss": 1121800192,
+    "process_peak": 1142087680,
+    "vram": 483889152,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 448,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 9916288,
+    "active_trainable": 9916288,
+    "resident": 9916288,
+    "tokens": 6144,
+    "seconds": 2.3638885999971535,
+    "setup": 0.19563999999809312,
+    "merge": 0.0018471000003046356,
+    "evaluation": 0.13310760000240407,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.2125771045684814,
+        "elapsed": 0.7560610000000452
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.9561376571655273,
+        "elapsed": 1.5286824999966484
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.7921361923217773,
+        "elapsed": 2.363834899999347
+      }
+    ],
+    "val_loss": 2.7921361923217773,
+    "throughput": 2599.107250657835,
+    "base_mm_estimate": 367823683584,
+    "rss": 1060773888,
+    "process_peak": 1142087680,
+    "vram": 219309568,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 320,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 20,
+    "params": 5117056,
+    "active_trainable": 275456,
+    "resident": 5466112,
+    "tokens": 5120,
+    "seconds": 1.5468840000030468,
+    "setup": 0.13991690000329982,
+    "merge": 0.05493930000375258,
+    "evaluation": 0.08989839999412652,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.362277984619141,
+        "elapsed": 0.6628496000012092
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.036908149719238,
+        "elapsed": 1.122573000000557
+      },
+      {
+        "tokens": 5120,
+        "loss": 4.878779411315918,
+        "elapsed": 1.5468572999998287
+      }
+    ],
+    "val_loss": 4.878779411315918,
+    "throughput": 3309.879732410391,
+    "base_mm_estimate": 80530636800,
+    "rss": 1046589440,
+    "process_peak": 1142087680,
+    "vram": 77868544,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 320,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 20,
+    "params": 5117056,
+    "active_trainable": 5117056,
+    "resident": 5117056,
+    "tokens": 5120,
+    "seconds": 3.5849058000021614,
+    "setup": 0.2951046000016504,
+    "merge": 0.0013863000021956395,
+    "evaluation": 0.10246750000078464,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.391469955444336,
+        "elapsed": 1.6405292000017653
+      },
+      {
+        "tokens": 4096,
+        "loss": 3.087740898132324,
+        "elapsed": 3.0711709999995946
+      },
+      {
+        "tokens": 5120,
+        "loss": 2.989478588104248,
+        "elapsed": 3.5847987000015564
+      }
+    ],
+    "val_loss": 2.989478588104248,
+    "throughput": 1428.210470689889,
+    "base_mm_estimate": 158544691200,
+    "rss": 1045921792,
+    "process_peak": 1142087680,
+    "vram": 133297664,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 4,
+    "params": 1086304,
+    "active_trainable": 124096,
+    "resident": 1243520,
+    "tokens": 1024,
+    "seconds": 0.5124144999972486,
+    "setup": 0.05455539999820758,
+    "merge": 0.011014400002750335,
+    "evaluation": 0.02047409999795491,
+    "history": [
+      {
+        "tokens": 1024,
+        "loss": 5.633681297302246,
+        "elapsed": 0.5123891999974148
+      }
+    ],
+    "val_loss": 5.633681297302246,
+    "throughput": 1998.3821691335788,
+    "base_mm_estimate": 3510632448,
+    "rss": 1034297344,
+    "process_peak": 1142087680,
+    "vram": 42824704,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 720,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 100,
+    "params": 25337056,
+    "active_trainable": 25337056,
+    "resident": 25337056,
+    "tokens": 25600,
+    "seconds": 18.30924909999885,
+    "setup": 0.6353448999980174,
+    "merge": 0.00840460000836174,
+    "evaluation": 2.6415546999924118,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.0633771419525146,
+        "elapsed": 1.9561343999994278
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.8752362728118896,
+        "elapsed": 3.2873067000000447
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.7633426189422607,
+        "elapsed": 4.435587299998588
+      },
+      {
+        "tokens": 8192,
+        "loss": 2.7629363536834717,
+        "elapsed": 5.5795755999970424
+      },
+      {
+        "tokens": 10240,
+        "loss": 2.6821441650390625,
+        "elapsed": 8.505549899997277
+      },
+      {
+        "tokens": 12288,
+        "loss": 2.658421277999878,
+        "elapsed": 9.72206659999938
+      },
+      {
+        "tokens": 14336,
+        "loss": 2.5934150218963623,
+        "elapsed": 10.898058499999024
+      },
+      {
+        "tokens": 16384,
+        "loss": 2.65769362449646,
+        "elapsed": 12.079098799997155
+      },
+      {
+        "tokens": 18432,
+        "loss": 2.6665358543395996,
+        "elapsed": 13.31279050000012
+      },
+      {
+        "tokens": 20480,
+        "loss": 2.667849540710449,
+        "elapsed": 14.769727399998374
+      },
+      {
+        "tokens": 22528,
+        "loss": 2.658891439437866,
+        "elapsed": 15.916057299997192
+      },
+      {
+        "tokens": 24576,
+        "loss": 2.635148763656616,
+        "elapsed": 17.153666399997746
+      },
+      {
+        "tokens": 25600,
+        "loss": 2.654590606689453,
+        "elapsed": 18.309221599996818
+      }
+    ],
+    "val_loss": 2.654590606689453,
+    "throughput": 1398.2004319336945,
+    "base_mm_estimate": 3906994176000,
+    "rss": 1119076352,
+    "process_peak": 1142087680,
+    "vram": 483889152,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 448,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 9916288,
+    "active_trainable": 385536,
+    "resident": 10404864,
+    "tokens": 6144,
+    "seconds": 2.6269288000003144,
+    "setup": 0.2987132999987807,
+    "merge": 0.06505270000343444,
+    "evaluation": 0.15136990000246442,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.253169059753418,
+        "elapsed": 1.1698337000016181
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.813396453857422,
+        "elapsed": 1.9349082000007911
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.408504962921143,
+        "elapsed": 2.626884400000563
+      }
+    ],
+    "val_loss": 4.408504962921143,
+    "throughput": 2338.852884021548,
+    "base_mm_estimate": 186025771008,
+    "rss": 1060831232,
+    "process_peak": 1142087680,
+    "vram": 116989440,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 1,
+    "method": "relora",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 3.105396999999357,
+    "setup": 0.08002380000107223,
+    "merge": 0.030119299997750204,
+    "evaluation": 0.06784630000402103,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.376230239868164,
+        "elapsed": 1.4385657000020728
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.979989051818848,
+        "elapsed": 2.3206081000025733
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.531242847442627,
+        "elapsed": 3.1053140000003623
+      }
+    ],
+    "val_loss": 4.531242847442627,
+    "throughput": 1978.490994871597,
+    "base_mm_estimate": 40768634880,
+    "rss": 1032167424,
+    "process_peak": 1142087680,
+    "vram": 44143104,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 2,
+    "method": "direct",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 584896,
+    "resident": 1169792,
+    "tokens": 6144,
+    "seconds": 1.195731200001319,
+    "setup": 0.043157399999472545,
+    "merge": 0.006171300003188662,
+    "evaluation": 0.052308199999970384,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.184852600097656,
+        "elapsed": 0.3796666999987792
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.4938812255859375,
+        "elapsed": 0.8356430000021646
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.855057716369629,
+        "elapsed": 1.1956970999999612
+      }
+    ],
+    "val_loss": 3.855057716369629,
+    "throughput": 5138.278569626035,
+    "base_mm_estimate": 21063794688,
+    "rss": 1032196096,
+    "process_peak": 1142087680,
+    "vram": 54179328,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 320,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 20,
+    "params": 5117056,
+    "active_trainable": 5117056,
+    "resident": 5117056,
+    "tokens": 5120,
+    "seconds": 2.1922215999984473,
+    "setup": 0.1924550999974599,
+    "merge": 0.0005491999982041307,
+    "evaluation": 0.06723989999954938,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.371713876724243,
+        "elapsed": 0.8701990999979898
+      },
+      {
+        "tokens": 4096,
+        "loss": 3.1211562156677246,
+        "elapsed": 1.7375727999969968
+      },
+      {
+        "tokens": 5120,
+        "loss": 3.025084972381592,
+        "elapsed": 2.1921769000000495
+      }
+    ],
+    "val_loss": 3.025084972381592,
+    "throughput": 2335.530313178023,
+    "base_mm_estimate": 158544691200,
+    "rss": 1040404480,
+    "process_peak": 1142087680,
+    "vram": 133297664,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 320,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 20,
+    "params": 5117056,
+    "active_trainable": 5117056,
+    "resident": 5117056,
+    "tokens": 5120,
+    "seconds": 2.181829299999663,
+    "setup": 0.13289129999975557,
+    "merge": 0.001660099998844089,
+    "evaluation": 0.0699752000036824,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.4125282764434814,
+        "elapsed": 0.9222197000017331
+      },
+      {
+        "tokens": 4096,
+        "loss": 3.1418774127960205,
+        "elapsed": 1.6646467999999004
+      },
+      {
+        "tokens": 5120,
+        "loss": 2.9809324741363525,
+        "elapsed": 2.181793200001266
+      }
+    ],
+    "val_loss": 2.9809324741363525,
+    "throughput": 2346.6547085057437,
+    "base_mm_estimate": 158544691200,
+    "rss": 1045921792,
+    "process_peak": 1142087680,
+    "vram": 133297664,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 720,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 100,
+    "params": 25337056,
+    "active_trainable": 619456,
+    "resident": 26122112,
+    "tokens": 25600,
+    "seconds": 9.344557599997643,
+    "setup": 0.7790260999972816,
+    "merge": 0.2702304999984335,
+    "evaluation": 2.779325500006962,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 4.999669075012207,
+        "elapsed": 1.4773504999975557
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.399237632751465,
+        "elapsed": 2.126725099999021
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.903085708618164,
+        "elapsed": 2.766924499999732
+      },
+      {
+        "tokens": 8192,
+        "loss": 3.5171422958374023,
+        "elapsed": 3.569603299998562
+      },
+      {
+        "tokens": 10240,
+        "loss": 3.2424697875976562,
+        "elapsed": 4.215506399999867
+      },
+      {
+        "tokens": 12288,
+        "loss": 3.0628936290740967,
+        "elapsed": 4.873013299999002
+      },
+      {
+        "tokens": 14336,
+        "loss": 2.9492061138153076,
+        "elapsed": 5.525839599999017
+      },
+      {
+        "tokens": 16384,
+        "loss": 2.876145601272583,
+        "elapsed": 6.183558400000038
+      },
+      {
+        "tokens": 18432,
+        "loss": 2.822165012359619,
+        "elapsed": 6.833074699999997
+      },
+      {
+        "tokens": 20480,
+        "loss": 2.779449701309204,
+        "elapsed": 7.549945499999012
+      },
+      {
+        "tokens": 22528,
+        "loss": 2.744884967803955,
+        "elapsed": 8.223917999999685
+      },
+      {
+        "tokens": 24576,
+        "loss": 2.7123939990997314,
+        "elapsed": 8.89446719999978
+      },
+      {
+        "tokens": 25600,
+        "loss": 2.69882869720459,
+        "elapsed": 9.344530700000178
+      }
+    ],
+    "val_loss": 2.69882869720459,
+    "throughput": 2739.5625449412883,
+    "base_mm_estimate": 1967652864000,
+    "rss": 1122476032,
+    "process_peak": 1142087680,
+    "vram": 232848384,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 4,
+    "method": "direct",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 334192,
+    "resident": 1336768,
+    "tokens": 6144,
+    "seconds": 0.6022553000002517,
+    "setup": 0.058949499998561805,
+    "merge": 0.00958149999496527,
+    "evaluation": 0.024186200000258395,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.467276573181152,
+        "elapsed": 0.24365160000161268
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.187530517578125,
+        "elapsed": 0.41936079999868525
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.864039421081543,
+        "elapsed": 0.6022311999986414
+      }
+    ],
+    "val_loss": 4.864039421081543,
+    "throughput": 10201.653684072904,
+    "base_mm_estimate": 11211374592,
+    "rss": 1033588736,
+    "process_peak": 1142087680,
+    "vram": 56858112,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 448,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 9916288,
+    "active_trainable": 9916288,
+    "resident": 9916288,
+    "tokens": 6144,
+    "seconds": 1.480484299998352,
+    "setup": 0.17341449999730685,
+    "merge": 0.001043500000378117,
+    "evaluation": 0.12900649999573943,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.245898723602295,
+        "elapsed": 0.6096503999979177
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.961301326751709,
+        "elapsed": 1.043306699997629
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.82763409614563,
+        "elapsed": 1.4804479999984324
+      }
+    ],
+    "val_loss": 2.82763409614563,
+    "throughput": 4149.993350153622,
+    "base_mm_estimate": 367823683584,
+    "rss": 1060691968,
+    "process_peak": 1142087680,
+    "vram": 219309568,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 2,
+    "method": "direct",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 584896,
+    "resident": 1169792,
+    "tokens": 6144,
+    "seconds": 0.912601200001518,
+    "setup": 0.04142839999985881,
+    "merge": 0.004549100001895567,
+    "evaluation": 0.02706930000204011,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.192793846130371,
+        "elapsed": 0.30521760000192444
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.486267566680908,
+        "elapsed": 0.5829207000024326
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.806899070739746,
+        "elapsed": 0.9125748000005842
+      }
+    ],
+    "val_loss": 3.806899070739746,
+    "throughput": 6732.404033645562,
+    "base_mm_estimate": 21063794688,
+    "rss": 1033109504,
+    "process_peak": 1142087680,
+    "vram": 54179328,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 4,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 103792,
+    "resident": 1410496,
+    "tokens": 6144,
+    "seconds": 0.7930713999994623,
+    "setup": 0.05880059999981313,
+    "merge": 0.04989199999545235,
+    "evaluation": 0.04506799999944633,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.666416645050049,
+        "elapsed": 0.31337429999985034
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.583566665649414,
+        "elapsed": 0.5551669999986188
+      },
+      {
+        "tokens": 6144,
+        "loss": 5.502091884613037,
+        "elapsed": 0.7930452999971749
+      }
+    ],
+    "val_loss": 5.502091884613037,
+    "throughput": 7747.095658731567,
+    "base_mm_estimate": 11211374592,
+    "rss": 1033113600,
+    "process_peak": 1142087680,
+    "vram": 45504000,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 448,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 40,
+    "params": 9916288,
+    "active_trainable": 9916288,
+    "resident": 9916288,
+    "tokens": 10240,
+    "seconds": 2.366036000003078,
+    "setup": 0.15524900000309572,
+    "merge": 0.0013515999999071937,
+    "evaluation": 0.20827850000205217,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.2125771045684814,
+        "elapsed": 0.6212675000024319
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.9561376571655273,
+        "elapsed": 1.0739303000009386
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.7921361923217773,
+        "elapsed": 1.5039601000025868
+      },
+      {
+        "tokens": 8192,
+        "loss": 2.7406485080718994,
+        "elapsed": 1.9360247000004165
+      },
+      {
+        "tokens": 10240,
+        "loss": 2.687702178955078,
+        "elapsed": 2.3660159000028216
+      }
+    ],
+    "val_loss": 2.687702178955078,
+    "throughput": 4327.9138609838055,
+    "base_mm_estimate": 613039472640,
+    "rss": 1068142592,
+    "process_peak": 1142087680,
+    "vram": 219310080,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 448,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 9916288,
+    "active_trainable": 385536,
+    "resident": 10404864,
+    "tokens": 6144,
+    "seconds": 1.1660768000001553,
+    "setup": 0.14778750000186847,
+    "merge": 0.023485300000174902,
+    "evaluation": 0.1388342999962333,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.203110694885254,
+        "elapsed": 0.5211825000005774
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.765035629272461,
+        "elapsed": 0.8564906999999948
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.3638715744018555,
+        "elapsed": 1.1660541000019293
+      }
+    ],
+    "val_loss": 4.3638715744018555,
+    "throughput": 5268.949695250932,
+    "base_mm_estimate": 186025771008,
+    "rss": 1060868096,
+    "process_peak": 1142087680,
+    "vram": 116989440,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 4,
+    "params": 1086304,
+    "active_trainable": 1086304,
+    "resident": 1086304,
+    "tokens": 1024,
+    "seconds": 0.21601820000068983,
+    "setup": 0.032951799999864306,
+    "merge": 0.00017250000018975697,
+    "evaluation": 0.006708900000376161,
+    "history": [
+      {
+        "tokens": 1024,
+        "loss": 5.183070182800293,
+        "elapsed": 0.2159938000004331
+      }
+    ],
+    "val_loss": 5.183070182800293,
+    "throughput": 4740.341323077083,
+    "base_mm_estimate": 6794772480,
+    "rss": 1031077888,
+    "process_peak": 1142087680,
+    "vram": 52839424,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 320,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 5117056,
+    "active_trainable": 5117056,
+    "resident": 5117056,
+    "tokens": 6144,
+    "seconds": 1.0829529000002367,
+    "setup": 0.0569030999977258,
+    "merge": 0.00045789999785483815,
+    "evaluation": 0.058489899998676265,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.371713876724243,
+        "elapsed": 0.39758339999752934
+      },
+      {
+        "tokens": 4096,
+        "loss": 3.1211562156677246,
+        "elapsed": 0.7519830999990518
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.912991762161255,
+        "elapsed": 1.0829353999979503
+      }
+    ],
+    "val_loss": 2.912991762161255,
+    "throughput": 5673.376930796027,
+    "base_mm_estimate": 190253629440,
+    "rss": 1043894272,
+    "process_peak": 1142087680,
+    "vram": 133297664,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 720,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 25337056,
+    "active_trainable": 25337056,
+    "resident": 25337056,
+    "tokens": 6144,
+    "seconds": 3.7341565000024275,
+    "setup": 0.29259020000245073,
+    "merge": 0.0008058999992499594,
+    "evaluation": 0.6062636000024213,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.0633771419525146,
+        "elapsed": 1.4443148999998812
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.8752362728118896,
+        "elapsed": 2.590232800001104
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.7633426189422607,
+        "elapsed": 3.734135500002594
+      }
+    ],
+    "val_loss": 2.7633426189422607,
+    "throughput": 1645.3515003980165,
+    "base_mm_estimate": 937678602240,
+    "rss": 1121361920,
+    "process_peak": 1142087680,
+    "vram": 483886592,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 4,
+    "params": 1086304,
+    "active_trainable": 124096,
+    "resident": 1243520,
+    "tokens": 1024,
+    "seconds": 0.20173950000025798,
+    "setup": 0.04593100000056438,
+    "merge": 0.005762600001617102,
+    "evaluation": 0.007182199999078875,
+    "history": [
+      {
+        "tokens": 1024,
+        "loss": 5.664577484130859,
+        "elapsed": 0.2017234000013559
+      }
+    ],
+    "val_loss": 5.664577484130859,
+    "throughput": 5075.852770521839,
+    "base_mm_estimate": 3510632448,
+    "rss": 1032155136,
+    "process_peak": 1142087680,
+    "vram": 42824704,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 320,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 5117056,
+    "active_trainable": 5117056,
+    "resident": 5117056,
+    "tokens": 6144,
+    "seconds": 1.0808356999987154,
+    "setup": 0.05953880000015488,
+    "merge": 0.0003853999987768475,
+    "evaluation": 0.05857530000139377,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.4125282764434814,
+        "elapsed": 0.40026009999928647
+      },
+      {
+        "tokens": 4096,
+        "loss": 3.1418774127960205,
+        "elapsed": 0.7272754000005079
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.895623207092285,
+        "elapsed": 1.0808113999992202
+      }
+    ],
+    "val_loss": 2.895623207092285,
+    "throughput": 5684.49025139279,
+    "base_mm_estimate": 190253629440,
+    "rss": 1044164608,
+    "process_peak": 1142087680,
+    "vram": 133297664,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 4,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 103792,
+    "resident": 1410496,
+    "tokens": 6144,
+    "seconds": 0.5866801000011037,
+    "setup": 0.03847200000018347,
+    "merge": 0.02807030000622035,
+    "evaluation": 0.023598699997819494,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.655999183654785,
+        "elapsed": 0.22418050000123912
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.575395107269287,
+        "elapsed": 0.3887864999996964
+      },
+      {
+        "tokens": 6144,
+        "loss": 5.495845317840576,
+        "elapsed": 0.5866615000013553
+      }
+    ],
+    "val_loss": 5.495845317840576,
+    "throughput": 10472.487476545466,
+    "base_mm_estimate": 11211374592,
+    "rss": 1034448896,
+    "process_peak": 1142087680,
+    "vram": 45504000,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 4,
+    "params": 1086304,
+    "active_trainable": 1086304,
+    "resident": 1086304,
+    "tokens": 1024,
+    "seconds": 0.19208480000088457,
+    "setup": 0.02694100000007893,
+    "merge": 0.00014830000145593658,
+    "evaluation": 0.006891999997606035,
+    "history": [
+      {
+        "tokens": 1024,
+        "loss": 5.225428104400635,
+        "elapsed": 0.1920600999983435
+      }
+    ],
+    "val_loss": 5.225428104400635,
+    "throughput": 5330.978817664304,
+    "base_mm_estimate": 6794772480,
+    "rss": 1034534912,
+    "process_peak": 1142087680,
+    "vram": 52839424,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 1,
+    "method": "recursive",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 1.8386590000009164,
+    "setup": 0.025129699999524746,
+    "merge": 0.026776999999128748,
+    "evaluation": 0.03368359999512904,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.404257774353027,
+        "elapsed": 0.5209873999992851
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.0688700675964355,
+        "elapsed": 1.0411519999979646
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.714154243469238,
+        "elapsed": 1.8386327999978676
+      }
+    ],
+    "val_loss": 4.714154243469238,
+    "throughput": 3341.565782451742,
+    "base_mm_estimate": 40768634880,
+    "rss": 1034534912,
+    "process_peak": 1142087680,
+    "vram": 45756416,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 448,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 40,
+    "params": 9916288,
+    "active_trainable": 9916288,
+    "resident": 9916288,
+    "tokens": 10240,
+    "seconds": 6.144567300001654,
+    "setup": 0.23827829999936512,
+    "merge": 0.001977799998712726,
+    "evaluation": 0.3487505999983114,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.2608916759490967,
+        "elapsed": 1.8045368000020972
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.961422920227051,
+        "elapsed": 3.410511400001269
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.819899320602417,
+        "elapsed": 4.574212399998942
+      },
+      {
+        "tokens": 8192,
+        "loss": 2.7751572132110596,
+        "elapsed": 5.473767499999667
+      },
+      {
+        "tokens": 10240,
+        "loss": 2.676837205886841,
+        "elapsed": 6.144523200000549
+      }
+    ],
+    "val_loss": 2.676837205886841,
+    "throughput": 1666.5127909002224,
+    "base_mm_estimate": 613039472640,
+    "rss": 1070661632,
+    "process_peak": 1142087680,
+    "vram": 219310080,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 720,
+    "x": 1,
+    "method": "dense",
+    "budget": "proportional",
+    "steps": 100,
+    "params": 25337056,
+    "active_trainable": 25337056,
+    "resident": 25337056,
+    "tokens": 25600,
+    "seconds": 15.151020699999208,
+    "setup": 0.5366579000001366,
+    "merge": 0.025017900003149407,
+    "evaluation": 2.6343842999995104,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.1583263874053955,
+        "elapsed": 1.6939762000001792
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.8687944412231445,
+        "elapsed": 2.8775042000015674
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.778553009033203,
+        "elapsed": 4.031095999998797
+      },
+      {
+        "tokens": 8192,
+        "loss": 2.7669358253479004,
+        "elapsed": 5.186741199999233
+      },
+      {
+        "tokens": 10240,
+        "loss": 2.6641557216644287,
+        "elapsed": 6.351053900001716
+      },
+      {
+        "tokens": 12288,
+        "loss": 2.6617772579193115,
+        "elapsed": 7.521522800001549
+      },
+      {
+        "tokens": 14336,
+        "loss": 2.6915152072906494,
+        "elapsed": 8.673015000000305
+      },
+      {
+        "tokens": 16384,
+        "loss": 2.6698975563049316,
+        "elapsed": 9.825033799999801
+      },
+      {
+        "tokens": 18432,
+        "loss": 2.682112216949463,
+        "elapsed": 11.002792999999656
+      },
+      {
+        "tokens": 20480,
+        "loss": 2.6664934158325195,
+        "elapsed": 12.158222699999897
+      },
+      {
+        "tokens": 22528,
+        "loss": 2.625187397003174,
+        "elapsed": 13.309224200002063
+      },
+      {
+        "tokens": 24576,
+        "loss": 2.6267244815826416,
+        "elapsed": 14.46664729999975
+      },
+      {
+        "tokens": 25600,
+        "loss": 2.6062588691711426,
+        "elapsed": 15.150985899999796
+      }
+    ],
+    "val_loss": 2.6062588691711426,
+    "throughput": 1689.6551398679917,
+    "base_mm_estimate": 3906994176000,
+    "rss": 1119887360,
+    "process_peak": 1142087680,
+    "vram": 483889152,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 720,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 25337056,
+    "active_trainable": 25337056,
+    "resident": 25337056,
+    "tokens": 6144,
+    "seconds": 4.012983100001293,
+    "setup": 0.4735452000022633,
+    "merge": 0.0022728999974788167,
+    "evaluation": 0.6384485000016866,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 3.1583263874053955,
+        "elapsed": 1.6393188000001828
+      },
+      {
+        "tokens": 4096,
+        "loss": 2.8687944412231445,
+        "elapsed": 2.7952964000032807
+      },
+      {
+        "tokens": 6144,
+        "loss": 2.778553009033203,
+        "elapsed": 4.012958900002559
+      }
+    ],
+    "val_loss": 2.778553009033203,
+    "throughput": 1531.0306190918225,
+    "base_mm_estimate": 937678602240,
+    "rss": 1094635520,
+    "process_peak": 1142087680,
+    "vram": 483886592,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 124096,
+    "resident": 1243520,
+    "tokens": 6144,
+    "seconds": 2.1537966999967466,
+    "setup": 0.15706719999798224,
+    "merge": 0.05118620000212104,
+    "evaluation": 0.04792010000164737,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.544734954833984,
+        "elapsed": 0.6739463999983855
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.367716312408447,
+        "elapsed": 1.2114682999999786
+      },
+      {
+        "tokens": 6144,
+        "loss": 5.190756320953369,
+        "elapsed": 2.1537466999980097
+      }
+    ],
+    "val_loss": 5.190756320953369,
+    "throughput": 2852.636927157183,
+    "base_mm_estimate": 21063794688,
+    "rss": 982958080,
+    "process_peak": 1142087680,
+    "vram": 42825216,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 124096,
+    "resident": 1243520,
+    "tokens": 6144,
+    "seconds": 2.3355617000015627,
+    "setup": 0.06144010000207345,
+    "merge": 0.04849929999909364,
+    "evaluation": 0.16131619999941904,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.572009563446045,
+        "elapsed": 1.017192300001625
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.409822463989258,
+        "elapsed": 1.6200411999998323
+      },
+      {
+        "tokens": 6144,
+        "loss": 5.247869491577148,
+        "elapsed": 2.335535500002152
+      }
+    ],
+    "val_loss": 5.247869491577148,
+    "throughput": 2630.6305673688216,
+    "base_mm_estimate": 21063794688,
+    "rss": 982958080,
+    "process_peak": 1142087680,
+    "vram": 42825216,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 1086304,
+    "resident": 1086304,
+    "tokens": 6144,
+    "seconds": 4.112224599997717,
+    "setup": 0.06377839999913704,
+    "merge": 0.0007561999991594348,
+    "evaluation": 0.10144240000227,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 4.477878093719482,
+        "elapsed": 1.5035188000001654
+      },
+      {
+        "tokens": 4096,
+        "loss": 3.488616466522217,
+        "elapsed": 2.997834800000419
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.2940592765808105,
+        "elapsed": 4.11218960000042
+      }
+    ],
+    "val_loss": 3.2940592765808105,
+    "throughput": 1494.0818164463612,
+    "base_mm_estimate": 40768634880,
+    "rss": 982958080,
+    "process_peak": 1142087680,
+    "vram": 52839936,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 1086304,
+    "resident": 1086304,
+    "tokens": 6144,
+    "seconds": 2.8634906000006595,
+    "setup": 0.09510720000253059,
+    "merge": 0.0010573000035947189,
+    "evaluation": 0.0509247999980289,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 4.492967128753662,
+        "elapsed": 0.971441000001505
+      },
+      {
+        "tokens": 4096,
+        "loss": 3.5188791751861572,
+        "elapsed": 1.7717369000019971
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.3184776306152344,
+        "elapsed": 2.863458300002094
+      }
+    ],
+    "val_loss": 3.3184776306152344,
+    "throughput": 2145.633025650088,
+    "base_mm_estimate": 40768634880,
+    "rss": 982999040,
+    "process_peak": 1142087680,
+    "vram": 52839936,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 1,
+    "method": "lora",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 3.4738887999992585,
+    "setup": 0.05134080000061658,
+    "merge": 0.0005885999999009073,
+    "evaluation": 0.150046900002053,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.37554407119751,
+        "elapsed": 1.2142281000014918
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.874720573425293,
+        "elapsed": 2.6143377000007604
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.064877510070801,
+        "elapsed": 3.473864899999171
+      }
+    ],
+    "val_loss": 4.064877510070801,
+    "throughput": 1768.62310618616,
+    "base_mm_estimate": 40768634880,
+    "rss": 982999040,
+    "process_peak": 1142087680,
+    "vram": 44732928,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 720,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 25337056,
+    "active_trainable": 619456,
+    "resident": 26122112,
+    "tokens": 6144,
+    "seconds": 2.9949074999967706,
+    "setup": 0.4584517000002961,
+    "merge": 0.08202790000359528,
+    "evaluation": 0.6379310999982408,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 4.971060276031494,
+        "elapsed": 1.2732517999975244
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.33899450302124,
+        "elapsed": 2.2246290999974008
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.837412118911743,
+        "elapsed": 2.9948796999997285
+      }
+    ],
+    "val_loss": 3.837412118911743,
+    "throughput": 2051.4823913615446,
+    "base_mm_estimate": 472236687360,
+    "rss": 1078243328,
+    "process_peak": 1142087680,
+    "vram": 232845824,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 448,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 40,
+    "params": 9916288,
+    "active_trainable": 385536,
+    "resident": 10404864,
+    "tokens": 10240,
+    "seconds": 3.6916204999979527,
+    "setup": 0.22158829999898444,
+    "merge": 0.07799780000277678,
+    "evaluation": 0.23870399999941583,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.203110694885254,
+        "elapsed": 0.735771299998305
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.765035629272461,
+        "elapsed": 1.484812200000306
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.3638715744018555,
+        "elapsed": 2.0986132999969414
+      },
+      {
+        "tokens": 8192,
+        "loss": 4.003461837768555,
+        "elapsed": 2.838801499998226
+      },
+      {
+        "tokens": 10240,
+        "loss": 3.695883274078369,
+        "elapsed": 3.6915945000000647
+      }
+    ],
+    "val_loss": 3.695883274078369,
+    "throughput": 2773.8495871950213,
+    "base_mm_estimate": 310042951680,
+    "rss": 1024253952,
+    "process_peak": 1142087680,
+    "vram": 116989952,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 1,
+    "method": "lora",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 3.335265999998228,
+    "setup": 0.06057399999917834,
+    "merge": 0.0005000000019208528,
+    "evaluation": 0.0584294000036607,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.376230239868164,
+        "elapsed": 1.1041278000011516
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.858938217163086,
+        "elapsed": 1.9867902000005415
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.023676872253418,
+        "elapsed": 3.335235400001693
+      }
+    ],
+    "val_loss": 4.023676872253418,
+    "throughput": 1842.1319319068598,
+    "base_mm_estimate": 40768634880,
+    "rss": 981655552,
+    "process_peak": 1142087680,
+    "vram": 44732928,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 1,
+    "method": "lora",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 4.136244900000747,
+    "setup": 0.04732259999946109,
+    "merge": 0.00048009999954956584,
+    "evaluation": 0.19480359999579377,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.3381147384643555,
+        "elapsed": 1.3734245999985433
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.809973239898682,
+        "elapsed": 2.7938103999986197
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.981682777404785,
+        "elapsed": 4.136219699998037
+      }
+    ],
+    "val_loss": 3.981682777404785,
+    "throughput": 1485.4052766553764,
+    "base_mm_estimate": 40768634880,
+    "rss": 981671936,
+    "process_peak": 1142087680,
+    "vram": 44732928,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 320,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 5117056,
+    "active_trainable": 275456,
+    "resident": 5466112,
+    "tokens": 6144,
+    "seconds": 2.3436757999988913,
+    "setup": 0.13971509999828413,
+    "merge": 0.08559740000055172,
+    "evaluation": 0.08414840000114054,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.359090328216553,
+        "elapsed": 0.9620981000007305
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.026299953460693,
+        "elapsed": 1.618068799998582
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.704940319061279,
+        "elapsed": 2.343648599999142
+      }
+    ],
+    "val_loss": 4.704940319061279,
+    "throughput": 2621.522993923864,
+    "base_mm_estimate": 96636764160,
+    "rss": 993230848,
+    "process_peak": 1142087680,
+    "vram": 77868544,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 144,
+    "x": 4,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 103792,
+    "resident": 1410496,
+    "tokens": 6144,
+    "seconds": 1.2407263000022795,
+    "setup": 0.07838439999977709,
+    "merge": 0.04470549999314244,
+    "evaluation": 0.05621480000263546,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.635861873626709,
+        "elapsed": 0.4758517000009306
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.547701358795166,
+        "elapsed": 0.8467099000008602
+      },
+      {
+        "tokens": 6144,
+        "loss": 5.460330963134766,
+        "elapsed": 1.240699300000415
+      }
+    ],
+    "val_loss": 5.460330963134766,
+    "throughput": 4951.938231654082,
+    "base_mm_estimate": 11211374592,
+    "rss": 986521600,
+    "process_peak": 1142087680,
+    "vram": 45504000,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 1,
+    "method": "hira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 2.7597468999993,
+    "setup": 0.05142069999783416,
+    "merge": 0.0005424000009952579,
+    "evaluation": 0.07776369999919552,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.404257774353027,
+        "elapsed": 0.9602078999996593
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.068575859069824,
+        "elapsed": 1.879608700000972
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.712864875793457,
+        "elapsed": 2.759715899999719
+      }
+    ],
+    "val_loss": 4.712864875793457,
+    "throughput": 2226.2911138704635,
+    "base_mm_estimate": 40768634880,
+    "rss": 986529792,
+    "process_peak": 1142087680,
+    "vram": 45756416,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 1,
+    "method": "hira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 2.5954977000001236,
+    "setup": 0.050372699999570614,
+    "merge": 0.0005386000048019923,
+    "evaluation": 0.07396259999950416,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.408120155334473,
+        "elapsed": 0.8555508000026748
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.064856052398682,
+        "elapsed": 1.782204200000706
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.699844837188721,
+        "elapsed": 2.595467400002235
+      }
+    ],
+    "val_loss": 4.699844837188721,
+    "throughput": 2367.176052592806,
+    "base_mm_estimate": 40768634880,
+    "rss": 986537984,
+    "process_peak": 1142087680,
+    "vram": 45756416,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 320,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 5117056,
+    "active_trainable": 275456,
+    "resident": 5466112,
+    "tokens": 6144,
+    "seconds": 1.969078799997078,
+    "setup": 0.12835319999794592,
+    "merge": 0.051531499997508945,
+    "evaluation": 0.08071449999988545,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.362277984619141,
+        "elapsed": 0.7292457999974431
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.036908149719238,
+        "elapsed": 1.4389362999972946
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.723435878753662,
+        "elapsed": 1.9690475999996124
+      }
+    ],
+    "val_loss": 4.723435878753662,
+    "throughput": 3120.240794837219,
+    "base_mm_estimate": 96636764160,
+    "rss": 995147776,
+    "process_peak": 1142087680,
+    "vram": 77868544,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 720,
+    "x": 2,
+    "method": "rehira",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 25337056,
+    "active_trainable": 619456,
+    "resident": 26122112,
+    "tokens": 6144,
+    "seconds": 3.3454089000006206,
+    "setup": 0.4290048000002571,
+    "merge": 0.06492249999791966,
+    "evaluation": 0.6434737999989011,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 4.994979381561279,
+        "elapsed": 1.3743962000007741
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.387213706970215,
+        "elapsed": 2.4073427000002994
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.9003939628601074,
+        "elapsed": 3.3453826000004483
+      }
+    ],
+    "val_loss": 3.9003939628601074,
+    "throughput": 1836.5467970145176,
+    "base_mm_estimate": 472236687360,
+    "rss": 1071964160,
+    "process_peak": 1142087680,
+    "vram": 232845824,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 2,
+    "method": "direct",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 584896,
+    "resident": 1169792,
+    "tokens": 6144,
+    "seconds": 1.5397105000010924,
+    "setup": 0.06136750000223401,
+    "merge": 0.005278699994960334,
+    "evaluation": 0.030916000006982358,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.227617263793945,
+        "elapsed": 0.6157387000021117
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.592179298400879,
+        "elapsed": 0.9885119000027771
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.954479217529297,
+        "elapsed": 1.5393165000023146
+      }
+    ],
+    "val_loss": 3.954479217529297,
+    "throughput": 3990.3605255635007,
+    "base_mm_estimate": 21063794688,
+    "rss": 980062208,
+    "process_peak": 1142087680,
+    "vram": 54179328,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 1,
+    "method": "dense",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 1086304,
+    "resident": 1086304,
+    "tokens": 6144,
+    "seconds": 2.586810400000104,
+    "setup": 0.03347410000060336,
+    "merge": 0.000517699994816212,
+    "evaluation": 0.05326549999881536,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 4.580875396728516,
+        "elapsed": 1.0322814999999537
+      },
+      {
+        "tokens": 4096,
+        "loss": 3.5485081672668457,
+        "elapsed": 1.7893977999992785
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.2791056632995605,
+        "elapsed": 2.5867829999988317
+      }
+    ],
+    "val_loss": 3.2791056632995605,
+    "throughput": 2375.1257533214466,
+    "base_mm_estimate": 40768634880,
+    "rss": 980062208,
+    "process_peak": 1142087680,
+    "vram": 52839936,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 448,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 40,
+    "params": 9916288,
+    "active_trainable": 385536,
+    "resident": 10404864,
+    "tokens": 10240,
+    "seconds": 4.674056500000006,
+    "setup": 0.269064599997364,
+    "merge": 0.09287680000124965,
+    "evaluation": 0.25279280000540894,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.253169059753418,
+        "elapsed": 0.9275199999974575
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.813396453857422,
+        "elapsed": 1.8815899000001082
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.408504962921143,
+        "elapsed": 2.8300976999998966
+      },
+      {
+        "tokens": 8192,
+        "loss": 4.040318489074707,
+        "elapsed": 3.8116869000004954
+      },
+      {
+        "tokens": 10240,
+        "loss": 3.7178750038146973,
+        "elapsed": 4.6740284000006795
+      }
+    ],
+    "val_loss": 3.7178750038146973,
+    "throughput": 2190.816478149117,
+    "base_mm_estimate": 310042951680,
+    "rss": 1015508992,
+    "process_peak": 1142087680,
+    "vram": 116989952,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 320,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 20,
+    "params": 5117056,
+    "active_trainable": 275456,
+    "resident": 5466112,
+    "tokens": 5120,
+    "seconds": 2.0557292999983474,
+    "setup": 0.18582550000064657,
+    "merge": 0.055489100002887426,
+    "evaluation": 0.10401249999631546,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.366910457611084,
+        "elapsed": 0.8259588999972038
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.038193702697754,
+        "elapsed": 1.6541002999983903
+      },
+      {
+        "tokens": 5120,
+        "loss": 4.879668235778809,
+        "elapsed": 2.055702099998598
+      }
+    ],
+    "val_loss": 4.879668235778809,
+    "throughput": 2490.600294505758,
+    "base_mm_estimate": 80530636800,
+    "rss": 995155968,
+    "process_peak": 1142087680,
+    "vram": 77868544,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 4,
+    "method": "direct",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 334192,
+    "resident": 1336768,
+    "tokens": 6144,
+    "seconds": 1.242772800000239,
+    "setup": 0.08966110000255867,
+    "merge": 0.014237800001865253,
+    "evaluation": 0.05797919999531587,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.48193883895874,
+        "elapsed": 0.5214656999996805
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.195823669433594,
+        "elapsed": 0.8566628000007768
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.870614528656006,
+        "elapsed": 1.241116900000634
+      }
+    ],
+    "val_loss": 4.870614528656006,
+    "throughput": 4943.783771256354,
+    "base_mm_estimate": 11211374592,
+    "rss": 985739264,
+    "process_peak": 1142087680,
+    "vram": 56858112,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 144,
+    "x": 4,
+    "method": "direct",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 334192,
+    "resident": 1336768,
+    "tokens": 6144,
+    "seconds": 1.1791255999996793,
+    "setup": 0.0998704000012367,
+    "merge": 0.02128870000160532,
+    "evaluation": 0.05794859999878099,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.491666793823242,
+        "elapsed": 0.5593613000019104
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.232905387878418,
+        "elapsed": 0.8831632000001264
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.9393463134765625,
+        "elapsed": 1.179101300000184
+      }
+    ],
+    "val_loss": 4.9393463134765625,
+    "throughput": 5210.640834192449,
+    "base_mm_estimate": 11211374592,
+    "rss": 985743360,
+    "process_peak": 1142087680,
+    "vram": 56858112,
+    "reserved": 541065216
+  },
+  {
+    "seed": 73,
+    "width": 720,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 100,
+    "params": 25337056,
+    "active_trainable": 619456,
+    "resident": 26122112,
+    "tokens": 25600,
+    "seconds": 9.614557100001548,
+    "setup": 0.5284829999982321,
+    "merge": 0.2429666999996698,
+    "evaluation": 2.7661610999966797,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 4.971060276031494,
+        "elapsed": 1.8289981000016269
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.33899450302124,
+        "elapsed": 2.6960712000000058
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.837412118911743,
+        "elapsed": 3.3345717000011064
+      },
+      {
+        "tokens": 8192,
+        "loss": 3.471869707107544,
+        "elapsed": 3.9757271999988006
+      },
+      {
+        "tokens": 10240,
+        "loss": 3.212999105453491,
+        "elapsed": 4.618611499998224
+      },
+      {
+        "tokens": 12288,
+        "loss": 3.0390119552612305,
+        "elapsed": 5.339062600000034
+      },
+      {
+        "tokens": 14336,
+        "loss": 2.926877975463867,
+        "elapsed": 5.98064979999981
+      },
+      {
+        "tokens": 16384,
+        "loss": 2.8574492931365967,
+        "elapsed": 6.621944300000905
+      },
+      {
+        "tokens": 18432,
+        "loss": 2.8115525245666504,
+        "elapsed": 7.255363899999793
+      },
+      {
+        "tokens": 20480,
+        "loss": 2.7834744453430176,
+        "elapsed": 7.901420099999086
+      },
+      {
+        "tokens": 22528,
+        "loss": 2.759938955307007,
+        "elapsed": 8.541066300000239
+      },
+      {
+        "tokens": 24576,
+        "loss": 2.7407450675964355,
+        "elapsed": 9.17844949999926
+      },
+      {
+        "tokens": 25600,
+        "loss": 2.7318973541259766,
+        "elapsed": 9.614471600001707
+      }
+    ],
+    "val_loss": 2.7318973541259766,
+    "throughput": 2662.6291501244377,
+    "base_mm_estimate": 1967652864000,
+    "rss": 1046622208,
+    "process_peak": 1142087680,
+    "vram": 232848384,
+    "reserved": 541065216
+  },
+  {
+    "seed": 17,
+    "width": 144,
+    "x": 1,
+    "method": "recursive",
+    "budget": "fixed",
+    "steps": 24,
+    "params": 1086304,
+    "active_trainable": 164704,
+    "resident": 1160032,
+    "tokens": 6144,
+    "seconds": 1.6400063000000955,
+    "setup": 0.04326460000083898,
+    "merge": 0.022674200001347344,
+    "evaluation": 0.029775199996947777,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 5.408120155334473,
+        "elapsed": 0.5850221000000602
+      },
+      {
+        "tokens": 4096,
+        "loss": 5.065120220184326,
+        "elapsed": 1.1351350000004459
+      },
+      {
+        "tokens": 6144,
+        "loss": 4.701204776763916,
+        "elapsed": 1.6399813999996695
+      }
+    ],
+    "val_loss": 4.701204776763916,
+    "throughput": 3746.3270720360297,
+    "base_mm_estimate": 40768634880,
+    "rss": 964579328,
+    "process_peak": 1142087680,
+    "vram": 45756416,
+    "reserved": 541065216
+  },
+  {
+    "seed": 37,
+    "width": 720,
+    "x": 2,
+    "method": "rehira",
+    "budget": "proportional",
+    "steps": 100,
+    "params": 25337056,
+    "active_trainable": 619456,
+    "resident": 26122112,
+    "tokens": 25600,
+    "seconds": 9.039458899998863,
+    "setup": 0.3081117000001541,
+    "merge": 0.23855230000481242,
+    "evaluation": 2.7698111000026984,
+    "history": [
+      {
+        "tokens": 2048,
+        "loss": 4.994979381561279,
+        "elapsed": 0.9887906999974803
+      },
+      {
+        "tokens": 4096,
+        "loss": 4.387213706970215,
+        "elapsed": 1.6277454000010039
+      },
+      {
+        "tokens": 6144,
+        "loss": 3.9003939628601074,
+        "elapsed": 2.2911019999992277
+      },
+      {
+        "tokens": 8192,
+        "loss": 3.534024953842163,
+        "elapsed": 2.978134400000272
+      },
+      {
+        "tokens": 10240,
+        "loss": 3.2748849391937256,
+        "elapsed": 3.7538562000008824
+      },
+      {
+        "tokens": 12288,
+        "loss": 3.092198610305786,
+        "elapsed": 4.401789699997607
+      },
+      {
+        "tokens": 14336,
+        "loss": 2.9730160236358643,
+        "elapsed": 5.1188003999996
+      },
+      {
+        "tokens": 16384,
+        "loss": 2.8972971439361572,
+        "elapsed": 5.77898020000066
+      },
+      {
+        "tokens": 18432,
+        "loss": 2.8476452827453613,
+        "elapsed": 6.561295499999687
+      },
+      {
+        "tokens": 20480,
+        "loss": 2.8112752437591553,
+        "elapsed": 7.200102999999217
+      },
+      {
+        "tokens": 22528,
+        "loss": 2.78019118309021,
+        "elapsed": 7.83997029999955
+      },
+      {
+        "tokens": 24576,
+        "loss": 2.7584493160247803,
+        "elapsed": 8.570324100001017
+      },
+      {
+        "tokens": 25600,
+        "loss": 2.749307155609131,
+        "elapsed": 9.039432800000213
+      }
+    ],
+    "val_loss": 2.749307155609131,
+    "throughput": 2832.0279214946395,
+    "base_mm_estimate": 1967652864000,
+    "rss": 1054625792,
+    "process_peak": 1142087680,
+    "vram": 232848384,
+    "reserved": 541065216
+  }
+]

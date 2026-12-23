@@ -1,0 +1,49 @@
+{
+  "phase": "IV",
+  "archive": {
+    "archive": "C:\\Users\\B.Shanker\\Documents\\Codex\\2026-12-22\\we-now-have-a-new-training-2\\outputs\\REHiRA-CONVERGENCE.zip",
+    "exists": true,
+    "checked": 131,
+    "mismatches": [],
+    "doc_contains_original": [
+      "MILESTONES.md",
+      "README.md",
+      "research\\math.md",
+      "research\\REPORT.md"
+    ],
+    "qualified": true
+  },
+  "audit": {
+    "phase_ii_primary": {
+      "file": "experiments/convergence/serial.py",
+      "model": "Model",
+      "final_path": "model(ids, j=None)",
+      "fragment_role": "FFN channel parameter views",
+      "reconstruction": "concatenate channel blocks into one dense FFN",
+      "inference_ensemble": false,
+      "logit_averaging": false,
+      "parameter_count_preserved": true
+    },
+    "phase_iii_deviation": {
+      "file": "experiments/armageddon/engine.py",
+      "model": "Worker bank",
+      "final_path": "reduce_logits(stack(net(fragment)))",
+      "fragment_role": "independent complete predictor state",
+      "reconstruction": "prediction reduction",
+      "inference_ensemble": true,
+      "logit_averaging": true,
+      "parameter_count_preserved": false,
+      "evidence": [
+        "class Worker",
+        "def reduce_logits",
+        "w.ndim==2"
+      ]
+    },
+    "phase_ii_source_sha256": {
+      "serial.py": "be11bbd054ca5b4c5faf145c82884c4f001b1297c65f460b97c55a5fde43b882"
+    },
+    "phase_iii_source_sha256": {
+      "engine.py": "2717310109f3cdf14b660a9810a2ed810e3f998995419c9c7deeb1e58f716f9c"
+    }
+  }
+}

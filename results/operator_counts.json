@@ -1,0 +1,254 @@
+[
+  {
+    "width": 144,
+    "method": "dense",
+    "x": 1,
+    "step": 1698693120,
+    "validation": 2264924160
+  },
+  {
+    "width": 144,
+    "method": "rehira",
+    "x": 2,
+    "step": 901545984,
+    "validation": 2280849408
+  },
+  {
+    "width": 144,
+    "method": "rehira",
+    "x": 4,
+    "step": 479084544,
+    "validation": 2280849408
+  },
+  {
+    "width": 144,
+    "method": "direct",
+    "x": 2,
+    "step": 877658112,
+    "validation": 2264924160
+  },
+  {
+    "width": 144,
+    "method": "direct",
+    "x": 4,
+    "step": 467140608,
+    "validation": 2264924160
+  },
+  {
+    "width": 144,
+    "method": "lora",
+    "x": 1,
+    "step": 1302331392,
+    "validation": 2415919104
+  },
+  {
+    "width": 144,
+    "method": "hira",
+    "x": 1,
+    "step": 1746468864,
+    "validation": 2280849408
+  },
+  {
+    "width": 144,
+    "method": "recursive",
+    "x": 1,
+    "step": 1746468864,
+    "validation": 2280849408
+  },
+  {
+    "width": 144,
+    "method": "relora",
+    "x": 1,
+    "step": 1302331392,
+    "validation": 2415919104
+  },
+  {
+    "width": 320,
+    "method": "dense",
+    "x": 1,
+    "step": 7927234560,
+    "validation": 10569646080
+  },
+  {
+    "width": 320,
+    "method": "rehira",
+    "x": 2,
+    "step": 4144496640,
+    "validation": 10648289280
+  },
+  {
+    "width": 320,
+    "method": "rehira",
+    "x": 4,
+    "step": 2135162880,
+    "validation": 10648289280
+  },
+  {
+    "width": 320,
+    "method": "direct",
+    "x": 2,
+    "step": 4026531840,
+    "validation": 10569646080
+  },
+  {
+    "width": 320,
+    "method": "direct",
+    "x": 4,
+    "step": 2076180480,
+    "validation": 10569646080
+  },
+  {
+    "width": 320,
+    "method": "lora",
+    "x": 1,
+    "step": 5662310400,
+    "validation": 10905190400
+  },
+  {
+    "width": 320,
+    "method": "hira",
+    "x": 1,
+    "step": 8163164160,
+    "validation": 10648289280
+  },
+  {
+    "width": 320,
+    "method": "recursive",
+    "x": 1,
+    "step": 8163164160,
+    "validation": 10648289280
+  },
+  {
+    "width": 320,
+    "method": "relora",
+    "x": 1,
+    "step": 5662310400,
+    "validation": 10905190400
+  },
+  {
+    "width": 448,
+    "method": "dense",
+    "x": 1,
+    "step": 15325986816,
+    "validation": 20434649088
+  },
+  {
+    "width": 448,
+    "method": "rehira",
+    "x": 2,
+    "step": 7982284800,
+    "validation": 20588789760
+  },
+  {
+    "width": 448,
+    "method": "rehira",
+    "x": 4,
+    "step": 4079222784,
+    "validation": 20588789760
+  },
+  {
+    "width": 448,
+    "method": "direct",
+    "x": 2,
+    "step": 7751073792,
+    "validation": 20434649088
+  },
+  {
+    "width": 448,
+    "method": "direct",
+    "x": 4,
+    "step": 3963617280,
+    "validation": 20434649088
+  },
+  {
+    "width": 448,
+    "method": "lora",
+    "x": 1,
+    "step": 10745806848,
+    "validation": 20904411136
+  },
+  {
+    "width": 448,
+    "method": "hira",
+    "x": 1,
+    "step": 15788408832,
+    "validation": 20588789760
+  },
+  {
+    "width": 448,
+    "method": "recursive",
+    "x": 1,
+    "step": 15788408832,
+    "validation": 20588789760
+  },
+  {
+    "width": 448,
+    "method": "relora",
+    "x": 1,
+    "step": 10745806848,
+    "validation": 20904411136
+  },
+  {
+    "width": 720,
+    "method": "dense",
+    "x": 1,
+    "step": 39069941760,
+    "validation": 52093255680
+  },
+  {
+    "width": 720,
+    "method": "rehira",
+    "x": 2,
+    "step": 20273725440,
+    "validation": 52491386880
+  },
+  {
+    "width": 720,
+    "method": "rehira",
+    "x": 4,
+    "step": 10278420480,
+    "validation": 52491386880
+  },
+  {
+    "width": 720,
+    "method": "direct",
+    "x": 2,
+    "step": 19676528640,
+    "validation": 52093255680
+  },
+  {
+    "width": 720,
+    "method": "direct",
+    "x": 4,
+    "step": 9979822080,
+    "validation": 52093255680
+  },
+  {
+    "width": 720,
+    "method": "lora",
+    "x": 1,
+    "step": 26895974400,
+    "validation": 52848230400
+  },
+  {
+    "width": 720,
+    "method": "hira",
+    "x": 1,
+    "step": 40264335360,
+    "validation": 52491386880
+  },
+  {
+    "width": 720,
+    "method": "recursive",
+    "x": 1,
+    "step": 40264335360,
+    "validation": 52491386880
+  },
+  {
+    "width": 720,
+    "method": "relora",
+    "x": 1,
+    "step": 26895974400,
+    "validation": 52848230400
+  }
+]

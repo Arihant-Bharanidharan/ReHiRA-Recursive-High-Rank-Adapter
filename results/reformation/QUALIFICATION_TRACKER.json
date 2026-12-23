@@ -1,0 +1,11 @@
+{
+  "phase": "V",
+  "track_A_core": {"status": "PRESERVED_AND_VERIFIED", "evidence": "Phase II verify.py"},
+  "track_B_reconstruction": {"status": "PARTIAL", "gates": {"R0": "PASS", "R8": "PASS", "high_rank": "PARTIAL"}},
+  "track_C_superlinear": {"status": "ALTERNATIVE_FAILURE_IN_TESTED_GEOMETRY", "square_full_grid": "PASS_ZERO_ERROR_CONTROL", "square_selective": "FAIL_ERROR_GATE", "measured_speedup_exponent": -0.8600989952519774},
+  "quality_tiers": {"S": "<=1%", "A": "<=5%", "B": "<=10%", "C": "<=20%"},
+  "matched_quality_acceleration": "UNQUALIFIED",
+  "smaller_dense_advantage": "UNQUALIFIED",
+  "cuda_mx450": "BLOCKED_CPU_ONLY_TORCH",
+  "interpretation": "Track C alternatives do not falsify the Phase II core. No GPU or matched-quality claim is made."
+}

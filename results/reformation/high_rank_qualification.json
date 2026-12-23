@@ -1,0 +1,232 @@
+{
+  "study": "high_rank_qualification",
+  "parent_shape": [
+    64,
+    64
+  ],
+  "rows": [
+    {
+      "rank_parameter": 2,
+      "direct_dof": 4096,
+      "recursive_factor_dof": 512,
+      "raw_update_norm": 115.91200256347656,
+      "direct_update_norm": 63.39116287231445,
+      "raw_norm_ratio": 1.8285199403762817,
+      "corrected_norm_ratio": 1.0000001192092896,
+      "raw_direction_cosine": 0.003778833197429776,
+      "corrected_direction_cosine": 0.0037788324989378452,
+      "raw": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 3.399501085281372,
+        "effective_rank": 34.736202239990234,
+        "top_singular_values": [
+          62.86672592163086,
+          50.57352066040039,
+          35.729923248291016,
+          26.854272842407227,
+          24.620532989501953,
+          22.36210823059082,
+          20.04228401184082,
+          18.616418838500977
+        ]
+      },
+      "direct": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 18.67243194580078,
+        "effective_rank": 51.90582275390625,
+        "top_singular_values": [
+          14.669938087463379,
+          14.328696250915527,
+          13.68469524383545,
+          13.560469627380371,
+          13.333133697509766,
+          13.151007652282715,
+          12.791945457458496,
+          12.544014930725098
+        ]
+      }
+    },
+    {
+      "rank_parameter": 4,
+      "direct_dof": 4096,
+      "recursive_factor_dof": 1024,
+      "raw_update_norm": 179.46844482421875,
+      "direct_update_norm": 63.39116287231445,
+      "raw_norm_ratio": 2.831127166748047,
+      "corrected_norm_ratio": 1.0000001192092896,
+      "raw_direction_cosine": -0.015968091785907745,
+      "corrected_direction_cosine": -0.015968089923262596,
+      "raw": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 5.248635292053223,
+        "effective_rank": 40.26427459716797,
+        "top_singular_values": [
+          78.33663940429688,
+          72.74870300292969,
+          61.038509368896484,
+          52.40135192871094,
+          39.114044189453125,
+          36.028839111328125,
+          33.10098648071289,
+          31.101091384887695
+        ]
+      },
+      "direct": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 18.67243194580078,
+        "effective_rank": 51.90582275390625,
+        "top_singular_values": [
+          14.669938087463379,
+          14.328696250915527,
+          13.68469524383545,
+          13.560469627380371,
+          13.333133697509766,
+          13.151007652282715,
+          12.791945457458496,
+          12.544014930725098
+        ]
+      }
+    },
+    {
+      "rank_parameter": 8,
+      "direct_dof": 4096,
+      "recursive_factor_dof": 2048,
+      "raw_update_norm": 254.3877410888672,
+      "direct_update_norm": 63.39116287231445,
+      "raw_norm_ratio": 4.012984275817871,
+      "corrected_norm_ratio": 0.9999999403953552,
+      "raw_direction_cosine": 0.0003543281927704811,
+      "corrected_direction_cosine": 0.00035432539880275726,
+      "raw": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 7.041621208190918,
+        "effective_rank": 44.36781692504883,
+        "top_singular_values": [
+          95.86494445800781,
+          81.02474212646484,
+          73.08037567138672,
+          70.02046966552734,
+          65.97328186035156,
+          61.5190315246582,
+          51.45498275756836,
+          49.579185485839844
+        ]
+      },
+      "direct": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 18.67243194580078,
+        "effective_rank": 51.90582275390625,
+        "top_singular_values": [
+          14.669938087463379,
+          14.328696250915527,
+          13.68469524383545,
+          13.560469627380371,
+          13.333133697509766,
+          13.151007652282715,
+          12.791945457458496,
+          12.544014930725098
+        ]
+      }
+    },
+    {
+      "rank_parameter": 16,
+      "direct_dof": 4096,
+      "recursive_factor_dof": 4096,
+      "raw_update_norm": 365.383544921875,
+      "direct_update_norm": 63.39116287231445,
+      "raw_norm_ratio": 5.763950824737549,
+      "corrected_norm_ratio": 1.0,
+      "raw_direction_cosine": 0.012608472257852554,
+      "corrected_direction_cosine": 0.012608470395207405,
+      "raw": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 10.271318435668945,
+        "effective_rank": 46.9671745300293,
+        "top_singular_values": [
+          114.00814056396484,
+          101.30819702148438,
+          98.36663055419922,
+          96.22952270507812,
+          87.42108917236328,
+          84.10894012451172,
+          82.12786102294922,
+          75.74549102783203
+        ]
+      },
+      "direct": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 18.67243194580078,
+        "effective_rank": 51.90582275390625,
+        "top_singular_values": [
+          14.669938087463379,
+          14.328696250915527,
+          13.68469524383545,
+          13.560469627380371,
+          13.333133697509766,
+          13.151007652282715,
+          12.791945457458496,
+          12.544014930725098
+        ]
+      }
+    },
+    {
+      "rank_parameter": 32,
+      "direct_dof": 4096,
+      "recursive_factor_dof": 8192,
+      "raw_update_norm": 490.62725830078125,
+      "direct_update_norm": 63.39116287231445,
+      "raw_norm_ratio": 7.739679336547852,
+      "corrected_norm_ratio": 1.0000001192092896,
+      "raw_direction_cosine": -0.004972764756530523,
+      "corrected_direction_cosine": -0.004972758702933788,
+      "raw": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 10.924697875976562,
+        "effective_rank": 47.77705383300781,
+        "top_singular_values": [
+          148.43865966796875,
+          136.7100830078125,
+          132.48092651367188,
+          126.30543518066406,
+          112.28245544433594,
+          109.5537109375,
+          106.14482879638672,
+          98.51333618164062
+        ]
+      },
+      "direct": {
+        "algebraic_rank": 64,
+        "numerical_rank": 64,
+        "stable_rank": 18.67243194580078,
+        "effective_rank": 51.90582275390625,
+        "top_singular_values": [
+          14.669938087463379,
+          14.328696250915527,
+          13.68469524383545,
+          13.560469627380371,
+          13.333133697509766,
+          13.151007652282715,
+          12.791945457458496,
+          12.544014930725098
+        ]
+      }
+    },
+    {
+      "integration": "normalized_overlap_ownership",
+      "overlap_parameters": 768,
+      "overlap_overhead": 0.1875,
+      "max_ownership": 2,
+      "reconstruction_relative_error": 0.2183404117822647
+    }
+  ],
+  "conclusion": "Factor products can yield numerically full-rank updates, but their independent degrees of freedom remain below direct full-rank updates. Norm correction fixes magnitude only and does not restore missing directions."
+}

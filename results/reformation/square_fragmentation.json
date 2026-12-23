@@ -1,0 +1,373 @@
+{
+  "study": "square_fragmentation",
+  "parent_parameters": 16384,
+  "rows": [
+    {
+      "q": 1,
+      "X": 1,
+      "keep_per_output_block": 1,
+      "total_blocks": 1,
+      "selected_blocks": 1,
+      "full_grid_products": 1,
+      "interaction_fraction": 1.0,
+      "relative_output_error": 0.0,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 0,
+      "stable_rank": 0.0,
+      "effective_rank": 1.0,
+      "singular_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "q": 1,
+      "X": 1,
+      "keep_per_output_block": 1,
+      "total_blocks": 1,
+      "selected_blocks": 1,
+      "full_grid_products": 1,
+      "interaction_fraction": 1.0,
+      "relative_output_error": 0.0,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 0,
+      "stable_rank": 0.0,
+      "effective_rank": 1.0,
+      "singular_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "q": 1,
+      "X": 1,
+      "keep_per_output_block": 1,
+      "total_blocks": 1,
+      "selected_blocks": 1,
+      "full_grid_products": 1,
+      "interaction_fraction": 1.0,
+      "relative_output_error": 0.0,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 0,
+      "stable_rank": 0.0,
+      "effective_rank": 1.0,
+      "singular_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "q": 2,
+      "X": 4,
+      "keep_per_output_block": 2,
+      "total_blocks": 4,
+      "selected_blocks": 4,
+      "full_grid_products": 4,
+      "interaction_fraction": 1.0,
+      "relative_output_error": 1.9946543261539773e-07,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 32,
+      "stable_rank": 10.718042373657227,
+      "effective_rank": 29.749958038330078,
+      "singular_values": [
+        1.5234953025355935e-05,
+        1.3766325537289958e-05,
+        1.3495689017872792e-05,
+        1.2760830941260792e-05,
+        1.2124236491217744e-05,
+        1.1873627954628319e-05,
+        1.1411398190830369e-05,
+        1.0641262633726e-05
+      ]
+    },
+    {
+      "q": 2,
+      "X": 4,
+      "keep_per_output_block": 1,
+      "total_blocks": 4,
+      "selected_blocks": 2,
+      "full_grid_products": 4,
+      "interaction_fraction": 0.5,
+      "relative_output_error": 0.6897029876708984,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 32,
+      "stable_rank": 7.10528564453125,
+      "effective_rank": 27.25305938720703,
+      "singular_values": [
+        72.37796020507812,
+        61.818450927734375,
+        57.97340774536133,
+        53.33578109741211,
+        53.08527755737305,
+        47.968929290771484,
+        43.39781951904297,
+        42.0346565246582
+      ]
+    },
+    {
+      "q": 2,
+      "X": 4,
+      "keep_per_output_block": 1,
+      "total_blocks": 4,
+      "selected_blocks": 2,
+      "full_grid_products": 4,
+      "interaction_fraction": 0.5,
+      "relative_output_error": 0.6897029876708984,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 32,
+      "stable_rank": 7.10528564453125,
+      "effective_rank": 27.25305938720703,
+      "singular_values": [
+        72.37796020507812,
+        61.818450927734375,
+        57.97340774536133,
+        53.33578109741211,
+        53.08527755737305,
+        47.968929290771484,
+        43.39781951904297,
+        42.0346565246582
+      ]
+    },
+    {
+      "q": 4,
+      "X": 16,
+      "keep_per_output_block": 4,
+      "total_blocks": 16,
+      "selected_blocks": 16,
+      "full_grid_products": 16,
+      "interaction_fraction": 1.0,
+      "relative_output_error": 2.222299571030817e-07,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 32,
+      "stable_rank": 9.286108016967773,
+      "effective_rank": 29.602853775024414,
+      "singular_values": [
+        1.8192653442383744e-05,
+        1.5583338608848862e-05,
+        1.4714044482389e-05,
+        1.4093257050262764e-05,
+        1.3227665476733819e-05,
+        1.3025854059378617e-05,
+        1.2640004570130259e-05,
+        1.2292641258682124e-05
+      ]
+    },
+    {
+      "q": 4,
+      "X": 16,
+      "keep_per_output_block": 2,
+      "total_blocks": 16,
+      "selected_blocks": 8,
+      "full_grid_products": 16,
+      "interaction_fraction": 0.5,
+      "relative_output_error": 0.6783770322799683,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 32,
+      "stable_rank": 7.296032905578613,
+      "effective_rank": 27.03064727783203,
+      "singular_values": [
+        69.94598388671875,
+        64.09466552734375,
+        60.88240051269531,
+        52.865692138671875,
+        48.069129943847656,
+        45.53586959838867,
+        44.282352447509766,
+        41.12930679321289
+      ]
+    },
+    {
+      "q": 4,
+      "X": 16,
+      "keep_per_output_block": 1,
+      "total_blocks": 16,
+      "selected_blocks": 4,
+      "full_grid_products": 16,
+      "interaction_fraction": 0.25,
+      "relative_output_error": 0.852899968624115,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 32,
+      "stable_rank": 6.9972825050354,
+      "effective_rank": 27.16740608215332,
+      "singular_values": [
+        90.25891876220703,
+        76.64144134521484,
+        68.97022247314453,
+        68.68412017822266,
+        65.6204833984375,
+        62.713321685791016,
+        56.66167068481445,
+        52.32374572753906
+      ]
+    },
+    {
+      "q": 8,
+      "X": 64,
+      "keep_per_output_block": 8,
+      "total_blocks": 64,
+      "selected_blocks": 64,
+      "full_grid_products": 64,
+      "interaction_fraction": 1.0,
+      "relative_output_error": 2.2377543018592405e-07,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 32,
+      "stable_rank": 10.039422035217285,
+      "effective_rank": 29.5441837310791,
+      "singular_values": [
+        1.763083491823636e-05,
+        1.6061439964687452e-05,
+        1.535084993520286e-05,
+        1.4853725588181987e-05,
+        1.3830426723870914e-05,
+        1.3170112652005628e-05,
+        1.2556462024804205e-05,
+        1.2279581824259367e-05
+      ]
+    },
+    {
+      "q": 8,
+      "X": 64,
+      "keep_per_output_block": 4,
+      "total_blocks": 64,
+      "selected_blocks": 32,
+      "full_grid_products": 64,
+      "interaction_fraction": 0.5,
+      "relative_output_error": 0.6762169003486633,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 32,
+      "stable_rank": 7.43058967590332,
+      "effective_rank": 27.070323944091797,
+      "singular_values": [
+        69.43363952636719,
+        65.49291229248047,
+        55.96971130371094,
+        53.84376907348633,
+        49.16923141479492,
+        47.704036712646484,
+        43.058135986328125,
+        41.60624694824219
+      ]
+    },
+    {
+      "q": 8,
+      "X": 64,
+      "keep_per_output_block": 1,
+      "total_blocks": 64,
+      "selected_blocks": 8,
+      "full_grid_products": 64,
+      "interaction_fraction": 0.125,
+      "relative_output_error": 0.9226540923118591,
+      "architecture_parent_shape": [
+        128,
+        128
+      ],
+      "coverage_full_grid": true,
+      "ensemble": false,
+      "single_parent_reconstruction": true,
+      "algebraic_rank": 32,
+      "stable_rank": 7.850085258483887,
+      "effective_rank": 27.20534324645996,
+      "singular_values": [
+        92.15461730957031,
+        82.42808532714844,
+        77.78485870361328,
+        74.55425262451172,
+        69.70114135742188,
+        67.68450927734375,
+        62.102561950683594,
+        55.70008087158203
+      ]
+    }
+  ],
+  "definitions": {
+    "N": "parent parameter count n^2",
+    "n": "matrix dimension",
+    "q": "subdivision per axis",
+    "X": "q^2 total blocks"
+  },
+  "conclusion": "Full q by q execution has X products and identical arithmetic to the parent matmul. Selecting fewer interactions reduces products but introduces output and update error. Square geometry alone does not establish superlinear acceleration."
+}

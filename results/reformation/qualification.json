@@ -1,0 +1,19 @@
+{
+  "phase": "IV",
+  "operation": "REFORMATION",
+  "gates": {
+    "G0_phase_ii_archive_restoration": {"status": "PASS", "evidence": "restoration_audit.json"},
+    "G1_exact_architectural_reconstruction": {"status": "PASS", "evidence": "resurrection_II.json R0, X=1/2/4/8, zero tensor error"},
+    "G2_single_model_inference": {"status": "PASS", "evidence": "resurrection_II.json R7-R8, original state schema and standard GPT-2 logits"},
+    "G3_controlled_fragment_updates": {"status": "PASS", "evidence": "resurrection_II.json R2-R3"},
+    "G4_independent_multistep_learning": {"status": "PASS", "evidence": "resurrection_II.json R4, two local steps on one parent tensor"},
+    "G5_recursive_high_rank_integration": {"status": "PARTIAL", "evidence": "resurrection_II.json R5, additive recursive reconciliation executed; high-rank comparison remains open"},
+    "G6_quality_le_20_percent": {"status": "PASS_LIMITED", "evidence": "R2/R4/R5 single-tensor held-out probe remained far below 20%; not a full pretraining qualification"},
+    "G7_quality_le_5_percent": {"status": "PASS_LIMITED", "evidence": "same limited GPT-2 probe; no full training claim"},
+    "G8_quality_le_1_percent": {"status": "PASS_LIMITED", "evidence": "same limited GPT-2 probe; no statistical equivalence claim"},
+    "G9_advantage_over_smaller_dense": {"status": "UNQUALIFIED"},
+    "G10_matched_quality_acceleration": {"status": "UNQUALIFIED"}
+  },
+  "quadratic_recovery": {"status": "EXECUTED", "evidence": "quadratic_recovery.json", "measured_speedup_exponent_b": -0.8600989952519774, "architecture_preserved": true, "ensemble": false},
+  "execution_disclosure": "Executed on torch 2.6.0+cpu. The host has an MX450, but this interpreter exposes no CUDA, so GPU and VRAM claims remain unmeasured. Limited probe passes are not full pretraining qualification."
+}

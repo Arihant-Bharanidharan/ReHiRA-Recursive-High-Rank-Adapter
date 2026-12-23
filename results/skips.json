@@ -1,0 +1,22 @@
+[
+  [
+    "depth",
+    16,
+    "Only 12 transformer blocks or complete heads"
+  ],
+  [
+    "depth",
+    32,
+    "Only 12 transformer blocks or complete heads"
+  ],
+  [
+    "width",
+    16,
+    "Only 12 transformer blocks or complete heads"
+  ],
+  [
+    "width",
+    32,
+    "Only 12 transformer blocks or complete heads"
+  ]
+]

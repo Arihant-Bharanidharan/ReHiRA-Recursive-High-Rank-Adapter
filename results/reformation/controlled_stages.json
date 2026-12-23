@@ -1,0 +1,116 @@
+[
+  {
+    "stage": "A_linear",
+    "parameters": 20,
+    "fragments": 2,
+    "dense_loss": 1.0535842180252075,
+    "reconstructed_loss": 1.0104366540908813,
+    "relative_update_error": 0.0,
+    "gradient_alignment": [
+      0.9999999403953552,
+      0.9999999403953552
+    ],
+    "gradient_magnitude_ratio": [
+      1.0,
+      1.0000001192092896
+    ],
+    "hessian_offdiag_fro_ratio": 0.24323831498622894,
+    "hessian_diag_fro_ratio": 0.9699665307998657,
+    "tokens_or_examples": 32
+  },
+  {
+    "stage": "B_multilayer_linear",
+    "parameters": 51,
+    "fragments": 2,
+    "dense_loss": 1.0058560371398926,
+    "reconstructed_loss": 0.9695320725440979,
+    "relative_update_error": 4.993413460496754e-10,
+    "gradient_alignment": [
+      1.000000238418579,
+      1.0
+    ],
+    "gradient_magnitude_ratio": [
+      1.0,
+      1.0
+    ],
+    "hessian_offdiag_fro_ratio": 0.7265113592147827,
+    "hessian_diag_fro_ratio": 0.6871544122695923,
+    "tokens_or_examples": 32
+  },
+  {
+    "stage": "C_nonlinear_mlp",
+    "parameters": 67,
+    "fragments": 2,
+    "dense_loss": 1.0728331804275513,
+    "reconstructed_loss": 1.0482057332992554,
+    "relative_update_error": 4.6156298227906234e-10,
+    "gradient_alignment": [
+      1.0,
+      0.9999998807907104
+    ],
+    "gradient_magnitude_ratio": [
+      1.0,
+      1.0
+    ],
+    "hessian_offdiag_fro_ratio": 0.7607617378234863,
+    "hessian_diag_fro_ratio": 0.6490311026573181,
+    "tokens_or_examples": 32
+  },
+  {
+    "stage": "D_residual",
+    "parameters": 40,
+    "fragments": 2,
+    "dense_loss": 3.149120330810547,
+    "reconstructed_loss": 3.1012461185455322,
+    "relative_update_error": 0.0,
+    "gradient_alignment": [
+      0.9999998807907104,
+      1.0000001192092896
+    ],
+    "gradient_magnitude_ratio": [
+      1.0,
+      1.0
+    ],
+    "hessian_offdiag_fro_ratio": 0.9266318678855896,
+    "hessian_diag_fro_ratio": 0.3759699761867523,
+    "tokens_or_examples": 32
+  },
+  {
+    "stage": "E_attention",
+    "parameters": 288,
+    "fragments": 2,
+    "dense_loss": 1.026641845703125,
+    "reconstructed_loss": 1.017568826675415,
+    "relative_update_error": 2.1728834287415566e-09,
+    "gradient_alignment": [
+      0.9999998807907104,
+      1.0
+    ],
+    "gradient_magnitude_ratio": [
+      1.0,
+      0.9999999403953552
+    ],
+    "hessian_offdiag_fro_ratio": 0.2326807677745819,
+    "hessian_diag_fro_ratio": 0.9725532531738281,
+    "tokens_or_examples": 160
+  },
+  {
+    "stage": "F_transformer",
+    "parameters": 840,
+    "fragments": 2,
+    "dense_loss": 2.8658089637756348,
+    "reconstructed_loss": 2.826077461242676,
+    "relative_update_error": 2.6242552575439504e-09,
+    "gradient_alignment": [
+      0.9999999403953552,
+      1.0
+    ],
+    "gradient_magnitude_ratio": [
+      1.0,
+      1.0
+    ],
+    "hessian_offdiag_fro_ratio": 0.6082085371017456,
+    "hessian_diag_fro_ratio": 0.7937970161437988,
+    "tokens_or_examples": 20
+  }
+]

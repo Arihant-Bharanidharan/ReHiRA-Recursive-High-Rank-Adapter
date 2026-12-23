@@ -1,0 +1,4530 @@
+{
+  "protocol": {
+    "parent": "one two-layer MLP",
+    "seeds": [
+      17,
+      37,
+      73
+    ],
+    "tokens_per_run": 768,
+    "ensemble_forbidden": true,
+    "phase2_immutable": true
+  },
+  "dense": [
+    {
+      "seed": 17,
+      "candidate": "dense_parent",
+      "loss": 0.6630076766014099,
+      "seconds": 0.11238150000008318,
+      "flops": 14155776,
+      "params": 3152,
+      "tokens": 768,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.4097113609313965
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.5282336473464966
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false
+    },
+    {
+      "seed": 37,
+      "candidate": "dense_parent",
+      "loss": 0.6672866344451904,
+      "seconds": 0.06804389999979321,
+      "flops": 14155776,
+      "params": 3152,
+      "tokens": 768,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.817234992980957
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.871762990951538
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false
+    },
+    {
+      "seed": 73,
+      "candidate": "dense_parent",
+      "loss": 0.7446000576019287,
+      "seconds": 0.03604139999970357,
+      "flops": 14155776,
+      "params": 3152,
+      "tokens": 768,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.816951274871826
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.5238122940063477
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false
+    }
+  ],
+  "screen_rows": [
+    {
+      "seed": 17,
+      "candidate": "nonoverlap_square",
+      "loss": 0.8510701656341553,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.28365054534022494,
+      "seconds": 0.09213630000022022,
+      "dense_seconds": 0.07942610000009154,
+      "equal_token_speedup": 0.8620500280551933,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.802407264709473
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4904515743255615
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "nonoverlap_square",
+      "loss": 0.8212721347808838,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.23076365146099964,
+      "seconds": 0.11509029999979248,
+      "dense_seconds": 0.08196210000005522,
+      "equal_token_speedup": 0.7121547167763314,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.725956916809082
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.9147169589996338
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "nonoverlap_square",
+      "loss": 0.960604727268219,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.2900948871290159,
+      "seconds": 0.16370019999976648,
+      "dense_seconds": 0.13514930000019376,
+      "equal_token_speedup": 0.8255903169353889,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.6671223640441895
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.585709810256958
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "overlap_square",
+      "loss": 0.7591938972473145,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.14507557610638377,
+      "seconds": 0.10649800000010146,
+      "dense_seconds": 0.058316000000104395,
+      "equal_token_speedup": 0.5475783582794873,
+      "matched_loss_speedup": null,
+      "flops": 8847360,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.625,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.961149215698242
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.441650390625
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "overlap_square",
+      "loss": 0.7462078928947449,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.11827190052318803,
+      "seconds": 0.09370010000020557,
+      "dense_seconds": 0.06726640000033512,
+      "equal_token_speedup": 0.7178903757860189,
+      "matched_loss_speedup": null,
+      "flops": 8847360,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.625,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.394708156585693
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.7436246871948242
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "overlap_square",
+      "loss": 0.8543230295181274,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.1473582640720903,
+      "seconds": 0.07446900000013557,
+      "dense_seconds": 0.06816570000000866,
+      "equal_token_speedup": 0.9153567256158208,
+      "matched_loss_speedup": null,
+      "flops": 8847360,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.625,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.567323207855225
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4627041816711426
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "recursive_square",
+      "loss": 0.8510701656341553,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.28365054534022494,
+      "seconds": 0.06313039999986358,
+      "dense_seconds": 0.0924854999998388,
+      "equal_token_speedup": 1.4649915096378074,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.802407264709473
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4904515743255615
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "recursive_square",
+      "loss": 0.8212721347808838,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.23076365146099964,
+      "seconds": 0.10658520000015415,
+      "dense_seconds": 0.08492200000000594,
+      "equal_token_speedup": 0.7967522695447691,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.725956916809082
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.9147169589996338
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "recursive_square",
+      "loss": 0.960604727268219,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.2900948871290159,
+      "seconds": 0.10395270000026358,
+      "dense_seconds": 0.08574369999996634,
+      "equal_token_speedup": 0.8248337945983985,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.6671223640441895
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.585709810256958
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "adaptive_geometry",
+      "loss": 0.8208476901054382,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.23806664549212964,
+      "seconds": 0.09833290000005945,
+      "dense_seconds": 0.049993499999800406,
+      "equal_token_speedup": 0.5084107150279324,
+      "matched_loss_speedup": null,
+      "flops": 1769472,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.125,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.180675029754639
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4787185192108154
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "adaptive_geometry",
+      "loss": 0.7952396869659424,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.19175125937766957,
+      "seconds": 0.08168919999980062,
+      "dense_seconds": 0.05595259999972768,
+      "equal_token_speedup": 0.6849448886739525,
+      "matched_loss_speedup": null,
+      "flops": 1769472,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.125,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.591836929321289
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.6304420232772827
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "adaptive_geometry",
+      "loss": 0.9329634308815002,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.25297254728426655,
+      "seconds": 0.08967389999997977,
+      "dense_seconds": 0.06117519999997967,
+      "equal_token_speedup": 0.682196268925445,
+      "matched_loss_speedup": null,
+      "flops": 1769472,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.125,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.555843830108643
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.3601653575897217
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "hessian_guided",
+      "loss": 0.8208476901054382,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.23806664549212964,
+      "seconds": 0.08040530000016588,
+      "dense_seconds": 0.07436959999995452,
+      "equal_token_speedup": 0.9249340528522509,
+      "matched_loss_speedup": null,
+      "flops": 1769472,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.125,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.180675029754639
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4787185192108154
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "hessian_guided",
+      "loss": 0.7952396869659424,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.19175125937766957,
+      "seconds": 0.0775749000003998,
+      "dense_seconds": 0.08508379999966564,
+      "equal_token_speedup": 1.0967954840963656,
+      "matched_loss_speedup": null,
+      "flops": 1769472,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.125,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.591836929321289
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.6304420232772827
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "hessian_guided",
+      "loss": 0.9329634308815002,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.25297254728426655,
+      "seconds": 0.10874199999989287,
+      "dense_seconds": 0.08608630000026096,
+      "equal_token_speedup": 0.7916563977151954,
+      "matched_loss_speedup": null,
+      "flops": 1769472,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.125,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.555843830108643
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.3601653575897217
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "gradient_correlation",
+      "loss": 0.8493647575378418,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.2810783155508876,
+      "seconds": 0.08936560000029203,
+      "dense_seconds": 0.07698119999986375,
+      "equal_token_speedup": 0.8614187114461513,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.895145893096924
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.457686185836792
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "gradient_correlation",
+      "loss": 0.821344792842865,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.23087253729540813,
+      "seconds": 0.10988090000000739,
+      "dense_seconds": 0.05948769999986325,
+      "equal_token_speedup": 0.5413834433451059,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.389301300048828
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.8580505847930908
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "gradient_correlation",
+      "loss": 0.9587294459342957,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.2875763789516692,
+      "seconds": 0.07471569999961503,
+      "dense_seconds": 0.07257100000015271,
+      "equal_token_speedup": 0.9712951896392141,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.811695575714111
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.3903284072875977
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "cached_boundary",
+      "loss": 0.8510701656341553,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.28365054534022494,
+      "seconds": 0.06451400000014473,
+      "dense_seconds": 0.05504740000014863,
+      "equal_token_speedup": 0.8532628576746928,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.802407264709473
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4904515743255615
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "cached_boundary",
+      "loss": 0.8212721347808838,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.23076365146099964,
+      "seconds": 0.08141710000018065,
+      "dense_seconds": 0.06744560000015554,
+      "equal_token_speedup": 0.8283960003488934,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.725956916809082
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.9147169589996338
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "cached_boundary",
+      "loss": 0.960604727268219,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.2900948871290159,
+      "seconds": 0.13451499999973748,
+      "dense_seconds": 0.06085299999995186,
+      "equal_token_speedup": 0.4523882094938901,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.6671223640441895
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.585709810256958
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "synthetic_boundary",
+      "loss": 0.8510701656341553,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.28365054534022494,
+      "seconds": 0.11604299999999057,
+      "dense_seconds": 0.056558599999789294,
+      "equal_token_speedup": 0.48739346621333374,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.802407264709473
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4904515743255615
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "synthetic_boundary",
+      "loss": 0.8212721347808838,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.23076365146099964,
+      "seconds": 0.06576889999996638,
+      "dense_seconds": 0.07068689999960043,
+      "equal_token_speedup": 1.0747769842529913,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.725956916809082
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.9147169589996338
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "synthetic_boundary",
+      "loss": 0.960604727268219,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.2900948871290159,
+      "seconds": 0.07449809999980062,
+      "dense_seconds": 0.06515480000007301,
+      "equal_token_speedup": 0.8745833786398228,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.6671223640441895
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.585709810256958
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "adaptive_interaction",
+      "loss": 0.7801806926727295,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.1767295013414485,
+      "seconds": 0.24011639999980616,
+      "dense_seconds": 0.10370499999999083,
+      "equal_token_speedup": 0.4318946977385741,
+      "matched_loss_speedup": null,
+      "flops": 7077888,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.5,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.130009651184082
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4198065996170044
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "adaptive_interaction",
+      "loss": 0.7642592787742615,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.14532382236263142,
+      "seconds": 0.23615060000020094,
+      "dense_seconds": 0.06212550000009287,
+      "equal_token_speedup": 0.26307576605793087,
+      "matched_loss_speedup": null,
+      "flops": 7077888,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.5,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 3.9600422382354736
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.7402819395065308
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "adaptive_interaction",
+      "loss": 0.8944659233093262,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.20127028486951493,
+      "seconds": 0.13020559999995385,
+      "dense_seconds": 0.11280689999966853,
+      "equal_token_speedup": 0.8663751789455179,
+      "matched_loss_speedup": null,
+      "flops": 7077888,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.5,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.239540100097656
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.3832329511642456
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "periodic_reconciliation",
+      "loss": 0.7943376302719116,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.19808210116616087,
+      "seconds": 0.12114759999985836,
+      "dense_seconds": 0.07689690000006522,
+      "equal_token_speedup": 0.6347372956637616,
+      "matched_loss_speedup": null,
+      "flops": 6193152,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.4375,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.955318927764893
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.494110107421875
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "periodic_reconciliation",
+      "loss": 0.7747292518615723,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.16101419070938539,
+      "seconds": 0.07535740000002988,
+      "dense_seconds": 0.046748700000080134,
+      "equal_token_speedup": 0.6203597788679227,
+      "matched_loss_speedup": null,
+      "flops": 6193152,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.4375,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.264898777008057
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.839173674583435
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "periodic_reconciliation",
+      "loss": 0.8959794044494629,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.20330289435521798,
+      "seconds": 0.059630100000049424,
+      "dense_seconds": 0.04850579999992988,
+      "equal_token_speedup": 0.813444887731023,
+      "matched_loss_speedup": null,
+      "flops": 6193152,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.4375,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.655686378479004
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4770022630691528
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "consensus_optimization",
+      "loss": 0.6841002106666565,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.03181340851642522,
+      "seconds": 0.23128710000037245,
+      "dense_seconds": 0.07599339999978838,
+      "equal_token_speedup": 0.32856739524022743,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 96,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.4453301429748535
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4866063594818115
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 72,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "consensus_optimization",
+      "loss": 0.6805535554885864,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.019881892366129472,
+      "seconds": 0.2577943999999661,
+      "dense_seconds": 0.04481729999997697,
+      "equal_token_speedup": 0.17384900525373265,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 96,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.839785099029541
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.802855134010315
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 72,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "consensus_optimization",
+      "loss": 0.7716633081436157,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.03634602262702935,
+      "seconds": 0.258468499999708,
+      "dense_seconds": 0.04768680000006498,
+      "equal_token_speedup": 0.18449753064732782,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 96,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.870739936828613
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4794012308120728
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 72,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "recursive_hadamard",
+      "loss": 0.797957181930542,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.2035413918898885,
+      "seconds": 0.06468959999983781,
+      "dense_seconds": 0.07158250000020416,
+      "equal_token_speedup": 1.1065534490920277,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.505908966064453
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4955557584762573
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "recursive_hadamard",
+      "loss": 0.7823001146316528,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.1723599338717301,
+      "seconds": 0.13784080000004906,
+      "dense_seconds": 0.10159710000016275,
+      "equal_token_speedup": 0.7370611604120594,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.795855522155762
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.9141430854797363
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "recursive_hadamard",
+      "loss": 0.9200223684310913,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.23559266352212038,
+      "seconds": 0.0975431000001663,
+      "dense_seconds": 0.07534540000006018,
+      "equal_token_speedup": 0.7724318788302988,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 8.547985076904297
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.5827312469482422
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "additive_multiplicative",
+      "loss": 0.8508042693138123,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.2832494997268378,
+      "seconds": 0.09317710000004809,
+      "dense_seconds": 0.09001600000010512,
+      "equal_token_speedup": 0.9660742822008699,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.815018653869629
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.7010492086410522
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "additive_multiplicative",
+      "loss": 0.8185018301010132,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.22661205522503725,
+      "seconds": 0.1210809999997764,
+      "dense_seconds": 0.058928999999807274,
+      "equal_token_speedup": 0.4866907276939908,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.735591888427734
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 2.044551134109497
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "additive_multiplicative",
+      "loss": 0.9622738361358643,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.29233650509641285,
+      "seconds": 0.09935640000003332,
+      "dense_seconds": 0.08358240000006845,
+      "equal_token_speedup": 0.8412382091142636,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.6655473709106445
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.7557122707366943
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "dynamic_sparse_dense",
+      "loss": 0.8875088691711426,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.3386102461445546,
+      "seconds": 0.14575509999986025,
+      "dense_seconds": 0.05397949999996854,
+      "equal_token_speedup": 0.3703438164429258,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 7.446114540100098
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 2.3396663665771484
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "dynamic_sparse_dense",
+      "loss": 0.8526480197906494,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.27778375255421683,
+      "seconds": 0.06108669999957783,
+      "dense_seconds": 0.05872399999998379,
+      "equal_token_speedup": 0.961322186341538,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 7.940226078033447
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 2.66918683052063
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "dynamic_sparse_dense",
+      "loss": 1.0054916143417358,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.35037810442835426,
+      "seconds": 0.0654196000000411,
+      "dense_seconds": 0.05145280000033381,
+      "equal_token_speedup": 0.7865043503827825,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 9.587516784667969
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 2.9717869758605957
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 17,
+      "candidate": "hardware_aware",
+      "loss": 0.8510701656341553,
+      "dense_loss": 0.6630076766014099,
+      "relative_degradation": 0.28365054534022494,
+      "seconds": 0.07121460000007573,
+      "dense_seconds": 0.055686299999706534,
+      "equal_token_speedup": 0.7819506112461112,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.802407264709473
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4904515743255615
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 37,
+      "candidate": "hardware_aware",
+      "loss": 0.8212721347808838,
+      "dense_loss": 0.6672866344451904,
+      "relative_degradation": 0.23076365146099964,
+      "seconds": 0.08322300000008909,
+      "dense_seconds": 0.06193340000027092,
+      "equal_token_speedup": 0.7441861024020358,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.725956916809082
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.9147169589996338
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "seed": 73,
+      "candidate": "hardware_aware",
+      "loss": 0.960604727268219,
+      "dense_loss": 0.7446000576019287,
+      "relative_degradation": 0.2900948871290159,
+      "seconds": 0.07053169999971942,
+      "dense_seconds": 0.10682520000000295,
+      "equal_token_speedup": 1.514570044397454,
+      "matched_loss_speedup": null,
+      "flops": 3538944,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.25,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.6671223640441895
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.585709810256958
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    }
+  ],
+  "screen_summary": [
+    {
+      "candidate": "nonoverlap_square",
+      "mean_loss": 0.8776490092277527,
+      "relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 0.7999316872556378,
+      "mean_flop_fraction": 0.25,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "overlap_square",
+      "mean_loss": 0.7865749398867289,
+      "relative_degradation": 0.1369019135672207,
+      "mean_equal_token_speedup": 0.7269418198937757,
+      "mean_flop_fraction": 0.625,
+      "status": "PASS",
+      "reason": "screen pass"
+    },
+    {
+      "candidate": "recursive_square",
+      "mean_loss": 0.8776490092277527,
+      "relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 1.0288591912603249,
+      "mean_flop_fraction": 0.25,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "adaptive_geometry",
+      "mean_loss": 0.8496836026509603,
+      "relative_degradation": 0.2275968173846886,
+      "mean_equal_token_speedup": 0.6251839575424434,
+      "mean_flop_fraction": 0.125,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "hessian_guided",
+      "mean_loss": 0.8496836026509603,
+      "relative_degradation": 0.2275968173846886,
+      "mean_equal_token_speedup": 0.9377953115546039,
+      "mean_flop_fraction": 0.125,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "gradient_correlation",
+      "mean_loss": 0.8764796654383341,
+      "relative_degradation": 0.2665090772659883,
+      "mean_equal_token_speedup": 0.7913657814768239,
+      "mean_flop_fraction": 0.25,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "cached_boundary",
+      "mean_loss": 0.8776490092277527,
+      "relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 0.7113490225058254,
+      "mean_flop_fraction": 0.25,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "synthetic_boundary",
+      "mean_loss": 0.8776490092277527,
+      "relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 0.8122512763687159,
+      "mean_flop_fraction": 0.25,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "mean_loss": 0.8129686315854391,
+      "relative_degradation": 0.17444120285786494,
+      "mean_equal_token_speedup": 0.5204485475806743,
+      "mean_flop_fraction": 0.5,
+      "status": "PASS",
+      "reason": "screen pass"
+    },
+    {
+      "candidate": "periodic_reconciliation",
+      "mean_loss": 0.8216820955276489,
+      "relative_degradation": 0.18746639541025475,
+      "mean_equal_token_speedup": 0.6895139874209025,
+      "mean_flop_fraction": 0.4375,
+      "status": "PASS",
+      "reason": "screen pass"
+    },
+    {
+      "candidate": "consensus_optimization",
+      "mean_loss": 0.7121056914329529,
+      "relative_degradation": 0.029347107836528014,
+      "mean_equal_token_speedup": 0.2289713103804293,
+      "mean_flop_fraction": 1.0,
+      "status": "PASS",
+      "reason": "screen pass"
+    },
+    {
+      "candidate": "recursive_hadamard",
+      "mean_loss": 0.8334265549977621,
+      "relative_degradation": 0.20383132976124632,
+      "mean_equal_token_speedup": 0.872015496111462,
+      "mean_flop_fraction": 0.25,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "additive_multiplicative",
+      "mean_loss": 0.8771933118502299,
+      "relative_degradation": 0.26739935334942927,
+      "mean_equal_token_speedup": 0.764667739669708,
+      "mean_flop_fraction": 0.25,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "dynamic_sparse_dense",
+      "mean_loss": 0.9152161677678426,
+      "relative_degradation": 0.3222573677090419,
+      "mean_equal_token_speedup": 0.706056784389082,
+      "mean_flop_fraction": 0.25,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    },
+    {
+      "candidate": "hardware_aware",
+      "mean_loss": 0.8776490092277527,
+      "relative_degradation": 0.2681696946434135,
+      "mean_equal_token_speedup": 1.0135689193485335,
+      "mean_flop_fraction": 0.25,
+      "status": "REJECT",
+      "reason": "quality or architecture gate"
+    }
+  ],
+  "finalists": [
+    "consensus_optimization",
+    "overlap_square",
+    "adaptive_interaction"
+  ],
+  "optimization": [
+    {
+      "candidate": "consensus_optimization",
+      "x": 2,
+      "sync": 2,
+      "mean_loss": 0.711750348409017,
+      "mean_relative_degradation": 0.028833627455696398,
+      "mean_speedup": 0.35516566806180966,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "consensus_optimization",
+          "loss": 0.6836920380592346,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.031197770686235637,
+          "seconds": 0.28992739999966943,
+          "dense_seconds": 0.10649270000021716,
+          "equal_token_speedup": 0.3673081605958546,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.438433647155762
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4854068756103516
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "consensus_optimization",
+          "loss": 0.6802881360054016,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.01948413303830243,
+          "seconds": 0.21717260000013994,
+          "dense_seconds": 0.08149830000002112,
+          "equal_token_speedup": 0.3752697163452876,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.832953453063965
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.8009235858917236
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "consensus_optimization",
+          "loss": 0.7712708711624146,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.035818978642551125,
+          "seconds": 0.16891350000014427,
+          "dense_seconds": 0.05454539999982444,
+          "equal_token_speedup": 0.3229191272442869,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.8656005859375
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4783371686935425
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "consensus_optimization",
+      "x": 2,
+      "sync": 4,
+      "mean_loss": 0.711750348409017,
+      "mean_relative_degradation": 0.028833627455696398,
+      "mean_speedup": 0.4066814412108452,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "consensus_optimization",
+          "loss": 0.6836920380592346,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.031197770686235637,
+          "seconds": 0.14185700000007273,
+          "dense_seconds": 0.06818979999980002,
+          "equal_token_speedup": 0.4806939382601145,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.438433647155762
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4854068756103516
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "consensus_optimization",
+          "loss": 0.6802881360054016,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.01948413303830243,
+          "seconds": 0.14282540000021982,
+          "dense_seconds": 0.04755960000011328,
+          "equal_token_speedup": 0.3329911906428414,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.832953453063965
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.8009235858917236
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "consensus_optimization",
+          "loss": 0.7712708711624146,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.035818978642551125,
+          "seconds": 0.16326909999997952,
+          "dense_seconds": 0.0663459000002149,
+          "equal_token_speedup": 0.4063591947295797,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.8656005859375
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4783371686935425
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "consensus_optimization",
+      "x": 2,
+      "sync": 8,
+      "mean_loss": 0.711750348409017,
+      "mean_relative_degradation": 0.028833627455696398,
+      "mean_speedup": 0.3934123545100818,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "consensus_optimization",
+          "loss": 0.6836920380592346,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.031197770686235637,
+          "seconds": 0.1660421999999926,
+          "dense_seconds": 0.07762789999969755,
+          "equal_token_speedup": 0.46751910056420004,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.438433647155762
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4854068756103516
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "consensus_optimization",
+          "loss": 0.6802881360054016,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.01948413303830243,
+          "seconds": 0.17283129999987068,
+          "dense_seconds": 0.07117470000002868,
+          "equal_token_speedup": 0.4118160310087463,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.832953453063965
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.8009235858917236
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "consensus_optimization",
+          "loss": 0.7712708711624146,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.035818978642551125,
+          "seconds": 0.17807330000005095,
+          "dense_seconds": 0.053582600000027014,
+          "equal_token_speedup": 0.300901931957299,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.8656005859375
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4783371686935425
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "consensus_optimization",
+      "x": 4,
+      "sync": 2,
+      "mean_loss": 0.7121056914329529,
+      "mean_relative_degradation": 0.029347107836528014,
+      "mean_speedup": 0.21324519298152578,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "consensus_optimization",
+          "loss": 0.6841002106666565,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.03181340851642522,
+          "seconds": 0.4588456000001315,
+          "dense_seconds": 0.09622440000021015,
+          "equal_token_speedup": 0.20970975857713917,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 96,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.4453301429748535
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4866063594818115
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 72,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "consensus_optimization",
+          "loss": 0.6805535554885864,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.019881892366129472,
+          "seconds": 0.4453742999999122,
+          "dense_seconds": 0.09986109999999826,
+          "equal_token_speedup": 0.22421837092984026,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 96,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.839785099029541
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.802855134010315
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 72,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "consensus_optimization",
+          "loss": 0.7716633081436157,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.03634602262702935,
+          "seconds": 0.3441682999996374,
+          "dense_seconds": 0.07083240000019941,
+          "equal_token_speedup": 0.20580744943759796,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 96,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.870739936828613
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4794012308120728
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 72,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "consensus_optimization",
+      "x": 4,
+      "sync": 4,
+      "mean_loss": 0.7121056914329529,
+      "mean_relative_degradation": 0.029347107836528014,
+      "mean_speedup": 0.1724042764855759,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "consensus_optimization",
+          "loss": 0.6841002106666565,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.03181340851642522,
+          "seconds": 0.3915841000002729,
+          "dense_seconds": 0.08706670000037775,
+          "equal_token_speedup": 0.2223448296300005,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 96,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.4453301429748535
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4866063594818115
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 72,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "consensus_optimization",
+          "loss": 0.6805535554885864,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.019881892366129472,
+          "seconds": 0.4166755999999623,
+          "dense_seconds": 0.052224500000193075,
+          "equal_token_speedup": 0.12533611279421641,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 96,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.839785099029541
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.802855134010315
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 72,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "consensus_optimization",
+          "loss": 0.7716633081436157,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.03634602262702935,
+          "seconds": 0.43009489999985817,
+          "dense_seconds": 0.07291480000003503,
+          "equal_token_speedup": 0.1695318870325109,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 96,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.870739936828613
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4794012308120728
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 72,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "consensus_optimization",
+      "x": 4,
+      "sync": 8,
+      "mean_loss": 0.7121056914329529,
+      "mean_relative_degradation": 0.029347107836528014,
+      "mean_speedup": 0.24634573301573268,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "consensus_optimization",
+          "loss": 0.6841002106666565,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.03181340851642522,
+          "seconds": 0.4437640000001011,
+          "dense_seconds": 0.11242919999995138,
+          "equal_token_speedup": 0.25335358433745364,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 96,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.4453301429748535
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4866063594818115
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 72,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "consensus_optimization",
+          "loss": 0.6805535554885864,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.019881892366129472,
+          "seconds": 0.45821810000006735,
+          "dense_seconds": 0.08112990000017817,
+          "equal_token_speedup": 0.17705520580737916,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 96,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.839785099029541
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.802855134010315
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 72,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "consensus_optimization",
+          "loss": 0.7716633081436157,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.03634602262702935,
+          "seconds": 0.31231830000024274,
+          "dense_seconds": 0.09639030000016646,
+          "equal_token_speedup": 0.30862840890236515,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 96,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.870739936828613
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4794012308120728
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 72,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "overlap_square",
+      "x": 2,
+      "sync": 2,
+      "mean_loss": 0.7865749398867289,
+      "mean_relative_degradation": 0.1369019135672207,
+      "mean_speedup": 0.9762465028561224,
+      "mean_flop_fraction": 0.625,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "overlap_square",
+          "loss": 0.7591938972473145,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.14507557610638377,
+          "seconds": 0.14441329999999653,
+          "dense_seconds": 0.1181590999999571,
+          "equal_token_speedup": 0.8182009551749039,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.961149215698242
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.441650390625
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "overlap_square",
+          "loss": 0.7462078928947449,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.11827190052318803,
+          "seconds": 0.16691390000005413,
+          "dense_seconds": 0.15260889999990468,
+          "equal_token_speedup": 0.9142971316340651,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 5.394708156585693
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7436246871948242
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "overlap_square",
+          "loss": 0.8543230295181274,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.1473582640720903,
+          "seconds": 0.11421340000015334,
+          "dense_seconds": 0.13662680000015825,
+          "equal_token_speedup": 1.196241421759398,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.567323207855225
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4627041816711426
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "overlap_square",
+      "x": 2,
+      "sync": 4,
+      "mean_loss": 0.7865749398867289,
+      "mean_relative_degradation": 0.1369019135672207,
+      "mean_speedup": 1.1366729948383942,
+      "mean_flop_fraction": 0.625,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "overlap_square",
+          "loss": 0.7591938972473145,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.14507557610638377,
+          "seconds": 0.12894890000006853,
+          "dense_seconds": 0.09484160000010888,
+          "equal_token_speedup": 0.735497549805066,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.961149215698242
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.441650390625
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "overlap_square",
+          "loss": 0.7462078928947449,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.11827190052318803,
+          "seconds": 0.12860109999974156,
+          "dense_seconds": 0.10008659999994052,
+          "equal_token_speedup": 0.7782717255151134,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 5.394708156585693
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7436246871948242
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "overlap_square",
+          "loss": 0.8543230295181274,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.1473582640720903,
+          "seconds": 0.11347920000025624,
+          "dense_seconds": 0.21518490000016754,
+          "equal_token_speedup": 1.8962497091950035,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.567323207855225
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4627041816711426
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "overlap_square",
+      "x": 2,
+      "sync": 8,
+      "mean_loss": 0.7865749398867289,
+      "mean_relative_degradation": 0.1369019135672207,
+      "mean_speedup": 0.6568214050075152,
+      "mean_flop_fraction": 0.625,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "overlap_square",
+          "loss": 0.7591938972473145,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.14507557610638377,
+          "seconds": 0.2836842000001525,
+          "dense_seconds": 0.1486915999998928,
+          "equal_token_speedup": 0.5241448060900566,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.961149215698242
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.441650390625
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "overlap_square",
+          "loss": 0.7462078928947449,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.11827190052318803,
+          "seconds": 0.15324419999979,
+          "dense_seconds": 0.08729189999985465,
+          "equal_token_speedup": 0.5696261261435948,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 5.394708156585693
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7436246871948242
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "overlap_square",
+          "loss": 0.8543230295181274,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.1473582640720903,
+          "seconds": 0.07724640000014915,
+          "dense_seconds": 0.0677213999997548,
+          "equal_token_speedup": 0.8766932827888941,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.567323207855225
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4627041816711426
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "overlap_square",
+      "x": 4,
+      "sync": 2,
+      "mean_loss": 0.7865749398867289,
+      "mean_relative_degradation": 0.1369019135672207,
+      "mean_speedup": 1.216488805073804,
+      "mean_flop_fraction": 0.625,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "overlap_square",
+          "loss": 0.7591938972473145,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.14507557610638377,
+          "seconds": 0.09048940000002403,
+          "dense_seconds": 0.05594810000002326,
+          "equal_token_speedup": 0.6182834674559495,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.961149215698242
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.441650390625
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "overlap_square",
+          "loss": 0.7462078928947449,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.11827190052318803,
+          "seconds": 0.09308379999993122,
+          "dense_seconds": 0.06643970000004629,
+          "equal_token_speedup": 0.7137622228582781,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 5.394708156585693
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7436246871948242
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "overlap_square",
+          "loss": 0.8543230295181274,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.1473582640720903,
+          "seconds": 0.07148210000013933,
+          "dense_seconds": 0.16565410000021075,
+          "equal_token_speedup": 2.3174207249071848,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.567323207855225
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4627041816711426
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "overlap_square",
+      "x": 4,
+      "sync": 4,
+      "mean_loss": 0.7865749398867289,
+      "mean_relative_degradation": 0.1369019135672207,
+      "mean_speedup": 0.6428627042168951,
+      "mean_flop_fraction": 0.625,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "overlap_square",
+          "loss": 0.7591938972473145,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.14507557610638377,
+          "seconds": 0.24269709999998668,
+          "dense_seconds": 0.15510679999988497,
+          "equal_token_speedup": 0.6390962232342021,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.961149215698242
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.441650390625
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "overlap_square",
+          "loss": 0.7462078928947449,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.11827190052318803,
+          "seconds": 0.2098748999997042,
+          "dense_seconds": 0.09732800000028874,
+          "equal_token_speedup": 0.46374292495398883,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 5.394708156585693
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7436246871948242
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "overlap_square",
+          "loss": 0.8543230295181274,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.1473582640720903,
+          "seconds": 0.10108290000016495,
+          "dense_seconds": 0.08346910000000207,
+          "equal_token_speedup": 0.8257489644624942,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.567323207855225
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4627041816711426
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "overlap_square",
+      "x": 4,
+      "sync": 8,
+      "mean_loss": 0.7865749398867289,
+      "mean_relative_degradation": 0.1369019135672207,
+      "mean_speedup": 0.7480549106347268,
+      "mean_flop_fraction": 0.625,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "overlap_square",
+          "loss": 0.7591938972473145,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.14507557610638377,
+          "seconds": 0.1060922000001483,
+          "dense_seconds": 0.08767189999980474,
+          "equal_token_speedup": 0.8263746062357288,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.961149215698242
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.441650390625
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "overlap_square",
+          "loss": 0.7462078928947449,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.11827190052318803,
+          "seconds": 0.1186545999998998,
+          "dense_seconds": 0.09796809999988909,
+          "equal_token_speedup": 0.8256578337457783,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 5.394708156585693
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7436246871948242
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "overlap_square",
+          "loss": 0.8543230295181274,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.1473582640720903,
+          "seconds": 0.13689120000026378,
+          "dense_seconds": 0.0810577000002013,
+          "equal_token_speedup": 0.5921322919226736,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.567323207855225
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4627041816711426
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "x": 2,
+      "sync": 2,
+      "mean_loss": 0.7117678125699362,
+      "mean_relative_degradation": 0.0288568871050557,
+      "mean_speedup": 0.3348870942407804,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "adaptive_interaction",
+          "loss": 0.6836920380592346,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.031197770686235637,
+          "seconds": 0.32512080000014976,
+          "dense_seconds": 0.08750810000037745,
+          "equal_token_speedup": 0.26915564922434104,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.438433647155762
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4854068756103516
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "adaptive_interaction",
+          "loss": 0.6802843809127808,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.019478505632586574,
+          "seconds": 0.20044149999966976,
+          "dense_seconds": 0.06742159999976138,
+          "equal_token_speedup": 0.33636547321723526,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.834342002868652
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7996947765350342
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "adaptive_interaction",
+          "loss": 0.771327018737793,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.0358943849963449,
+          "seconds": 0.16547270000000935,
+          "dense_seconds": 0.06604680000009466,
+          "equal_token_speedup": 0.39914016028076493,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.861776828765869
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4774881601333618
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "x": 2,
+      "sync": 4,
+      "mean_loss": 0.7117678125699362,
+      "mean_relative_degradation": 0.0288568871050557,
+      "mean_speedup": 0.4022453139420239,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "adaptive_interaction",
+          "loss": 0.6836920380592346,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.031197770686235637,
+          "seconds": 0.12170449999985067,
+          "dense_seconds": 0.046440999999958876,
+          "equal_token_speedup": 0.3815881910694827,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.438433647155762
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4854068756103516
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "adaptive_interaction",
+          "loss": 0.6802843809127808,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.019478505632586574,
+          "seconds": 0.13248870000006718,
+          "dense_seconds": 0.038038700000015524,
+          "equal_token_speedup": 0.2871090138253016,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.834342002868652
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7996947765350342
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "adaptive_interaction",
+          "loss": 0.771327018737793,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.0358943849963449,
+          "seconds": 0.14809640000021318,
+          "dense_seconds": 0.07968160000018543,
+          "equal_token_speedup": 0.5380387369312875,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.861776828765869
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4774881601333618
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "x": 2,
+      "sync": 8,
+      "mean_loss": 0.7117678125699362,
+      "mean_relative_degradation": 0.0288568871050557,
+      "mean_speedup": 0.5122907374128937,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "adaptive_interaction",
+          "loss": 0.6836920380592346,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.031197770686235637,
+          "seconds": 0.21065169999974387,
+          "dense_seconds": 0.07303120000005947,
+          "equal_token_speedup": 0.34669171908011315,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.438433647155762
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4854068756103516
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "adaptive_interaction",
+          "loss": 0.6802843809127808,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.019478505632586574,
+          "seconds": 0.12334069999997155,
+          "dense_seconds": 0.0619062999999187,
+          "equal_token_speedup": 0.5019129938449594,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.834342002868652
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7996947765350342
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "adaptive_interaction",
+          "loss": 0.771327018737793,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.0358943849963449,
+          "seconds": 0.1292265000001862,
+          "dense_seconds": 0.08894240000017817,
+          "equal_token_speedup": 0.6882674993136083,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.861776828765869
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4774881601333618
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "x": 4,
+      "sync": 2,
+      "mean_loss": 0.8129686315854391,
+      "mean_relative_degradation": 0.17444120285786494,
+      "mean_speedup": 0.4288910192103976,
+      "mean_flop_fraction": 0.5,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "adaptive_interaction",
+          "loss": 0.7801806926727295,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.1767295013414485,
+          "seconds": 0.21994839999979376,
+          "dense_seconds": 0.08658259999992879,
+          "equal_token_speedup": 0.39364960145202227,
+          "matched_loss_speedup": null,
+          "flops": 7077888,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.5,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.130009651184082
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4198065996170044
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "adaptive_interaction",
+          "loss": 0.7642592787742615,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.14532382236263142,
+          "seconds": 0.14871140000013838,
+          "dense_seconds": 0.06714949999968667,
+          "equal_token_speedup": 0.45154238343277103,
+          "matched_loss_speedup": null,
+          "flops": 7077888,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.5,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 3.9600422382354736
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7402819395065308
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "adaptive_interaction",
+          "loss": 0.8944659233093262,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.20127028486951493,
+          "seconds": 0.15041799999971772,
+          "dense_seconds": 0.06640670000024329,
+          "equal_token_speedup": 0.4414810727463994,
+          "matched_loss_speedup": null,
+          "flops": 7077888,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.5,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.239540100097656
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.3832329511642456
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "x": 4,
+      "sync": 4,
+      "mean_loss": 0.8129686315854391,
+      "mean_relative_degradation": 0.17444120285786494,
+      "mean_speedup": 0.3288078255585111,
+      "mean_flop_fraction": 0.5,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "adaptive_interaction",
+          "loss": 0.7801806926727295,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.1767295013414485,
+          "seconds": 0.14986110000018016,
+          "dense_seconds": 0.05010749999973996,
+          "equal_token_speedup": 0.33435961700320976,
+          "matched_loss_speedup": null,
+          "flops": 7077888,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.5,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.130009651184082
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4198065996170044
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "adaptive_interaction",
+          "loss": 0.7642592787742615,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.14532382236263142,
+          "seconds": 0.21184999999968568,
+          "dense_seconds": 0.0611271000002489,
+          "equal_token_speedup": 0.2885395326898258,
+          "matched_loss_speedup": null,
+          "flops": 7077888,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.5,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 3.9600422382354736
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7402819395065308
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "adaptive_interaction",
+          "loss": 0.8944659233093262,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.20127028486951493,
+          "seconds": 0.21957100000008722,
+          "dense_seconds": 0.07981939999990573,
+          "equal_token_speedup": 0.36352432698249776,
+          "matched_loss_speedup": null,
+          "flops": 7077888,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.5,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.239540100097656
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.3832329511642456
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "x": 4,
+      "sync": 8,
+      "mean_loss": 0.8129686315854391,
+      "mean_relative_degradation": 0.17444120285786494,
+      "mean_speedup": 0.39658117475786386,
+      "mean_flop_fraction": 0.5,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "adaptive_interaction",
+          "loss": 0.7801806926727295,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.1767295013414485,
+          "seconds": 0.18695000000025175,
+          "dense_seconds": 0.08060410000007323,
+          "equal_token_speedup": 0.43115324953177153,
+          "matched_loss_speedup": null,
+          "flops": 7077888,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.5,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.130009651184082
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4198065996170044
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "adaptive_interaction",
+          "loss": 0.7642592787742615,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.14532382236263142,
+          "seconds": 0.2071523999998135,
+          "dense_seconds": 0.06943600000022343,
+          "equal_token_speedup": 0.3351928338763439,
+          "matched_loss_speedup": null,
+          "flops": 7077888,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.5,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 3.9600422382354736
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7402819395065308
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "adaptive_interaction",
+          "loss": 0.8944659233093262,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.20127028486951493,
+          "seconds": 0.20644480000009935,
+          "dense_seconds": 0.08740820000002714,
+          "equal_token_speedup": 0.42339744086547626,
+          "matched_loss_speedup": null,
+          "flops": 7077888,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.5,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.239540100097656
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.3832329511642456
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    }
+  ],
+  "optimization_best": {
+    "consensus_optimization": {
+      "candidate": "consensus_optimization",
+      "x": 2,
+      "sync": 2,
+      "mean_loss": 0.711750348409017,
+      "mean_relative_degradation": 0.028833627455696398,
+      "mean_speedup": 0.35516566806180966,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "consensus_optimization",
+          "loss": 0.6836920380592346,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.031197770686235637,
+          "seconds": 0.28992739999966943,
+          "dense_seconds": 0.10649270000021716,
+          "equal_token_speedup": 0.3673081605958546,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.438433647155762
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4854068756103516
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "consensus_optimization",
+          "loss": 0.6802881360054016,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.01948413303830243,
+          "seconds": 0.21717260000013994,
+          "dense_seconds": 0.08149830000002112,
+          "equal_token_speedup": 0.3752697163452876,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.832953453063965
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.8009235858917236
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "consensus_optimization",
+          "loss": 0.7712708711624146,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.035818978642551125,
+          "seconds": 0.16891350000014427,
+          "dense_seconds": 0.05454539999982444,
+          "equal_token_speedup": 0.3229191272442869,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.8656005859375
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4783371686935425
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    },
+    "overlap_square": {
+      "candidate": "overlap_square",
+      "x": 2,
+      "sync": 2,
+      "mean_loss": 0.7865749398867289,
+      "mean_relative_degradation": 0.1369019135672207,
+      "mean_speedup": 0.9762465028561224,
+      "mean_flop_fraction": 0.625,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "overlap_square",
+          "loss": 0.7591938972473145,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.14507557610638377,
+          "seconds": 0.14441329999999653,
+          "dense_seconds": 0.1181590999999571,
+          "equal_token_speedup": 0.8182009551749039,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.961149215698242
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.441650390625
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "overlap_square",
+          "loss": 0.7462078928947449,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.11827190052318803,
+          "seconds": 0.16691390000005413,
+          "dense_seconds": 0.15260889999990468,
+          "equal_token_speedup": 0.9142971316340651,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 5.394708156585693
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7436246871948242
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "overlap_square",
+          "loss": 0.8543230295181274,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.1473582640720903,
+          "seconds": 0.11421340000015334,
+          "dense_seconds": 0.13662680000015825,
+          "equal_token_speedup": 1.196241421759398,
+          "matched_loss_speedup": null,
+          "flops": 8847360,
+          "dense_flops": 14155776,
+          "flop_fraction": 0.625,
+          "tokens": 768,
+          "updates": 24,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.567323207855225
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4627041816711426
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 0,
+          "coherence": null
+        }
+      ]
+    },
+    "adaptive_interaction": {
+      "candidate": "adaptive_interaction",
+      "x": 2,
+      "sync": 2,
+      "mean_loss": 0.7117678125699362,
+      "mean_relative_degradation": 0.0288568871050557,
+      "mean_speedup": 0.3348870942407804,
+      "mean_flop_fraction": 1.0,
+      "rows": [
+        {
+          "seed": 17,
+          "candidate": "adaptive_interaction",
+          "loss": 0.6836920380592346,
+          "dense_loss": 0.6630076766014099,
+          "relative_degradation": 0.031197770686235637,
+          "seconds": 0.32512080000014976,
+          "dense_seconds": 0.08750810000037745,
+          "equal_token_speedup": 0.26915564922434104,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.438433647155762
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4854068756103516
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 37,
+          "candidate": "adaptive_interaction",
+          "loss": 0.6802843809127808,
+          "dense_loss": 0.6672866344451904,
+          "relative_degradation": 0.019478505632586574,
+          "seconds": 0.20044149999966976,
+          "dense_seconds": 0.06742159999976138,
+          "equal_token_speedup": 0.33636547321723526,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.834342002868652
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.7996947765350342
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        },
+        {
+          "seed": 73,
+          "candidate": "adaptive_interaction",
+          "loss": 0.771327018737793,
+          "dense_loss": 0.7446000576019287,
+          "relative_degradation": 0.0358943849963449,
+          "seconds": 0.16547270000000935,
+          "dense_seconds": 0.06604680000009466,
+          "equal_token_speedup": 0.39914016028076493,
+          "matched_loss_speedup": null,
+          "flops": 14155776,
+          "dense_flops": 14155776,
+          "flop_fraction": 1.0,
+          "tokens": 768,
+          "updates": 48,
+          "params": 3152,
+          "rank": [
+            {
+              "algebraic": 32,
+              "effective": Infinity,
+              "stable": 4.861776828765869
+            },
+            {
+              "algebraic": 16,
+              "effective": Infinity,
+              "stable": 1.4774881601333618
+            }
+          ],
+          "architecture_preserved": true,
+          "ensemble": false,
+          "reconstruction_overhead": 24,
+          "coherence": null
+        }
+      ]
+    }
+  },
+  "confirmation": [
+    {
+      "candidate": "consensus_optimization",
+      "seed": 101,
+      "loss": 0.6068922877311707,
+      "dense_loss": 0.5951508283615112,
+      "relative_degradation": 0.019728544110380275,
+      "seconds": 0.20647090000011303,
+      "dense_seconds": 0.08897479999995994,
+      "equal_token_speedup": 0.4309314290774692,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.29969596862793
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.9107288122177124
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "candidate": "consensus_optimization",
+      "seed": 131,
+      "loss": 0.6789367198944092,
+      "dense_loss": 0.6617679595947266,
+      "relative_degradation": 0.02594377689454319,
+      "seconds": 0.22424530000034792,
+      "dense_seconds": 0.05968769999981305,
+      "equal_token_speedup": 0.26617146490793986,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 3.817563056945801
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.503933072090149
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "candidate": "consensus_optimization",
+      "seed": 163,
+      "loss": 0.695202112197876,
+      "dense_loss": 0.6754322648048401,
+      "relative_degradation": 0.029269918573919806,
+      "seconds": 0.11376789999985704,
+      "dense_seconds": 0.06363820000024134,
+      "equal_token_speedup": 0.559368679568853,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.465139865875244
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4655836820602417
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "candidate": "consensus_optimization",
+      "seed": 197,
+      "loss": 0.6385245323181152,
+      "dense_loss": 0.6208981275558472,
+      "relative_degradation": 0.028388561633538867,
+      "seconds": 0.19077530000004117,
+      "dense_seconds": 0.07173039999997854,
+      "equal_token_speedup": 0.37599416695957527,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.457637786865234
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.7158546447753906
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "candidate": "consensus_optimization",
+      "seed": 211,
+      "loss": 0.6412395238876343,
+      "dense_loss": 0.619914710521698,
+      "relative_degradation": 0.03439959240197754,
+      "seconds": 0.32547699999986435,
+      "dense_seconds": 0.09260140000014871,
+      "equal_token_speedup": 0.2845098117537869,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.6783833503723145
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.5196162462234497
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "candidate": "overlap_square",
+      "seed": 101,
+      "loss": 0.6536117792129517,
+      "dense_loss": 0.5951508283615112,
+      "relative_degradation": 0.09822879859276545,
+      "seconds": 0.11972140000034415,
+      "dense_seconds": 0.08950999999979103,
+      "equal_token_speedup": 0.7476524664724413,
+      "matched_loss_speedup": null,
+      "flops": 8847360,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.625,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.487991809844971
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.7943873405456543
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "candidate": "overlap_square",
+      "seed": 131,
+      "loss": 0.7459672689437866,
+      "dense_loss": 0.6617679595947266,
+      "relative_degradation": 0.1272338863317357,
+      "seconds": 0.11923690000003262,
+      "dense_seconds": 0.0829874999999447,
+      "equal_token_speedup": 0.6959884062729071,
+      "matched_loss_speedup": null,
+      "flops": 8847360,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.625,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 3.8947153091430664
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4542765617370605
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "candidate": "overlap_square",
+      "seed": 163,
+      "loss": 0.7706304788589478,
+      "dense_loss": 0.6754322648048401,
+      "relative_degradation": 0.14094413165414044,
+      "seconds": 0.10880090000000564,
+      "dense_seconds": 0.08291889999964042,
+      "equal_token_speedup": 0.7621159383758417,
+      "matched_loss_speedup": null,
+      "flops": 8847360,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.625,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.699058532714844
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4893479347229004
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "candidate": "overlap_square",
+      "seed": 197,
+      "loss": 0.7047551870346069,
+      "dense_loss": 0.6208981275558472,
+      "relative_degradation": 0.1350576781554509,
+      "seconds": 0.09460979999994379,
+      "dense_seconds": 0.07325970000010784,
+      "equal_token_speedup": 0.7743352168607414,
+      "matched_loss_speedup": null,
+      "flops": 8847360,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.625,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 6.014857769012451
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.7434743642807007
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "candidate": "overlap_square",
+      "seed": 211,
+      "loss": 0.7069191336631775,
+      "dense_loss": 0.619914710521698,
+      "relative_degradation": 0.14034902167148067,
+      "seconds": 0.08062729999983276,
+      "dense_seconds": 0.06477619999986928,
+      "equal_token_speedup": 0.8034028176560997,
+      "matched_loss_speedup": null,
+      "flops": 8847360,
+      "dense_flops": 14155776,
+      "flop_fraction": 0.625,
+      "tokens": 768,
+      "updates": 24,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.172181129455566
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.5060818195343018
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 0,
+      "coherence": null
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "seed": 101,
+      "loss": 0.6068922877311707,
+      "dense_loss": 0.5951508283615112,
+      "relative_degradation": 0.019728544110380275,
+      "seconds": 0.19637710000006336,
+      "dense_seconds": 0.08264460000009421,
+      "equal_token_speedup": 0.4208464225210961,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.29969596862793
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.9107288122177124
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "seed": 131,
+      "loss": 0.6789367198944092,
+      "dense_loss": 0.6617679595947266,
+      "relative_degradation": 0.02594377689454319,
+      "seconds": 0.23131710000006933,
+      "dense_seconds": 0.08342620000030365,
+      "equal_token_speedup": 0.3606572968460985,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 3.817563056945801
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.503933072090149
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "seed": 163,
+      "loss": 0.6952183246612549,
+      "dense_loss": 0.6754322648048401,
+      "relative_degradation": 0.029293921666788902,
+      "seconds": 0.31158300000015515,
+      "dense_seconds": 0.11863290000019333,
+      "equal_token_speedup": 0.3807425308830529,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.469634056091309
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.4658843278884888
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "seed": 197,
+      "loss": 0.6385245323181152,
+      "dense_loss": 0.6208981275558472,
+      "relative_degradation": 0.028388561633538867,
+      "seconds": 0.22561670000004597,
+      "dense_seconds": 0.09193529999993189,
+      "equal_token_speedup": 0.4074844636940136,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 5.457637786865234
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.7158546447753906
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    },
+    {
+      "candidate": "adaptive_interaction",
+      "seed": 211,
+      "loss": 0.6412804126739502,
+      "dense_loss": 0.619914710521698,
+      "relative_degradation": 0.034465551130850924,
+      "seconds": 0.2312536999997974,
+      "dense_seconds": 0.0796319000000949,
+      "equal_token_speedup": 0.3443486525844329,
+      "matched_loss_speedup": null,
+      "flops": 14155776,
+      "dense_flops": 14155776,
+      "flop_fraction": 1.0,
+      "tokens": 768,
+      "updates": 48,
+      "params": 3152,
+      "rank": [
+        {
+          "algebraic": 32,
+          "effective": Infinity,
+          "stable": 4.679567813873291
+        },
+        {
+          "algebraic": 16,
+          "effective": Infinity,
+          "stable": 1.5199476480484009
+        }
+      ],
+      "architecture_preserved": true,
+      "ensemble": false,
+      "reconstruction_overhead": 24,
+      "coherence": null
+    }
+  ],
+  "champion": {
+    "candidate": "phase2_core",
+    "status": "RETAINED",
+    "reason": "No finalist achieved reproducible matched-quality acceleration"
+  },
+  "classification": "Alternative tournament. Results do not modify or regress Phase II."
+}
