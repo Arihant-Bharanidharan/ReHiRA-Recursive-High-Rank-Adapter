@@ -1,0 +1,58 @@
+[
+  {
+    "width": 320,
+    "x": 1,
+    "mode": "dense",
+    "step": 7969177600,
+    "validation": 5284823040
+  },
+  {
+    "width": 320,
+    "x": 2,
+    "mode": "direct",
+    "step": 5452595200,
+    "validation": 5284823040
+  },
+  {
+    "width": 320,
+    "x": 2,
+    "mode": "static",
+    "step": 5452595200,
+    "validation": 5284823040
+  },
+  {
+    "width": 320,
+    "x": 2,
+    "mode": "compact",
+    "step": 4194304000,
+    "validation": 3607101440
+  },
+  {
+    "width": 320,
+    "x": 2,
+    "mode": "rigl",
+    "step": 5452595200,
+    "validation": 5284823040
+  },
+  {
+    "width": 320,
+    "x": 2,
+    "mode": "react",
+    "step": 5452595200,
+    "validation": 5284823040
+  },
+  {
+    "width": 720,
+    "x": 1,
+    "mode": "dense",
+    "step": 39164313600,
+    "validation": 26046627840
+  },
+  {
+    "width": 720,
+    "x": 8,
+    "mode": "direct",
+    "step": 16868966400,
+    "validation": 26046627840
+  }
+]

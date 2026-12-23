@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 17,
+    "mode": "direct",
+    "relative": 0.020787889137864113,
+    "effective": 120.045248468093
+  },
+  {
+    "seed": 17,
+    "mode": "pure",
+    "relative": 0.00030044050072319806,
+    "effective": 133.9881064227605
+  },
+  {
+    "seed": 37,
+    "mode": "direct",
+    "relative": 0.02076461724936962,
+    "effective": 121.4404286517862
+  },
+  {
+    "seed": 37,
+    "mode": "pure",
+    "relative": 0.000285428948700428,
+    "effective": 134.30947443797498
+  },
+  {
+    "seed": 73,
+    "mode": "direct",
+    "relative": 0.020812222734093666,
+    "effective": 119.51081134246628
+  },
+  {
+    "seed": 73,
+    "mode": "pure",
+    "relative": 0.00028765283059328794,
+    "effective": 133.84858127670418
+  }
+]
