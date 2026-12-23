@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "algebraic_rank": 8,
+    "numerical_rank": 8,
+    "effective_rank": 7.999999999999998,
+    "stable_rank": 8.0,
+    "singular_values": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "zero": {
+    "algebraic_rank": 0,
+    "numerical_rank": 0,
+    "effective_rank": 0.0,
+    "stable_rank": 0.0,
+    "singular_values": []
+  },
+  "diagonal": {
+    "algebraic_rank": 4,
+    "numerical_rank": 4,
+    "effective_rank": 3.117142110535455,
+    "stable_rank": 1.328125,
+    "singular_values": [
+      8.0,
+      4.0,
+      2.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "rank_one": {
+    "algebraic_rank": 8,
+    "numerical_rank": 1,
+    "effective_rank": 1.0000000000000029,
+    "stable_rank": 1.0,
+    "singular_values": [
+      204.00000000000003,
+      1.5151589286748905e-14,
+      9.580469319411706e-31,
+      7.564103265653601e-31,
+      3.1952104759541807e-31,
+      4.371389778997515e-32,
+      6.383454580795131e-47,
+      4.5004055458214003e-48
+    ]
+  },
+  "random_full_rank": {
+    "algebraic_rank": 8,
+    "numerical_rank": 8,
+    "effective_rank": 6.16469283138447,
+    "stable_rank": 2.2299771901661702,
+    "singular_values": [
+      5.647988082872688,
+      4.125362658469042,
+      3.13090774880685,
+      2.1201520238178957,
+      1.949240393353202,
+      1.7148512314149884,
+      1.0860110355115749,
+      0.008419529010473029
+    ]
+  }
+}

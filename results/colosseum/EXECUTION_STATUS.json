@@ -1,0 +1,49 @@
+{
+  "rank_diagnostics": {
+    "status": "PASS",
+    "fixtures": [
+      "identity",
+      "zero",
+      "diagonal",
+      "rank_one",
+      "random_full_rank"
+    ],
+    "precision": "FP64"
+  },
+  "generation_1_common_mlp": "historical exploratory only; not rerun",
+  "generation_2_3_common_mlp": {
+    "status": "PROVISIONAL_SCREEN",
+    "runs": 105,
+    "caveat": "operator-family transformations; no common dense/Phase-II baseline"
+  },
+  "transformer": {
+    "status": "CUDA_PHASE_II_CONTINUATION_EXECUTED",
+    "stage1": "11 protected Phase II modes plus controls at 867328 parameters, three paired seeds; not the full 50-candidate arena",
+    "stage2": "10 protected Phase II modes plus controls at 6589384 parameters, three fresh seeds",
+    "stage3": "five provisional Phase II modes plus controls at 25337056 parameters, five fresh seeds",
+    "matched_quality": "25/25 paired checks reached dense 12-step target; every mean matched-quality speedup below 1",
+    "full_50_arena": "NOT_COMPLETE"
+  },
+  "cuda": {
+    "status": "VERIFIED_EXISTING_RUNTIME",
+    "interpreter": "C:\\Users\\B.Shanker\\AppData\\Local\\CrowdGPT\\.venv\\Scripts\\python.exe",
+    "torch": "2.5.1+cu121",
+    "device": "NVIDIA GeForce MX450",
+    "dependencies_modified": false
+  },
+  "phase2": {
+    "status": "PROTECTED",
+    "source_sha256": "be11bbd054ca5b4c5faf145c82884c4f001b1297c65f460b97c55a5fde43b882"
+  },
+  "arena_complete": false,
+  "phase_vii_allowed": false,
+  "candidate_fidelity": {
+    "status": "BLOCKED",
+    "reason": "Existing common-arena labels map to approximate MLP gradient transforms, not faithful Transformer implementations of all 50 mechanisms."
+  },
+  "stage4_gpt2_124m": {
+    "status": "BLOCKED",
+    "reason": "No local GPT-2 weights were found and the existing Transformers import fails. No dependencies were changed."
+  },
+  "champion": "Phase II core retained; no matched-quality acceleration qualified"
+}

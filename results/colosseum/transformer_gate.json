@@ -1,0 +1,152 @@
+[
+  {
+    "seed": 17,
+    "mode": "dense",
+    "params": 867328,
+    "seconds": 1.1325945999997202,
+    "tokens": 3072,
+    "history": [
+      {
+        "step": 4,
+        "val_loss": 4.724191665649414
+      },
+      {
+        "step": 8,
+        "val_loss": 4.128770351409912
+      },
+      {
+        "step": 12,
+        "val_loss": 3.8073511123657227
+      }
+    ],
+    "final_loss": 3.8073511123657227,
+    "cuda": false,
+    "device": "cpu",
+    "checkpoint_sha256": "75ad882ca7cbf89ce993c6ce36955468a54054de6adb43f5e90e9dd266346caa"
+  },
+  {
+    "seed": 17,
+    "mode": "phase2_blockwise_mask",
+    "params": 867328,
+    "seconds": 1.3199193000000378,
+    "tokens": 3072,
+    "history": [
+      {
+        "step": 4,
+        "val_loss": 4.753118515014648
+      },
+      {
+        "step": 8,
+        "val_loss": 4.1523284912109375
+      },
+      {
+        "step": 12,
+        "val_loss": 3.820690155029297
+      }
+    ],
+    "final_loss": 3.820690155029297,
+    "cuda": false,
+    "device": "cpu",
+    "checkpoint_sha256": "fafdb43d7c263f385370e1d7592b13151156b510a378a34d67aebd23574deacd"
+  },
+  {
+    "seed": 37,
+    "mode": "dense",
+    "params": 867328,
+    "seconds": 1.010150799999792,
+    "tokens": 3072,
+    "history": [
+      {
+        "step": 4,
+        "val_loss": 4.679840564727783
+      },
+      {
+        "step": 8,
+        "val_loss": 4.07732629776001
+      },
+      {
+        "step": 12,
+        "val_loss": 3.7504501342773438
+      }
+    ],
+    "final_loss": 3.7504501342773438,
+    "cuda": false,
+    "device": "cpu",
+    "checkpoint_sha256": "639d88c021d1080fd7fbc3b2f2631e2ba8e9b781086913a6bdfc5bb3a6cfd9ae"
+  },
+  {
+    "seed": 37,
+    "mode": "phase2_blockwise_mask",
+    "params": 867328,
+    "seconds": 0.8976376999999047,
+    "tokens": 3072,
+    "history": [
+      {
+        "step": 4,
+        "val_loss": 4.711701393127441
+      },
+      {
+        "step": 8,
+        "val_loss": 4.103238582611084
+      },
+      {
+        "step": 12,
+        "val_loss": 3.764119863510132
+      }
+    ],
+    "final_loss": 3.764119863510132,
+    "cuda": false,
+    "device": "cpu",
+    "checkpoint_sha256": "ea63f726b3c53e72405358ea2e650c9010297a7c5d5acb9cf0a061ad5cd03c8d"
+  },
+  {
+    "seed": 73,
+    "mode": "dense",
+    "params": 867328,
+    "seconds": 0.8959403000008024,
+    "tokens": 3072,
+    "history": [
+      {
+        "step": 4,
+        "val_loss": 4.710615158081055
+      },
+      {
+        "step": 8,
+        "val_loss": 4.129857063293457
+      },
+      {
+        "step": 12,
+        "val_loss": 3.805006742477417
+      }
+    ],
+    "final_loss": 3.805006742477417,
+    "cuda": false,
+    "device": "cpu",
+    "checkpoint_sha256": "8c060c1078e3b78f5ce17a86357000b4ce6f23a759e819e7c801087bbafc8ff8"
+  },
+  {
+    "seed": 73,
+    "mode": "phase2_blockwise_mask",
+    "params": 867328,
+    "seconds": 1.192721999999776,
+    "tokens": 3072,
+    "history": [
+      {
+        "step": 4,
+        "val_loss": 4.741911888122559
+      },
+      {
+        "step": 8,
+        "val_loss": 4.154297828674316
+      },
+      {
+        "step": 12,
+        "val_loss": 3.8184547424316406
+      }
+    ],
+    "final_loss": 3.8184547424316406,
+    "cuda": false,
+    "device": "cpu",
+    "checkpoint_sha256": "dd6e272c818a0a0d15bb769205174204b8005c53f9d2802427be7bafce90c79f"
+  }
+]

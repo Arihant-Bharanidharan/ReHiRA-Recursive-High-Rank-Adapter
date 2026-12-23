@@ -1,0 +1,170 @@
+[
+  {
+    "dims": [
+      128,
+      256,
+      128
+    ],
+    "seed": 17,
+    "mode": "dense",
+    "seconds": 0.025725899999997637,
+    "loss": 131.08969116210938,
+    "tokens": 64,
+    "parameters": 65920,
+    "profiled": false
+  },
+  {
+    "dims": [
+      128,
+      256,
+      128
+    ],
+    "seed": 17,
+    "mode": "adaptive_frequency",
+    "seconds": 0.01658939999924769,
+    "loss": 131.3658447265625,
+    "tokens": 64,
+    "parameters": 65920,
+    "profiled": false
+  },
+  {
+    "dims": [
+      128,
+      256,
+      128
+    ],
+    "seed": 37,
+    "mode": "dense",
+    "seconds": 0.023594600000251376,
+    "loss": 126.339111328125,
+    "tokens": 64,
+    "parameters": 65920,
+    "profiled": false
+  },
+  {
+    "dims": [
+      128,
+      256,
+      128
+    ],
+    "seed": 37,
+    "mode": "adaptive_frequency",
+    "seconds": 0.02341470000010304,
+    "loss": 126.60282135009766,
+    "tokens": 64,
+    "parameters": 65920,
+    "profiled": false
+  },
+  {
+    "dims": [
+      512,
+      1024,
+      512
+    ],
+    "seed": 17,
+    "mode": "dense",
+    "seconds": 0.05403909999949974,
+    "loss": 507.9413757324219,
+    "tokens": 64,
+    "parameters": 1050112,
+    "profiled": false
+  },
+  {
+    "dims": [
+      512,
+      1024,
+      512
+    ],
+    "seed": 17,
+    "mode": "adaptive_frequency",
+    "seconds": 0.03906569999981002,
+    "loss": 508.18719482421875,
+    "tokens": 64,
+    "parameters": 1050112,
+    "profiled": false
+  },
+  {
+    "dims": [
+      512,
+      1024,
+      512
+    ],
+    "seed": 37,
+    "mode": "dense",
+    "seconds": 0.037001100000452425,
+    "loss": 505.97796630859375,
+    "tokens": 64,
+    "parameters": 1050112,
+    "profiled": false
+  },
+  {
+    "dims": [
+      512,
+      1024,
+      512
+    ],
+    "seed": 37,
+    "mode": "adaptive_frequency",
+    "seconds": 0.04405179999957909,
+    "loss": 506.2508850097656,
+    "tokens": 64,
+    "parameters": 1050112,
+    "profiled": false
+  },
+  {
+    "dims": [
+      1024,
+      2048,
+      1024
+    ],
+    "seed": 17,
+    "mode": "dense",
+    "seconds": 0.09589619999951537,
+    "loss": 1024.01318359375,
+    "tokens": 64,
+    "parameters": 4197376,
+    "profiled": false
+  },
+  {
+    "dims": [
+      1024,
+      2048,
+      1024
+    ],
+    "seed": 17,
+    "mode": "adaptive_frequency",
+    "seconds": 0.15373449999970035,
+    "loss": 1024.280517578125,
+    "tokens": 64,
+    "parameters": 4197376,
+    "profiled": false
+  },
+  {
+    "dims": [
+      1024,
+      2048,
+      1024
+    ],
+    "seed": 37,
+    "mode": "dense",
+    "seconds": 0.11669030000030034,
+    "loss": 1023.840087890625,
+    "tokens": 64,
+    "parameters": 4197376,
+    "profiled": false
+  },
+  {
+    "dims": [
+      1024,
+      2048,
+      1024
+    ],
+    "seed": 37,
+    "mode": "adaptive_frequency",
+    "seconds": 0.0977389999998195,
+    "loss": 1024.115234375,
+    "tokens": 64,
+    "parameters": 4197376,
+    "profiled": false
+  }
+]
