@@ -1,0 +1,10 @@
+{
+  "status":"not_estimable",
+  "sizes_completed":[867328],
+  "fragmentation_factors_completed":[2],
+  "larger_sizes_pending":[6589384,25337056],
+  "measured_h01_overhead_seconds":{"median_reconciliation":0.0276771,"median_validation":0.0394067,"setup_median":0.0389294},
+  "training_parameter_replication":{"parent_parameters":867328,"stored_parameters":933120,"extra_parameters":65792,"fraction_extra":0.07586},
+  "speedup_exponent_fit":null,
+  "note":"A single fragmentation factor and one model size do not support a scaling-law fit. No quadratic or X log X claim is made."
+}

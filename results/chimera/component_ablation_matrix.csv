@@ -1,0 +1,17 @@
+candidate,phase_ii,overlap,consensus,hierarchical_interaction,multigrid,shira,scaffold,error_feedback,adaptive_interaction,status,evidence
+H01,yes,yes,no,no,no,no,no,no,no,screened_no_advance,H01_867k_v2.jsonl
+H02,yes,no,yes,no,no,no,no,no,no,not_run,undefined consensus implementation
+H03,yes,no,no,yes,no,no,no,no,no,not_run,mechanism equation/source required
+H04,yes,no,no,no,yes,no,no,no,no,not_run,restriction/prolongation and correction required
+H05,yes,no,no,no,no,yes,no,no,no,not_run,published SHiRA freezes most base weights
+H06,yes,no,no,no,no,no,yes,no,no,not_run,client and control-variate adaptation required
+H07,yes,no,no,no,no,no,no,yes,no,not_run,compression channel and cost rationale required
+H08,yes,yes,yes,no,no,no,no,no,no,blocked,H01 no-advance and H02 undefined
+H09,yes,no,no,no,no,yes,no,no,yes,blocked,SHiRA constraint and adaptive policy
+H10,yes,no,no,yes,yes,no,no,no,no,blocked,two component definitions required
+H11,yes,yes,no,no,no,yes,no,yes,no,blocked,H01 no-advance and component constraints
+H12,yes,no,yes,no,no,no,yes,no,no,blocked,consensus and SCAFFOLD definitions
+H13,yes,no,no,yes,no,no,no,yes,yes,blocked,interaction, adaptation and compressor definitions
+H14,yes,yes,yes,no,yes,yes,no,no,no,blocked,H01 no-advance and component constraints
+H15,yes,no,no,no,no,no,no,no,yes,blocked,adaptive selection policy required
+

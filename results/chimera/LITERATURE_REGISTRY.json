@@ -1,0 +1,66 @@
+{
+  "registry_version": 1,
+  "sources": [
+    {
+      "id": "schwarz_domain_decomposition",
+      "title": "Domain Decomposition Algorithms",
+      "authors": "Smith, Bjørstad, and Gropp",
+      "url": "https://ntrs.nasa.gov/api/citations/19960020436/downloads/19960020436.pdf",
+      "primary_source": true,
+      "relevant_mechanism": "Overlapping additive Schwarz and local subdomain solves",
+      "implementation_note": "H01 is a Schwarz-style adaptation to overlapping FFN channel regions. The source is for domain decomposition and does not validate the neural optimization adaptation.",
+      "code_license": "No code copied; no implementation license asserted"
+    },
+    {
+      "id": "scaffold_pmlr_2020",
+      "title": "SCAFFOLD: Stochastic Controlled Averaging for Federated Learning",
+      "authors": "Karimireddy et al.",
+      "url": "https://proceedings.mlr.press/v119/karimireddy20a.html",
+      "primary_source": true,
+      "relevant_mechanism": "Control variates correct client drift in local updates under distributed data",
+      "implementation_note": "No local implementation imported. A single-device fragment adaptation needs a defined client/data partition and full cost accounting.",
+      "code_license": "No code copied; no implementation license asserted"
+    },
+    {
+      "id": "shira_neurips_2024",
+      "title": "Sparse High Rank Adapters",
+      "authors": "Bhardwaj et al.",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/18c0102cb7f1a02c14f0929089b2e576-Abstract-Conference.html",
+      "primary_source": true,
+      "relevant_mechanism": "Sparse high-rank updates with a small subset of base weights trainable",
+      "implementation_note": "Published SHiRA freezes most base parameters, conflicting with the CHIMERA all-parent-parameters training constraint. A temporary sparsity schedule would be a new adaptation.",
+      "code_license": "No code copied; no implementation license asserted"
+    },
+    {
+      "id": "error_feedback_pmlr_2019",
+      "title": "Error Feedback Fixes SignSGD and other Gradient Compression Schemes",
+      "authors": "Karimireddy, Stich, and Jaggi",
+      "url": "https://proceedings.mlr.press/v97/karimireddy19a.html",
+      "primary_source": true,
+      "relevant_mechanism": "Residual error from compressed gradients is added to later updates",
+      "implementation_note": "No communication compressor exists in the current single-GPU Phase II execution. Applying compression to gradients requires a distinct mechanism and must count compression work.",
+      "code_license": "No code copied; no implementation license asserted"
+    },
+    {
+      "id": "monarch_pmlr_2022",
+      "title": "Monarch: Expressive Structured Matrices for Efficient and Accurate Training",
+      "authors": "Dao et al.",
+      "url": "https://proceedings.mlr.press/v162/dao22a.html",
+      "primary_source": true,
+      "relevant_mechanism": "Products of block-diagonal structured matrices and reverse sparsification",
+      "implementation_note": "Monarch changes training parameterization and requires a dense-parent reconstruction test before any CHIMERA use.",
+      "code_license": "No code copied; no implementation license asserted"
+    },
+    {
+      "id": "admm_boyd_2011",
+      "title": "Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers",
+      "authors": "Boyd, Parikh, Chu, Peleato, and Eckstein",
+      "url": "https://web.stanford.edu/~boyd/papers/admm_distr_stats.html",
+      "primary_source": true,
+      "relevant_mechanism": "Consensus constraints and dual-variable updates for distributed optimization",
+      "implementation_note": "Consensus requires local copies and dual state. Those tensors and update costs must be measured in any H02 adaptation.",
+      "code_license": "No code copied; no implementation license asserted"
+    }
+  ]
+}
+

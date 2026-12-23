@@ -1,0 +1,45 @@
+{
+  "H01_narrow_overlap16_cycle32": {
+    "mean_loss": 3.349238395690918,
+    "median_seconds": 0.4429458999993585
+  },
+  "H02_ADMM_consensus": {
+    "mean_loss": 3.638225714365641,
+    "median_seconds": 1.68421490000037,
+    "mean_penalty_seconds": 0.28298726666556223,
+    "mean_sync_seconds": 0.1096511000002162
+  },
+  "H05_rotating_mask": {
+    "mean_loss": 3.3711217244466147,
+    "median_seconds": 0.6896592000002784,
+    "min_cumulative_coverage": 1.0,
+    "mean_effective_rank": 94.05812413005984
+  },
+  "H07_error_feedback": {
+    "mean_loss": 3.3812925815582275,
+    "median_seconds": 1.296696299999894,
+    "mean_compression_seconds": 0.921746933333452,
+    "profiler_matrix_fLOPs_equal": true
+  },
+  "H06_SCAFFOLD": {
+    "mean_loss": 5.606541792551677,
+    "median_seconds": 1.5651742000000013
+  },
+  "H03_H04_H10": {
+    "H03_hierarchical_interaction": {
+      "mean_loss": 3.3504868348439536,
+      "median_seconds": 0.9294545999991897,
+      "mean_effective_rank": 84.5692487804025
+    },
+    "H04_multigrid": {
+      "mean_loss": 3.3512014547983804,
+      "median_seconds": 0.7996874999998909,
+      "mean_effective_rank": 84.82123409661358
+    },
+    "H10_hierarchical_multigrid": {
+      "mean_loss": 3.3514293829600015,
+      "median_seconds": 0.7626566999997522,
+      "mean_effective_rank": 84.82486098232388
+    }
+  }
+}

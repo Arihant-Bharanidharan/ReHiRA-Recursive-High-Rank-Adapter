@@ -1,0 +1,116 @@
+{
+  "tournament_version": 1,
+  "status": "screening_incomplete",
+  "runtime": "CrowdGPT .venv, PyTorch CUDA environment; MX450",
+  "stage_a": {
+    "target_parameters": 867328,
+    "seeds": [
+      17,
+      37,
+      73
+    ],
+    "tokens_per_run": 6144,
+    "steps": 24,
+    "completed_candidates": [
+      "H01",
+      "H01_geometry_sweep",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H10",
+      "dense_parent",
+      "phase_ii_direct_x2"
+    ],
+    "pending_candidates": [
+      "H08",
+      "H09",
+      "H11",
+      "H12",
+      "H13",
+      "H14",
+      "H15"
+    ],
+    "candidate_level_summary": {
+      "H01": {
+        "mean_loss": 3.346759001413981,
+        "median_seconds": 0.6474567000000206,
+        "median_dense_speedup": 0.8812,
+        "mean_relative_loss_degradation_vs_dense": 0.0551,
+        "matched_quality_reached_all_seeds": false,
+        "advance": false
+      },
+      "dense_parent": {
+        "mean_loss": 3.1718769868214927,
+        "median_seconds": 0.5703060999999252
+      },
+      "phase_ii_direct_x2": {
+        "mean_loss": 3.3502477010091147,
+        "median_seconds": 0.6232961000000614
+      }
+    }
+  },
+  "stage_b_6_589m": {
+    "status": "screened_H01_geometry16_cycle32_no_advance_to_stageC",
+    "seeds": [
+      101,
+      131,
+      163
+    ],
+    "steps": 24,
+    "tokens_per_run": 6144,
+    "candidate_mean_loss": 2.963087479273478,
+    "dense_mean_loss": 2.8063527743021646,
+    "phase2_mean_loss": 2.9645353158315024,
+    "candidate_median_seconds": 0.9641775000000052,
+    "dense_median_seconds": 1.0392040999995515,
+    "matched_quality_reached_all_seeds": false,
+    "decision": "Do not run this H01 configuration at 25.337M until a quality-matched or reproducible capability advantage appears."
+  },
+  "stage_c_25_337m": {
+    "status": "not_started_for_CHIMERA_candidates",
+    "fresh_seeds": 5
+  },
+  "stage_d_larger": {
+    "status": "not_started"
+  },
+  "champion": null,
+  "notes": [
+    "Raw rows are append-only JSONL.",
+    "H01 was rejected from advancement after the pilot.",
+    "The first timing pass is preserved separately. The final H01 timing pass preloads data and warms CUDA outside recorded timing.",
+    "The d=144 exploratory H01 rows are preserved separately and excluded from 867K summary.",
+    "No matched-quality speedup is claimed."
+  ],
+  "synapse": {
+    "status": "relational_screens_complete_at_867K_6.589M_25.337M",
+    "tasks": 7,
+    "seeds": [
+      17,
+      37,
+      73
+    ],
+    "rows": {
+      "867K": 84,
+      "6.589M": 84,
+      "25.337M": 84
+    },
+    "representation_rows": {
+      "867K": 63,
+      "25.337M": 63
+    },
+    "champion_qualification": "none",
+    "open_gates": [
+      "disjoint relationship topology holdout",
+      "broader cross-fragment gradient-interaction characterization",
+      "cross-block Hessian characterization beyond the scoped directional probe",
+      "fresh-seed capability confirmation",
+      "matched-capability acceleration",
+      "124M feasibility",
+      "activation matrix coverage for the smaller dense control and other model sizes"
+    ],
+    "activation_correlation_rows_25_337M": 42
+  }
+}

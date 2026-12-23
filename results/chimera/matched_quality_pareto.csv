@@ -1,0 +1,5 @@
+candidate,parameters,tokens,mean_loss,median_seconds,mean_allocated_mib,matched_dense_target_all_seeds,matched_quality_speedup,pareto_status
+H01_overlap_reconcile,867328,6144,3.3467590014,0.6474567,49.4,no,not_measurable,dominated_by_dense_equal-token
+phase_ii_direct_x2,867328,6144,3.3502477010,0.6232961,60.5,not_measured_for_this_budget,not_measurable,control
+dense_parent,867328,6144,3.1718769868,0.5703061,60.5,yes,1.0,control
+

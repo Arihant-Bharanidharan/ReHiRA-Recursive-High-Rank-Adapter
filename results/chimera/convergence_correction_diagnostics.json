@@ -1,0 +1,12 @@
+{
+  "method":"paired seed comparison at 867328 parent parameters, 24 steps and 6144 training tokens",
+  "seeds":[17,37,73],
+  "per_seed":[
+    {"seed":17,"dense_loss":3.2135684490203857,"phase_ii_direct_loss":3.3596019744873047,"H01_loss":3.357499122619629,"H01_seconds":0.8353386,"dense_seconds":0.5597722},
+    {"seed":37,"dense_loss":3.156933307647705,"phase_ii_direct_loss":3.35141921043396,"H01_loss":3.3460299968719482,"H01_seconds":0.6474567,"dense_seconds":0.5703061},
+    {"seed":73,"dense_loss":3.1451292037963867,"phase_ii_direct_loss":3.339721918106079,"H01_loss":3.3367478847503662,"H01_seconds":0.576656,"dense_seconds":0.6333534}
+  ],
+  "group_summary":{"H01_mean_loss":3.346759001413981,"dense_mean_loss":3.1718769868214927,"phase_ii_direct_mean_loss":3.3502477010091147,"H01_relative_degradation_vs_dense":0.0551,"H01_median_seconds":0.6474567,"dense_median_seconds":0.5703061,"H01_matched_dense_target_hits":0,"seed_count":3},
+  "interpretation":"The final warmed overlap reconciliation pass did not close the convergence deficit and was slower at the median in the 867K pilot. No matched-quality acceleration is demonstrated. The first timing pass remains preserved separately."
+}
+

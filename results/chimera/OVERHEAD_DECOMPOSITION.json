@@ -1,0 +1,32 @@
+{
+  "H01_867k_overlap64_cycle8": {
+    "mean_reconciliation_seconds": 0.028430600000168244,
+    "stored_extra_parameters": 65792
+  },
+  "H01_867k_overlap16_cycle32": {
+    "mean_reconciliation_seconds": 0.00792590000006991
+  },
+  "H02_ADMM": {
+    "mean_penalty_seconds": 0.28298726666556223,
+    "mean_sync_seconds": 0.1096511000002162,
+    "two_full_replicas": true
+  },
+  "H03_periodic_peer": {
+    "mean_peer_forward_seconds": 0.03265723333273248
+  },
+  "H04_multigrid": {
+    "mean_coarse_correction_seconds": 0.09132016666535492
+  },
+  "H05_rotating_mask": {
+    "mean_update_mask_bookkeeping_seconds": 0.14859916666743325,
+    "matrix_flop_reduction": 0.0
+  },
+  "H06_SCAFFOLD": {
+    "mean_control_correction_seconds": 0.10127973333389188,
+    "mean_consensus_seconds": 0.17162763333302186
+  },
+  "H07_topk_error_feedback": {
+    "mean_compression_seconds": 0.921746933333452,
+    "matrix_flop_reduction": 0.0
+  }
+}

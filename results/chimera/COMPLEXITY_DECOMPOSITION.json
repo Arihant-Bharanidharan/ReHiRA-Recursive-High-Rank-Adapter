@@ -1,0 +1,9 @@
+{
+  "definition": "For a training step with M token rows and a dense n by n weight, forward plus input and weight backward GEMMs cost approximately 6 M n^2 FLOPs. Optimizer work is O(n^2).",
+  "fixed_rows": "M=k gives Theta(k n^2).",
+  "rows_proportional_to_width": "M=k n gives Theta(k n^3).",
+  "fragment_local_update": "One of X output-column fragments costs approximately 6 M n^2/X FLOPs per local step.",
+  "equal_per_parameter_update_exposure": "Executing X fragment updates restores approximately 6 M n^2 FLOPs, before integration and optimizer overhead. Thus fragmentation alone does not imply quadratic wall-time speedup.",
+  "runtime": "T=C/v(n,M,X,hardware)+Phi(n,X), with throughput v shape-dependent.",
+  "N_relation": "For fixed depth, whole-model parameter count N grows approximately with n^2. N is not the matrix dimension."
+}

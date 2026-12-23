@@ -1,0 +1,27 @@
+[
+  {
+    "original": "attn_512_local_2_101_256.safetensors",
+    "file": "verse_attn_512_local_2_101_256.safetensors",
+    "sha256": "b3823074d9ac0854321344e888eacc839cf40167a3c42702d661d9a5289e4b4e"
+  },
+  {
+    "original": "attn_512_local_8_101_256.safetensors",
+    "file": "verse_attn_512_local_8_101_256.safetensors",
+    "sha256": "a6ebae6ebf4174725742fb7f77347bad9c3c0f9dbe780569a284fdac180d3189"
+  },
+  {
+    "original": "attn_512_local_1_101_256.safetensors",
+    "file": "verse_attn_512_local_1_101_256.safetensors",
+    "sha256": "7ddab234ccd05ac7c351dcfbedd520667e9582a042427f1484e513de7501bf1c"
+  },
+  {
+    "original": "attn_512_trunk_lr_8_101_256.safetensors",
+    "file": "verse_attn_512_trunk_lr_8_101_256.safetensors",
+    "sha256": "dceb69777b60faef0e495aef85222ea6e271ab875b141dbf73a0767c6750604e"
+  },
+  {
+    "original": "attn_360_local_1_101_256.safetensors",
+    "file": "verse_attn_360_local_1_101_256.safetensors",
+    "sha256": "fc6612671aeec5a4c5b623714c54560ea592e00f9de666237de8b16343f0de5b"
+  }
+]

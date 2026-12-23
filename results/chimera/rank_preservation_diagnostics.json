@@ -1,0 +1,17 @@
+{
+  "candidate":"H01_overlap_reconcile",
+  "parent_parameters":867328,
+  "training_stored_parameters":933120,
+  "extra_stored_parameters":65792,
+  "inference_parameter_count_preserved":true,
+  "all_parent_ffn_channels_covered":true,
+  "hidden_width_per_ffn":512,
+  "overlap_channels_per_boundary":64,
+  "architectural_reconstruction":"single dense parent FFN after parameter-copy averaging",
+  "initial_logit_validation":{"device":"CUDA MX450","batch_shape":[2,64],"max_absolute_difference":0.0,"mean_absolute_difference":0.0},
+  "algebraic_update_rank":"not yet measured",
+  "effective_update_rank":"not yet measured",
+  "accessible_update_degrees_of_freedom":"not yet measured",
+  "note":"Exact initial inference equality and full parent channel coverage do not substitute for update-rank measurements."
+}
+

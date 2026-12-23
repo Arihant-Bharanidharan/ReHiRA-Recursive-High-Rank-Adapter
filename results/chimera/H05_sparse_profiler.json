@@ -1,0 +1,584 @@
+[
+  {
+    "label": "phase_ii_direct",
+    "profiler_flops": 1712914432,
+    "matrix_events": 204,
+    "events": [
+      {
+        "operator": "aten::add",
+        "input_shapes": [
+          [
+            4,
+            64,
+            128
+          ],
+          [
+            64,
+            128
+          ],
+          []
+        ],
+        "calls": 2,
+        "profiler_flops": 65536
+      },
+      {
+        "operator": "aten::addmm",
+        "input_shapes": [
+          [
+            384
+          ],
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            384
+          ],
+          [],
+          []
+        ],
+        "calls": 8,
+        "profiler_flops": 201326592
+      },
+      {
+        "operator": "aten::addmm",
+        "input_shapes": [
+          [
+            128
+          ],
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            128
+          ],
+          [],
+          []
+        ],
+        "calls": 8,
+        "profiler_flops": 67108864
+      },
+      {
+        "operator": "aten::add",
+        "input_shapes": [
+          [
+            4,
+            64,
+            128
+          ],
+          [
+            4,
+            64,
+            128
+          ],
+          []
+        ],
+        "calls": 16,
+        "profiler_flops": 524288
+      },
+      {
+        "operator": "aten::addmm",
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            256
+          ],
+          [],
+          []
+        ],
+        "calls": 10,
+        "profiler_flops": 167772160
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            256,
+            256
+          ],
+          [
+            256,
+            128
+          ]
+        ],
+        "calls": 36,
+        "profiler_flops": 603979776
+      },
+      {
+        "operator": "aten::mul",
+        "input_shapes": [
+          [
+            4,
+            64,
+            128
+          ],
+          []
+        ],
+        "calls": 16,
+        "profiler_flops": 524288
+      },
+      {
+        "operator": "aten::add",
+        "input_shapes": [
+          [
+            4,
+            64,
+            128
+          ],
+          [
+            128
+          ],
+          []
+        ],
+        "calls": 8,
+        "profiler_flops": 262144
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: AddmmBackward0",
+        "input_shapes": [],
+        "calls": 26,
+        "profiler_flops": 0
+      },
+      {
+        "operator": "AddmmBackward0",
+        "input_shapes": [
+          [
+            256,
+            256
+          ]
+        ],
+        "calls": 10,
+        "profiler_flops": 0
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            256
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 134217728
+      },
+      {
+        "operator": "AddmmBackward0",
+        "input_shapes": [
+          [
+            256,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 0
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 67108864
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            128,
+            256
+          ],
+          [
+            256,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 67108864
+      },
+      {
+        "operator": "aten::mul",
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            32
+          ],
+          [
+            4,
+            64,
+            4,
+            32
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 262144
+      },
+      {
+        "operator": "AddmmBackward0",
+        "input_shapes": [
+          [
+            256,
+            384
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 0
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            256,
+            384
+          ],
+          [
+            384,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 201326592
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            384,
+            256
+          ],
+          [
+            256,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 201326592
+      }
+    ]
+  },
+  {
+    "label": "rotating_mask",
+    "profiler_flops": 1713440768,
+    "matrix_events": 228,
+    "events": [
+      {
+        "operator": "aten::add",
+        "input_shapes": [
+          [
+            4,
+            64,
+            128
+          ],
+          [
+            64,
+            128
+          ],
+          []
+        ],
+        "calls": 2,
+        "profiler_flops": 65536
+      },
+      {
+        "operator": "aten::addmm",
+        "input_shapes": [
+          [
+            384
+          ],
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            384
+          ],
+          [],
+          []
+        ],
+        "calls": 8,
+        "profiler_flops": 201326592
+      },
+      {
+        "operator": "aten::addmm",
+        "input_shapes": [
+          [
+            128
+          ],
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            128
+          ],
+          [],
+          []
+        ],
+        "calls": 8,
+        "profiler_flops": 67108864
+      },
+      {
+        "operator": "aten::add",
+        "input_shapes": [
+          [
+            4,
+            64,
+            128
+          ],
+          [
+            4,
+            64,
+            128
+          ],
+          []
+        ],
+        "calls": 16,
+        "profiler_flops": 524288
+      },
+      {
+        "operator": "aten::addmm",
+        "input_shapes": [
+          [
+            256
+          ],
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            256
+          ],
+          [],
+          []
+        ],
+        "calls": 10,
+        "profiler_flops": 167772160
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            256,
+            256
+          ],
+          [
+            256,
+            128
+          ]
+        ],
+        "calls": 36,
+        "profiler_flops": 603979776
+      },
+      {
+        "operator": "aten::mul",
+        "input_shapes": [
+          [
+            4,
+            64,
+            128
+          ],
+          []
+        ],
+        "calls": 16,
+        "profiler_flops": 524288
+      },
+      {
+        "operator": "aten::add",
+        "input_shapes": [
+          [
+            4,
+            64,
+            128
+          ],
+          [
+            128
+          ],
+          []
+        ],
+        "calls": 8,
+        "profiler_flops": 262144
+      },
+      {
+        "operator": "autograd::engine::evaluate_function: AddmmBackward0",
+        "input_shapes": [],
+        "calls": 26,
+        "profiler_flops": 0
+      },
+      {
+        "operator": "AddmmBackward0",
+        "input_shapes": [
+          [
+            256,
+            256
+          ]
+        ],
+        "calls": 10,
+        "profiler_flops": 0
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            256
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 134217728
+      },
+      {
+        "operator": "AddmmBackward0",
+        "input_shapes": [
+          [
+            256,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 0
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            256,
+            128
+          ],
+          [
+            128,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 67108864
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            128,
+            256
+          ],
+          [
+            256,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 67108864
+      },
+      {
+        "operator": "aten::mul",
+        "input_shapes": [
+          [
+            4,
+            64,
+            4,
+            32
+          ],
+          [
+            4,
+            64,
+            4,
+            32
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 262144
+      },
+      {
+        "operator": "AddmmBackward0",
+        "input_shapes": [
+          [
+            256,
+            384
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 0
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            256,
+            384
+          ],
+          [
+            384,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 201326592
+      },
+      {
+        "operator": "aten::mm",
+        "input_shapes": [
+          [
+            384,
+            256
+          ],
+          [
+            256,
+            128
+          ]
+        ],
+        "calls": 8,
+        "profiler_flops": 201326592
+      },
+      {
+        "operator": "aten::add",
+        "input_shapes": [
+          [
+            32768
+          ],
+          [],
+          []
+        ],
+        "calls": 16,
+        "profiler_flops": 524288
+      },
+      {
+        "operator": "aten::add",
+        "input_shapes": [
+          [
+            256
+          ],
+          [],
+          []
+        ],
+        "calls": 8,
+        "profiler_flops": 2048
+      }
+    ]
+  }
+]

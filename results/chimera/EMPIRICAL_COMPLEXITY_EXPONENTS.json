@@ -1,0 +1,81 @@
+{
+  "whole_model_dense_runtime": {
+    "matrix_dimension_values": [
+      112.0,
+      128.0,
+      336.0,
+      364.0,
+      640.0,
+      720.0
+    ],
+    "median_seconds": [
+      0.4412884999999278,
+      0.34345329999996466,
+      0.40922890000001644,
+      0.42248560000007274,
+      3.3090971999999965,
+      4.196446500000093
+    ],
+    "unconstrained_power_exponent_all_sizes": 1.1759353127017496,
+    "unconstrained_power_exponent_d336_to_d720": 3.265974387482707,
+    "unconstrained_power_exponent_d640_to_d720": 2.0169516898169206,
+    "four_term_fit_basis": "n is scaled as d/1000, T=a*n^3+b*n^2+c*n+d",
+    "four_term_coefficients_seconds": [
+      -24.7183683293521,
+      46.31952484891312,
+      -17.245176857687596,
+      1.8362015023108722
+    ],
+    "r_squared": 0.9991589667035669,
+    "physical_fit_status": "unstable. Negative fitted coefficients make the polynomial unsuitable for crossover extrapolation."
+  },
+  "isolated_matrix_measured_runtime": {
+    "fixed_m_256_power_exponent_all_sizes": 0.9444902291921456,
+    "fixed_m_256_power_exponent_largest_three": 2.4460264547015087,
+    "m_equals_n_power_exponent_all_sizes": 1.0440866751022764,
+    "m_equals_n_power_exponent_largest_three": 2.346698524740922,
+    "interpretation": "Exploratory CUDA wall-time slopes. Analytical GEMM work exponents are 2 for fixed m and 3 for m=n."
+  },
+  "fragmentation_speedup_power_fit": {
+    "unconstrained_intercept_fixed_at_S1": true,
+    "b": 0.04803628102924022,
+    "points": [
+      {
+        "X": 2,
+        "S": 1.0974589810878188,
+        "source": "COLOSSEUM historical 12-step GPU runs",
+        "matrix_dimension": 128
+      },
+      {
+        "X": 4,
+        "S": 0.9723082367260469,
+        "source": "COLOSSEUM historical 12-step GPU runs",
+        "matrix_dimension": 128
+      },
+      {
+        "X": 2,
+        "S": 0.9292378318487315,
+        "source": "COLOSSEUM historical 12-step GPU runs",
+        "matrix_dimension": 364
+      },
+      {
+        "X": 4,
+        "S": 1.0160923244532944,
+        "source": "COLOSSEUM historical 12-step GPU runs",
+        "matrix_dimension": 364
+      },
+      {
+        "X": 2,
+        "S": 1.449020485574653,
+        "source": "COLOSSEUM historical 12-step GPU runs",
+        "matrix_dimension": 720
+      }
+    ],
+    "status": "not inferential. Heterogeneous sizes and run protocols prevent a stable scaling law."
+  },
+  "gamma3_gamma2": {
+    "gamma3": null,
+    "gamma2": null,
+    "status": "not identifiable from current component-level measurements. Profiler decompositions do not span X and n together."
+  }
+}

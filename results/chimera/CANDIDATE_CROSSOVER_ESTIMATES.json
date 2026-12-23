@@ -1,0 +1,10 @@
+{
+  "status": "no defensible asymptotic crossover estimate",
+  "H01": {
+    "867K equal-token small screen": "narrow overlap16 cycle32 had a speed signal but retained 5.6% loss degradation",
+    "6.589M": "seed timing inconsistent. No matched-quality target reached.",
+    "25.337M": "not run for H01",
+    "crossover_dimension": null
+  },
+  "reason": "Two model sizes and short budgets do not identify a stable crossover. Candidate throughput changes with matrix shape and setup."
+}

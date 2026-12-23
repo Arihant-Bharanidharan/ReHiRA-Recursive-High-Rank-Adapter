@@ -1,0 +1,197 @@
+{
+  "ledger_version": 1,
+  "protected_incumbent": {
+    "name": "Phase II",
+    "source": "experiments/convergence/serial.py",
+    "sha256": "be11bbd054ca5b4c5faf145c82884c4f001b1297c65f460b97c55a5fde43b882",
+    "modified": false
+  },
+  "candidates": [
+    {
+      "id": "H01",
+      "name": "Phase II + Schwarz overlap",
+      "components": [
+        "Phase II",
+        "overlap"
+      ],
+      "status": "screened_geometry_and_stageB_no_matched_quality",
+      "implementation": "Schwarz-style overlapping FFN channel regions with 64 shared channels and periodic parameter plus Adam-state averaging",
+      "source_ids": [
+        "schwarz_domain_decomposition"
+      ],
+      "result_file": "H01_867k.jsonl",
+      "decision": "Equal-token loss was 5.5% above dense and median runtime was 1.25x dense. No seed reached the paired dense target in the 24-step budget.",
+      "latest_result": "Narrower 16/32-channel overlaps and cycles 8/16/32 were screened. A 6.589M run was completed. Candidate-specific Stage C was not justified by repeatable matched-quality evidence."
+    },
+    {
+      "id": "H02",
+      "name": "Phase II + consensus optimisation",
+      "components": [
+        "Phase II",
+        "consensus"
+      ],
+      "status": "screened_no_advance",
+      "source_ids": [
+        "admm_boyd_2011"
+      ],
+      "decision": "Must specify local copies, consensus penalty, dual update, communication/reconciliation schedule, and measure all added work.",
+      "latest_result": "Two-replica inexact ADMM consensus adaptation ran at 867K. It doubled stored parent weights and added penalty and sync overhead. Quality and runtime were worse in this short screen."
+    },
+    {
+      "id": "H03",
+      "name": "Phase II + hierarchical interaction",
+      "components": [
+        "Phase II",
+        "hierarchical interaction"
+      ],
+      "status": "screened_adaptation_no_advance",
+      "decision": "The named mechanism lacks an exact equation or source in the supplied specification. Define interaction graph and cost before implementation.",
+      "latest_result": "Detached peer-fragment representation alignment ran every eight steps. This is an explicit CHIMERA adaptation, not a published optimizer with inherited guarantees."
+    },
+    {
+      "id": "H04",
+      "name": "Phase II + multigrid correction",
+      "components": [
+        "Phase II",
+        "multigrid"
+      ],
+      "status": "screened_adaptation_no_advance",
+      "decision": "Define restriction, prolongation, coarse variables, correction equation, and reconstruction invariants before implementation.",
+      "latest_result": "Identity-plus-block-average gradient correction preserved measured algebraic rank 128 but added correction work and did not improve quality."
+    },
+    {
+      "id": "H05",
+      "name": "Phase II + SHiRA",
+      "components": [
+        "Phase II",
+        "SHiRA"
+      ],
+      "status": "screened_rotating_support_no_advance",
+      "source_ids": [
+        "shira_neurips_2024"
+      ],
+      "decision": "Published method trains a small subset while leaving remaining base weights unchanged. This conflicts with permanent full-parent-parameter training. A temporary sparse phase is a new adaptation.",
+      "latest_result": "50 percent rotating-gradient support achieved 100 percent cumulative FFN coverage and rank 128/128 in one weight update. Matrix profiler FLOPs were unchanged."
+    },
+    {
+      "id": "H06",
+      "name": "Phase II + SCAFFOLD",
+      "components": [
+        "Phase II",
+        "SCAFFOLD"
+      ],
+      "status": "screened_scaffold_no_advance",
+      "source_ids": [
+        "scaffold_pmlr_2020"
+      ],
+      "decision": "Published method uses distributed clients and control variates. Define fragment-as-client data and state semantics without violating identical token exposure.",
+      "latest_result": "One-local-step SCAFFOLD shared-parameter adaptation ran against dense-SGD and Phase-II-SGD controls. It was slower and did not improve loss."
+    },
+    {
+      "id": "H07",
+      "name": "Phase II + error feedback",
+      "components": [
+        "Phase II",
+        "error feedback"
+      ],
+      "status": "screened_error_feedback_no_advance",
+      "source_ids": [
+        "error_feedback_pmlr_2019"
+      ],
+      "decision": "Published method compensates compressed or delayed updates. Current single-GPU execution has no communication bottleneck. Define compression and count its cost before testing.",
+      "latest_result": "Top-k 50 percent gradient error feedback with AdamW ran. It added compression overhead. Matrix profiler operation count and FLOPs matched Phase II."
+    },
+    {
+      "id": "H08",
+      "name": "Phase II + Schwarz + consensus",
+      "components": [
+        "Phase II",
+        "overlap",
+        "consensus"
+      ],
+      "status": "blocked_dependencies",
+      "decision": "H01 failed the initial screen and H02 is undefined. Do not stack unqualified mechanisms."
+    },
+    {
+      "id": "H09",
+      "name": "Phase II + SHiRA + adaptive interaction",
+      "components": [
+        "Phase II",
+        "SHiRA",
+        "adaptive interaction"
+      ],
+      "status": "blocked_dependencies",
+      "decision": "SHiRA constraint conflict and adaptive interaction policy need resolution."
+    },
+    {
+      "id": "H10",
+      "name": "Phase II + hierarchical interaction + multigrid",
+      "components": [
+        "Phase II",
+        "hierarchical interaction",
+        "multigrid"
+      ],
+      "status": "screened_combination_no_advance",
+      "decision": "Both constituent mechanisms need exact equations and standalone tests.",
+      "latest_result": "H03 plus H04 ran as an ablation. It did not show a quality or runtime benefit."
+    },
+    {
+      "id": "H11",
+      "name": "Phase II + Schwarz + SHiRA + error feedback",
+      "components": [
+        "Phase II",
+        "overlap",
+        "SHiRA",
+        "error feedback"
+      ],
+      "status": "blocked_dependencies",
+      "decision": "H01 did not advance. SHiRA and error-feedback constraints remain unresolved."
+    },
+    {
+      "id": "H12",
+      "name": "Phase II + consensus + SCAFFOLD",
+      "components": [
+        "Phase II",
+        "consensus",
+        "SCAFFOLD"
+      ],
+      "status": "blocked_dependencies",
+      "decision": "Both mechanisms require local-copy and control-state definitions."
+    },
+    {
+      "id": "H13",
+      "name": "Phase II + hierarchical interaction + adaptive interaction + error feedback",
+      "components": [
+        "Phase II",
+        "hierarchical interaction",
+        "adaptive interaction",
+        "error feedback"
+      ],
+      "status": "blocked_dependencies",
+      "decision": "Interaction graph, adaptation policy, and compressor are undefined."
+    },
+    {
+      "id": "H14",
+      "name": "Phase II + Schwarz + consensus + SHiRA + multigrid",
+      "components": [
+        "Phase II",
+        "overlap",
+        "consensus",
+        "SHiRA",
+        "multigrid"
+      ],
+      "status": "blocked_dependencies",
+      "decision": "Do not stack H01 and unqualified components. Multigrid and SHiRA require faithful constraint-compatible definitions."
+    },
+    {
+      "id": "H15",
+      "name": "Adaptive CHIMERA",
+      "components": [
+        "Phase II",
+        "adaptive mechanism selection"
+      ],
+      "status": "blocked_policy_definition",
+      "decision": "Requires a pre-registered selector, signals, thresholds, state update, overhead budget, and ablation plan."
+    }
+  ]
+}
